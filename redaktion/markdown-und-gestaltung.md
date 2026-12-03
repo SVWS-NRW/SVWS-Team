@@ -4,7 +4,7 @@ title: Markdown und Gestaltung
 
 # Markdown und Gestaltung
 
-Diese Seite zeigt die Bausteine für die Dokumentation. Zu jedem Beispiel stehen der kopierbare Markdown-Code und die gerenderte Darstellung beieinander. Die inhaltlichen Regeln finden Sie unter [Artikel schreiben und bearbeiten](/hilfe/artikel-schreiben).
+Diese Seite zeigt die Bausteine für die Dokumentation. Zu jedem Beispiel stehen der kopierbare Markdown-Code und die gerenderte Darstellung beieinander. Die inhaltlichen Regeln finden Sie unter [Artikel schreiben und bearbeiten](/redaktion/artikel-schreiben).
 
 ## Überschriften und Absätze
 
@@ -75,7 +75,7 @@ Verwenden Sie nummerierte Listen für eine Reihenfolge und Aufzählungen für gl
 **Markdown:**
 
 ```markdown
-[Alle Artikel A–Z](/hilfe/alle-artikel)
+[Alle Artikel A–Z](/redaktion/alle-artikel)
 
 [Zum Abschnitt Listen auf dieser Seite](#listen)
 
@@ -84,7 +84,7 @@ Verwenden Sie nummerierte Listen für eine Reihenfolge und Aufzählungen für gl
 
 **Darstellung:**
 
-[Alle Artikel A–Z](/hilfe/alle-artikel)
+[Alle Artikel A–Z](/redaktion/alle-artikel)
 
 [Zum Abschnitt Listen auf dieser Seite](#listen)
 
@@ -350,4 +350,4 @@ Der innere Tipp gehört zum aufklappbaren Abschnitt.
 
 ## Gemeinsame Gestaltung verwenden
 
-Verwenden Sie die gezeigten Bausteine, statt pro Artikel eigene Farben, Spaltenlayouts oder CSS-Angaben einzuführen. Prüfen Sie längere Tabellen, Codeblöcke und Bilder auch bei schmalem Browserfenster. Erläuterungen zur Auswahl und zum Aufbau eines Artikels stehen unter [Artikel schreiben und bearbeiten](/hilfe/artikel-schreiben).
+Verwenden Sie die gezeigten Bausteine, statt pro Artikel eigene Farben, Spaltenlayouts oder CSS-Angaben einzuführen. Prüfen Sie längere Tabellen, Codeblöcke und Bilder auch bei schmalem Browserfenster. Erläuterungen zur Auswahl und zum Aufbau eines Artikels stehen unter [Artikel schreiben und bearbeiten](/redaktion/artikel-schreiben).

@@ -8,10 +8,10 @@ Schön, dass Du dabei bist! Hier findest Du Orientierung für Deine Arbeit als F
 - [ ] [Für den Newsletter anmelden](./kommunikation.md#newsletter): Er hält Dich über Informationen und Netzwerktreffen auf dem Laufenden.
 - [ ] Im [SVWS-Forum](https://schulverwaltungsinfos.nrw.de/svws/forum/index.php) registrieren; die Freischaltung für den geschützten Fachberaterbereich gegebenenfalls klären.
 - [ ] Zugang zur Fachberatercloud über die Koordination oder [support@svws-nrw.de](mailto:support@svws-nrw.de) erfragen.
-- [ ] Die [zentralen Dokumentationen und Informationsquellen](/wissen/links) kennenlernen.
+- [ ] Die [zentralen Dokumentationen und Informationsquellen](/neu-im-team/links) kennenlernen.
 - [ ] Den [Zusammenhang von Server, MariaDB und SchILD-NRW 3](/beratung/systemueberblick) kennenlernen.
 - [ ] Eine [persönliche Testumgebung](/umgebungen/) mit passenden [Übungsdaten](/Datenbanken/) aufbauen.
-- [ ] Die [Fortbildungsangebote](/fortbildung/) ansehen und einen Themenwunsch einbringen.
+- [ ] Die [Fortbildungsangebote](/workshops/) ansehen und einen Themenwunsch einbringen.
 
 ## Wo findest Du was?
 

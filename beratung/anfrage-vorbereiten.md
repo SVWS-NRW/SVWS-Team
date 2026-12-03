@@ -26,7 +26,7 @@ Die [Anleitung zu Logdateien](/Fachberatung_Fortbildungen/Installation_Fachberat
 
 ## Den passenden Weg wählen
 
-Bedienungs- und Einstellungsfragen klärt zunächst die zuständige Fachberatung mit der Schule. Für den Austausch unter Fachberaterinnen und Fachberatern hilft der geschützte Fachberaterbereich im Forum. Kommt die Fachberatung nicht weiter, kontaktiert sie Anne, David und Jens in der Regel über [support@svws-nrw.de](mailto:support@svws-nrw.de); auch telefonischer Kontakt ist möglich. Anfragen von IT-Dienstleistern betreut die Landesfachberatung. Einen nachvollziehbaren Programmfehler kannst Du nach der Suche nach bestehenden Meldungen als Issue im [zuständigen Projekt](/wissen/links#entwicklung-fehlermeldungen) beschreiben.
+Bedienungs- und Einstellungsfragen klärt zunächst die zuständige Fachberatung mit der Schule. Für den Austausch unter Fachberaterinnen und Fachberatern hilft der geschützte Fachberaterbereich im Forum. Kommt die Fachberatung nicht weiter, kontaktiert sie Anne, David und Jens in der Regel über [support@svws-nrw.de](mailto:support@svws-nrw.de); auch telefonischer Kontakt ist möglich. Anfragen von IT-Dienstleistern betreut die Landesfachberatung. Einen nachvollziehbaren Programmfehler kannst Du nach der Suche nach bestehenden Meldungen als Issue im [zuständigen Projekt](/neu-im-team/links#entwicklung-fehlermeldungen) beschreiben.
 
 ## Nach der Lösung
 
@@ -34,4 +34,4 @@ Prüfe mit der Schule, ob das erwartete Ergebnis erreicht wird. Halte die Lösun
 
 ## Wiederverwendbares Wissen sichern
 
-Trenne die geschützte Falldokumentation von einer öffentlich nutzbaren Erkenntnis. Ein verallgemeinerbarer Beitrag beschreibt Voraussetzung, Version, Handlung und Erfolgskontrolle ohne Schuldaten. Der [Redaktionsablauf](/fortbildung/dokumentieren) hilft bei dieser Überführung.
+Trenne die geschützte Falldokumentation von einer öffentlich nutzbaren Erkenntnis. Ein verallgemeinerbarer Beitrag beschreibt Voraussetzung, Version, Handlung und Erfolgskontrolle ohne Schuldaten. Der [Redaktionsworkflow](/redaktion/redaktionsworkflow) hilft bei dieser Überführung.

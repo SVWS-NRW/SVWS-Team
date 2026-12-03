@@ -31,4 +31,4 @@ Eine Person, die den Ablauf nicht selbst geschrieben hat, sollte ihn nachvollzie
 
 ## 5. Erkenntnisse dauerhaft sichern
 
-Aus einer Fortbildung oder Demonstration entsteht eine Anleitung erst durch Ausarbeitung und Prüfung. Der [Dokumentationsablauf](/fortbildung/dokumentieren.html) beschreibt die Übergabe. Bis dahin bleibt fehlender Inhalt ausdrücklich erkennbar.
+Aus einer Fortbildung oder Demonstration entsteht eine Anleitung erst durch Ausarbeitung und Prüfung. Der [Redaktionsworkflow](/redaktion/redaktionsworkflow) beschreibt die Prüfung und Freigabe. Bis dahin bleibt fehlender Inhalt ausdrücklich erkennbar.

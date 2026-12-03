@@ -17,6 +17,10 @@
       {
         "text": "Zusammenarbeit",
         "link": "/neu-im-team/rollen"
+      },
+      {
+        "text": "Wichtige Links",
+        "link": "/neu-im-team/links"
       }
     ],
     "schulungen": [
@@ -332,30 +336,15 @@
         ]
       }
     ],
-    "fortbildung": [
+    "workshops": [
       {
         "text": "Rubrik drucken",
-        "link": "/druck/fortbildung",
+        "link": "/druck/workshops",
         "description": "Alle Artikel der Rubrik als Druckansicht."
       },
       {
         "text": "Übersicht",
-        "link": "/fortbildung/"
-      },
-      {
-        "text": "Lernwege",
-        "link": "/fortbildung/lernwege",
-        "description": "Kenntnisse für Beratung und Moderation aufbauen."
-      },
-      {
-        "text": "Wissen dokumentieren",
-        "link": "/fortbildung/dokumentieren",
-        "description": "Aus Demonstrationen geprüfte Anleitungen machen."
-      },
-      {
-        "text": "Inhaltsstand",
-        "link": "/fortbildung/inhaltsstand",
-        "description": "Anleitungen und noch offene Nachbereitungen unterscheiden."
+        "link": "/workshops/"
       },
       {
         "text": "Fortbildungsarchiv",
@@ -446,43 +435,34 @@
       },
       {
         "text": "SVWS-Convention",
-        "link": "/fortbildung/convention",
+        "link": "/workshops/convention",
         "collapsed": true,
         "items": [
           {
             "text": "SVWS-Convention 2026",
-            "link": "/fortbildung/convention-2026"
+            "link": "/workshops/convention-2026"
           }
         ]
       }
     ],
-    "wissen": [
+    "tipps": [
       {
         "text": "Rubrik drucken",
-        "link": "/druck/wissen-links",
+        "link": "/druck/tipps",
         "description": "Alle Artikel der Rubrik als Druckansicht."
       },
       {
         "text": "Übersicht",
-        "link": "/wissen/"
-      },
-      {
-        "text": "Aktuelles einordnen",
-        "link": "/wissen/aktuelles",
-        "description": "Versionen und konkrete Aufgaben prüfen."
+        "link": "/tipps/"
       },
       {
         "text": "SchILD2 zu SchILD3",
-        "link": "/wissen/umstieg",
+        "link": "/tipps/umstieg",
         "description": "Die zuständigen Dokumentationen und Übungswege finden."
       },
       {
-        "text": "Wichtige Links",
-        "link": "/wissen/links"
-      },
-      {
         "text": "SchILD-Tipps",
-        "link": "/wissen/schild-tipps",
+        "link": "/tipps/schild-tipps",
         "collapsed": true,
         "items": [
           {
@@ -533,7 +513,7 @@
       },
       {
         "text": "SVWS-Tipps",
-        "link": "/wissen/svws-tipps",
+        "link": "/tipps/svws-tipps",
         "collapsed": true,
         "items": [
           {
@@ -567,39 +547,39 @@
         ]
       }
     ],
-    "hilfe": [
+    "redaktion": [
       {
         "text": "Rubrik drucken",
-        "link": "/druck/hilfe",
+        "link": "/druck/redaktion",
         "description": "Alle Artikel der Rubrik als Druckansicht."
       },
       {
         "text": "Übersicht",
-        "link": "/hilfe/"
+        "link": "/redaktion/"
       },
       {
         "text": "Mitarbeiten",
-        "link": "/hilfe/mitarbeiten"
+        "link": "/redaktion/mitarbeiten"
       },
       {
         "text": "Redaktionsworkflow",
-        "link": "/hilfe/redaktionsworkflow"
+        "link": "/redaktion/redaktionsworkflow"
       },
       {
         "text": "Mit VS Code bearbeiten",
-        "link": "/hilfe/vscode-editor"
+        "link": "/redaktion/vscode-editor"
       },
       {
         "text": "Mit GitHub bearbeiten",
-        "link": "/hilfe/github-editor"
+        "link": "/redaktion/github-editor"
       },
       {
         "text": "Artikel schreiben",
-        "link": "/hilfe/artikel-schreiben"
+        "link": "/redaktion/artikel-schreiben"
       },
       {
         "text": "Markdown und Gestaltung",
-        "link": "/hilfe/markdown-und-gestaltung"
+        "link": "/redaktion/markdown-und-gestaltung"
       },
       {
         "text": "Bilderkatalog",
@@ -607,7 +587,7 @@
       },
       {
         "text": "Alle Artikel A–Z",
-        "link": "/hilfe/alle-artikel"
+        "link": "/redaktion/alle-artikel"
       }
     ]
   },
@@ -620,24 +600,29 @@
     "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/": "beratung",
     "/beratung/": "beratung",
     "/Fachberatung_Anleitungen/": "beratung",
-    "/fortbildung/": "fortbildung",
-    "/Fachberatung_Fortbildungen/": "fortbildung",
-    "/wissen/": "wissen",
-    "/Tipp_der_Woche/": "wissen",
+    "/workshops/": "workshops",
+    "/Fachberatung_Fortbildungen/": "workshops",
+    "/tipps/": "tipps",
+    "/Tipp_der_Woche/": "tipps",
     "/moderation/": "schulungen",
     "/technik/": "testdaten",
     "/umgebungen/lokale-analyse": "beratung",
-    "/hilfe/": "hilfe",
-    "/bilder/": "hilfe",
+    "/redaktion/": "redaktion",
+    "/bilder/": "redaktion",
     "/druck/neu-im-team": "team",
     "/druck/fachberatung": "beratung",
     "/druck/moderation": "schulungen",
     "/druck/datenbanken-installation": "testdaten",
-    "/druck/fortbildung": "fortbildung",
-    "/druck/wissen-links": "wissen",
-    "/druck/hilfe": "hilfe"
+    "/druck/workshops": "workshops",
+    "/druck/tipps": "tipps",
+    "/druck/redaktion": "redaktion"
   },
   "nav": [
+    {
+      "text": "Tipps",
+      "link": "/tipps/",
+      "activeMatch": "(?:^/(tipps/|Tipp_der_Woche/))|(?:^/druck/tipps(?:[.]html)?$)"
+    },
     {
       "text": "Neu im Team",
       "link": "/neu-im-team/",
@@ -659,19 +644,14 @@
       "activeMatch": "(?:^/(Datenbanken/|technik/))|(?:^/druck/datenbanken-installation(?:[.]html)?$)"
     },
     {
-      "text": "Fortbildung",
-      "link": "/fortbildung/",
-      "activeMatch": "(?:^/(fortbildung/|Fachberatung_Fortbildungen/(?!Installation_Fachberatung_Moderation_offline/)))|(?:^/druck/fortbildung(?:[.]html)?$)"
+      "text": "Workshops",
+      "link": "/workshops/",
+      "activeMatch": "(?:^/(workshops/|Fachberatung_Fortbildungen/(?!Installation_Fachberatung_Moderation_offline/)))|(?:^/druck/workshops(?:[.]html)?$)"
     },
     {
-      "text": "Wissen & Links",
-      "link": "/wissen/",
-      "activeMatch": "(?:^/(wissen/|Tipp_der_Woche/))|(?:^/druck/wissen-links(?:[.]html)?$)"
-    },
-    {
-      "text": "Hilfe",
-      "link": "/hilfe/",
-      "activeMatch": "(?:^/(hilfe|bilder)(/|$))|(?:^/druck/hilfe(?:[.]html)?$)"
+      "text": "Redaktion",
+      "link": "/redaktion/",
+      "activeMatch": "(?:^/(redaktion|bilder)(/|$))|(?:^/druck/redaktion(?:[.]html)?$)"
     }
   ],
   "sectionLabels": {
@@ -679,12 +659,12 @@
     "beratung": "Fachberatung",
     "schulungen": "Moderation",
     "testdaten": "Datenbanken",
-    "fortbildung": "Fortbildung",
-    "wissen": "Wissen & Links",
-    "hilfe": "Hilfe"
+    "workshops": "Workshops",
+    "tipps": "Tipps",
+    "redaktion": "Redaktion"
   },
   "aliases": {
-    "/Tipp_der_Woche/": "/wissen/",
+    "/Tipp_der_Woche/": "/tipps/",
     "/Datenbanken/Grundschule/": "/Datenbanken/testdaten/#grundschule",
     "/Datenbanken/testdaten/sekundarstufe-i": "/Datenbanken/testdaten/#sekundarstufe-i",
     "/Datenbanken/GOSt-DB/": "/Datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
