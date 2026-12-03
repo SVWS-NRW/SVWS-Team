@@ -39,11 +39,6 @@
         "text": "Schulungsdatenbanken",
         "link": "/Datenbanken/schulungen/",
         "description": "Ausgangsstände nach Schulungsmodul."
-      },
-      {
-        "text": "Problemdatenbanken",
-        "link": "/Datenbanken/problemdatenbanken",
-        "description": "SQLite-Sicherungen geschützt austauschen."
       }
     ],
     "workshops": [

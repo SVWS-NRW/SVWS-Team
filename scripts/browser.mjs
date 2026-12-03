@@ -69,7 +69,7 @@ try{
    assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit'])
   }
   if(section.link==='/Datenbanken/'){
-   assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken','Problemdatenbanken'])
+   assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken'])
   }
  }
  for(const [route,section] of [['/spielwiese/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
