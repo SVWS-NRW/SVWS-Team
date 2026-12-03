@@ -16,15 +16,15 @@ Jeder Schule in NRW ist eine Fachberaterin oder ein Fachberater zugewiesen. Die 
 ## Der Supportweg
 
 1. Eine Schule wendet sich zunächst an ihre zuständige Fachberatung. Diese klärt Bedienung, Einstellungen und technische Rahmenbedingungen.
-2. Die Fachberatung nutzt [Dokumentation und vorhandene Lösungen](/beratung/) und untersucht bei Bedarf eine Kopie der Datenbank in einer [lokalen Analyseumgebung](/umgebungen/lokale-analyse).
+2. Die Fachberatung nutzt Dokumentation und vorhandene Lösungen und untersucht bei Bedarf eine Kopie der Datenbank in einer lokalen Analyseumgebung.
 3. Bleibt der Fall offen, kontaktiert die Fachberatung Anne, David und Jens. Der übliche Weg ist [support@svws-nrw.de](mailto:support@svws-nrw.de); auch telefonischer Kontakt ist möglich.
 4. IT-Dienstleister werden durch die Landesfachberatung betreut. Bei Bedarf wird Unterstützung aus dem MSB hinzugezogen.
 5. Wiederverwendbare Erkenntnisse können über Koordination, Forum und Wissensdatenbank an das Team zurückfließen.
 
-Mit der [Checkliste für Beratungsanfragen](/beratung/anfrage-vorbereiten) bereitest Du eine Weitergabe so vor, dass die bisherigen Prüfungen nachvollziehbar bleiben.
+Halte bei der Weitergabe fest, welche Schritte Du bereits geprüft hast und welche Fragen offen sind.
 
 ## Information & Austausch
 
-Informationen werden vor allem über die Fachberater-Koordinationen der Bezirksregierungen weitergeleitet. Der Austausch findet im [Forum](/neu-im-team/kommunikation#forum-geschutzter-austausch), über die Koordinationen und auf der jährlichen [SVWS-Convention in Düsseldorf](/fortbildung/convention) statt.
+Informationen werden vor allem über die Fachberater-Koordinationen der Bezirksregierungen weitergeleitet. Der Austausch findet im [Forum](/neu-im-team/kommunikation#forum-geschutzter-austausch), über die Koordinationen und auf der jährlichen [SVWS-Convention in Düsseldorf](/workshops/convention) statt.
 
 Das öffentliche SVWS Team-Hub bündelt dazu Materialien und Lösungswissen über Bezirksregierungsgrenzen hinweg. Es ist die gemeinsame Wissensdatenbank; Diskussionen und fallbezogener Austausch bleiben in den genannten Kommunikationswegen.

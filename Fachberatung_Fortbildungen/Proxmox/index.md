@@ -4,7 +4,7 @@
 ::: info Veranstaltungsunterlagen – keine vollständige Anleitung
 Diese Seite hält Themen und gegebenenfalls Begleitlinks einer Fortbildung fest. Die mündliche Demonstration ist damit nicht vollständig dokumentiert. Frühere Aussagen zum „aktuellen“ Stand gelten für den damaligen Zusammenhang.
 
-Für die praktische Arbeit: [Proxmox-Schulungsumgebung](/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Proxmox_Schulungsserver/). Fehlende Ausarbeitungen stehen im [Inhaltsstand](/fortbildung/inhaltsstand).
+Für die praktische Arbeit: [Proxmox-Schulungsumgebung](/spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/).
 :::
 
 Inhalte:
@@ -24,4 +24,4 @@ Hinweise:
 
 + Anmeldung per E-Mail erforderlich. Bitte sendet eine E-Mail mit dem Betreff "Anmeldung Proxmox Fortbildung" an <anne.schueller@svws-nrw.de>.
 
-zur [Anleitung](../../Fachberatung_Anleitungen/Test-_und_Schulungsserver/Proxmox_Schulungsserver/Proxmox_Installation/index.md)
+zur [Anleitung](../../spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/Proxmox_Installation/index.md)

@@ -1,6 +1,6 @@
 # Verbindlicher Redaktions- und Veröffentlichungsworkflow
 
-Dieser Ablauf gilt für die Mitarbeit an dieser Dokumentation. Das zugehörige offizielle Repository erreichen Sie über das GitHub-Symbol im Kopfmenü. Die technischen Arbeitsschritte stehen in [Mitarbeiten](/hilfe/mitarbeiten), die Schreibregeln unter [Artikel schreiben und bearbeiten](/hilfe/artikel-schreiben).
+Dieser Ablauf gilt für die Mitarbeit an dieser Dokumentation. Das zugehörige offizielle Repository erreichen Sie über das GitHub-Symbol im Kopfmenü. Die technischen Arbeitsschritte stehen in [Mitarbeiten](/hilfe/redaktion/mitarbeiten), die Schreibregeln unter [Artikel schreiben und bearbeiten](/hilfe/redaktion/artikel-schreiben).
 
 **Was nach `dev` gemergt wird, muss grundsätzlich veröffentlichungsfähig sein.** Unfertige Arbeiten bleiben auf einem eigenen Arbeitsbranch oder in einem PR-Entwurf. Ein Merge nach `dev` darf keine noch ausstehende fachliche Ergänzung oder Fehlerbehebung voraussetzen.
 

@@ -1,7 +1,7 @@
 # Fortbildungsarchiv & bisherige Angebote {#mikrofortbildungen-fur-fachberater}
 
 ::: info Einordnung der Termine
-Die folgende Terminreihe von Februar bis Juli 2026 ist abgeschlossen. Die Materialien bleiben zum Nachlesen erhalten. Angebote „auf Anfrage“ können weiterhin über das Team angefragt werden. Die zentrale Übersicht findest Du unter [Fortbildung & Austausch](/fortbildung/).
+Die folgende Terminreihe von Februar bis Juli 2026 ist abgeschlossen. Die Materialien bleiben zum Nachlesen erhalten. Angebote „auf Anfrage“ können weiterhin über das Team angefragt werden. Die zentrale Übersicht findest Du unter [Fortbildung & Austausch](/workshops/).
 :::
 
 ### Ablauf der Fortbildungen:
@@ -20,7 +20,7 @@ Die folgende Terminreihe von Februar bis Juli 2026 ist abgeschlossen. Die Materi
 
 ## Wie Du die Materialien nutzt
 
-Die verlinkten Seiten sind überwiegend Veranstaltungsunterlagen mit Agenda und Begleitlinks. Sie sind nicht automatisch vollständige Anleitungen. [Lernwege](/fortbildung/lernwege) führen zu praktisch nutzbaren Schrittfolgen; der [Inhaltsstand](/fortbildung/inhaltsstand) benennt offene Nachbereitungen. Datum und damalige Themen bleiben unten erhalten.
+Die verlinkten Seiten sind überwiegend Veranstaltungsunterlagen mit Agenda und Begleitlinks. Sie sind nicht automatisch vollständige Anleitungen. Datum und damalige Themen bleiben unten erhalten.
 
 ## Übersicht - Fortbildungen
 

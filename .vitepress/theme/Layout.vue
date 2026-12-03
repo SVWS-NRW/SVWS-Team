@@ -7,23 +7,23 @@ import VPHome from 'vitepress/dist/client/theme-default/components/VPHome.vue'
 import ArticlePrintIcon from './ArticlePrintIcon.vue'
 import SiteFooter from './SiteFooter.vue'
 import { articleIndexSelection } from './article-index-state'
-import { data as articles } from '../../hilfe/artikel.data.mjs'
+import { data as articles } from '../../hilfe/redaktion/artikel.data.mjs'
 import { articleIndexLink } from '../article-index.mjs'
 
 const data = useData()
 const { page, theme, frontmatter } = data
 const mounted = ref(false)
 onMounted(() => { mounted.value = true })
-const indexMode = computed(() => page.value.relativePath === 'hilfe/alle-artikel.md' || (mounted.value && articleIndexSelection.value))
+const indexMode = computed(() => page.value.relativePath === 'hilfe/redaktion/alle-artikel.md' || (mounted.value && articleIndexSelection.value))
 const indexHome = computed(() => indexMode.value && frontmatter.value.layout === 'home')
 const helpSidebar = computed(() => theme.value.sidebar['/hilfe/'].map(group => ({
   ...group,
-  items: group.items.map(item => item.link === '/hilfe/alle-artikel'
-    ? { ...item, collapsed: false, items: articles.map(article => ({
+  items: group.items.map(item => item.link === '/hilfe/redaktion/' ? { ...item, collapsed: false, items: item.items.map(child => child.link === '/hilfe/redaktion/alle-artikel'
+    ? { ...child, collapsed: false, items: articles.map(article => ({
       text: article.title.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'),
       link: articleIndexLink(article.url)
     })) }
-    : item)
+    : child) } : item)
 })))
 const position = computed(() => articles.findIndex(article =>
   decodeURI(article.url) === '/' + page.value.relativePath.replace(/index\.md$/, '').replace(/\.md$/, '.html')

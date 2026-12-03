@@ -10,7 +10,7 @@ import { recentTips } from './recent.mjs';
 import { footerFor } from './navigation.mjs';
 import { configureMarkdown, containerLabels } from './markdown.mjs';
 
-const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx'].filter(Boolean).join(',');
+const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx', 'sh'].filter(Boolean).join(',');
 process.env.VITE_EXTRA_EXTENSIONS = extraExtensions;
 prepareImageCatalog();
 
@@ -24,10 +24,10 @@ export default defineConfig({
         description: 'Wissen, Schulungsmaterial und Austausch für Fachberatung und Moderation rund um SchILD-NRW und den SVWS-Server.',
         lastUpdated: true,
         transformPageData(pageData) {
-            if (['index.md', 'wissen/aktuelles.md'].includes(pageData.relativePath)) {
+            if (pageData.relativePath === 'index.md') {
                 pageData.frontmatter.latestTips = recentTips([
-                    { product: 'SchILD', source: readFileSync('wissen/schild-tipps.md', 'utf8') },
-                    { product: 'SVWS', source: readFileSync('wissen/svws-tipps.md', 'utf8') },
+                    { product: 'SchILD', source: readFileSync('tipps/schild-tipps.md', 'utf8') },
+                    { product: 'SVWS', source: readFileSync('tipps/svws-tipps.md', 'utf8') },
                 ]);
             }
             if (pageData.frontmatter.layout === 'home') pageData.frontmatter.pageClass = 'schild-home';
@@ -35,7 +35,7 @@ export default defineConfig({
                 Object.assign(pageData.frontmatter, footerFor(navigation, '/' + pageData.relativePath));
             }
         },
-        srcExclude: ['README.md', 'CONTRIBUTING.md', 'WORKFLOW.md', 'scripts/**', 'redaktion/**', 'node_modules/**', 'tmp/**', 'test-results/**', 'PORTAL-REDAKTION.md', 'tests/**', '**/notes.md'],
+        srcExclude: ['README.md', 'CONTRIBUTING.md', 'WORKFLOW.md', 'scripts/**', 'redaktion/README.md', 'redaktion/archiv/**', 'redaktion/beispiele/**', 'node_modules/**', 'tmp/**', 'test-results/**', 'PORTAL-REDAKTION.md', 'tests/**', '**/notes.md'],
         markdown: {
             container: containerLabels,
             image: { lazyLoading: true },
