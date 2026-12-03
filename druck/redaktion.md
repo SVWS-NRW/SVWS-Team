@@ -1,5 +1,5 @@
 ---
-title: Wissen & Links – Druckansicht
+title: Redaktion – Druckansicht
 search: false
 outline: false
 prev: false
@@ -7,9 +7,9 @@ next: false
 ---
 
 <script setup>
-import { data } from './wissen-links.data.mjs'
+import { data } from './redaktion.data.mjs'
 </script>
 
-# Wissen & Links – Druckansicht
+# Redaktion – Druckansicht
 
 <SectionPrintBook :articles="data.articles" :title="data.title" />

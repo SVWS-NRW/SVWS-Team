@@ -19,4 +19,4 @@ Die [Schulungsumgebung](/Fachberatung_Anleitungen/Test-_und_Schulungsserver/) is
 
 ## Auf dem Laufenden bleiben
 
-Prüfe vor einer Schulung [aktuelle Hinweise](/wissen/aktuelles.html) und die Programmstände. Nutze [Fortbildung](/fortbildung/lernwege.html), wenn Du ein Tool oder einen Ablauf noch nicht sicher beherrschst. Eine neue Funktion zuerst selbst erproben und erst danach zum verpflichtenden Schulungsbestandteil machen.
+Prüfe vor einer Schulung [aktuelle Hinweise](/tipps/) und die Programmstände. Nutze [Workshopmaterialien](/workshops/), wenn Du ein Tool oder einen Ablauf noch nicht sicher beherrschst. Eine neue Funktion zuerst selbst erproben und erst danach zum verpflichtenden Schulungsbestandteil machen.

@@ -20,7 +20,7 @@ npm run docs:dev
 
 Bearbeite die Markdown-Dateien auf einem eigenen Arbeitsbranch und reiche Deine Änderung als Pull Request gegen `dev` ein. Den Merge übernimmt die zuständige Redaktion.
 
-In der Rubrik **Hilfe** findest Du [Artikel schreiben und bearbeiten](./hilfe/artikel-schreiben.md) und [Markdown und Gestaltung](./hilfe/markdown-und-gestaltung.md). Die Anleitung zur [Mitarbeit](./CONTRIBUTING.md) erklärt auch, wie Du Artikel über GitHub oder VS Code im Browser öffnest. Der [Redaktions- und Veröffentlichungsworkflow](./WORKFLOW.md) beschreibt die Prüfungen und Freigaben.
+In der Rubrik **Redaktion** findest Du [Artikel schreiben und bearbeiten](./redaktion/artikel-schreiben.md) und [Markdown und Gestaltung](./redaktion/markdown-und-gestaltung.md). Die Anleitung zur [Mitarbeit](./CONTRIBUTING.md) erklärt auch, wie Du Artikel über GitHub oder VS Code im Browser öffnest. Der [Redaktions- und Veröffentlichungsworkflow](./WORKFLOW.md) beschreibt die Prüfungen und Freigaben.
 
 ## Prüfen
 
@@ -63,7 +63,7 @@ Bei einem Merge nach `master` baut und prüft der [Veröffentlichungsworkflow](.
 
 ## Wartung
 
-- Konfiguration, Menüs und Theme liegen unter `.vitepress/`. Redaktionshilfen, Bilderkatalog und Rubrikdruck liegen unter `hilfe/`, `bilder/` und `druck/`.
+- Konfiguration, Menüs und Theme liegen unter `.vitepress/`. Redaktionshilfen, Bilderkatalog und Rubrikdruck liegen unter `redaktion/`, `bilder/` und `druck/`.
 - Neue öffentliche Bilder legst Du unter `public/bilder/` ab, neue Downloads unter `public/dateien/`. Bestehende Artikel verwenden zum Teil Medien in ihren eigenen Verzeichnissen.
 - Prüfe Paketupdates mit `npm audit`, Build, Linkprüfung und bei Änderungen an der Werkzeugkette auch im Browser. Lokale Ausgaben liegen unter `test-results/` und `.vitepress/`.
 

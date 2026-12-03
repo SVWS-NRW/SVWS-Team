@@ -38,7 +38,7 @@ try{
   const response=await page.goto(base+route,{waitUntil:'networkidle'})
   assert.equal(response.status(),200,route)
  }
- const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Neu im Team','Fachberatung','Moderation','Datenbanken','Fortbildung','Wissen & Links','Hilfe']
+ const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Tipps','Neu im Team','Fachberatung','Moderation','Datenbanken','Workshops','Redaktion']
  await page.setViewportSize({width:1440,height:900})
  await view('/')
  for(const [label,route] of [['Impressum','impressum'],['Datenschutzerklärung','datenschutz'],['Barrierefreiheitserklärung','barrierefreiheit'],['Leichte Sprache','leichtesprache'],['Lizenz','LICENSE']]){
@@ -66,7 +66,7 @@ try{
   const entries=(await sidebar.locator('.VPSidebarItem.level-1 > .item a').allTextContents()).map(text=>text.trim())
   if(section.link==='/neu-im-team/'){
    assert.equal((await sidebar.locator('.VPSidebarItem.level-0 > .item').innerText()).trim(),'Neu im Team')
-   assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit'])
+   assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit','Wichtige Links'])
   }
   if(section.link==='/Datenbanken/'){
    assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken','Problemdatenbanken'])
@@ -88,15 +88,15 @@ try{
  }
  await view('/technik/')
  await page.waitForURL('**/Datenbanken/')
- const article='/hilfe/github-editor.html'
+ const article='/redaktion/github-editor.html'
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:900})
   await view(article)
   const controls=page.locator('h1 .article-print-controls')
   await controls.waitFor()
   assert.deepEqual(await controls.locator('a').evaluateAll(links=>links.map(link=>link.href)),[
-   'https://github.com/'+project.repo+'/edit/dev/hilfe/github-editor.md',
-   'https://github.dev/'+project.repo+'/blob/dev/hilfe/github-editor.md'
+   'https://github.com/'+project.repo+'/edit/dev/redaktion/github-editor.md',
+   'https://github.dev/'+project.repo+'/blob/dev/redaktion/github-editor.md'
   ])
   for(const dark of [false,true]){
    await page.evaluate(value=>document.documentElement.classList.toggle('dark',value),dark)
@@ -108,16 +108,16 @@ try{
   await controls.locator('button').click()
   await page.waitForFunction(()=>window.__printCount===1)
  }
- await view('/hilfe/mitarbeiten.html')
+ await view('/redaktion/mitarbeiten.html')
  await page.locator('.article-editor-link').first().waitFor()
  assert.equal(await page.locator('.article-editor-link').first().getAttribute('href'),'https://github.com/'+project.repo+'/edit/dev/CONTRIBUTING.md')
- await view('/hilfe/redaktionsworkflow.html')
+ await view('/redaktion/redaktionsworkflow.html')
  await page.locator('.article-editor-link').first().waitFor()
  assert.equal(await page.locator('.article-editor-link').first().getAttribute('href'),'https://github.com/'+project.repo+'/edit/dev/WORKFLOW.md')
- await view('/hilfe/alle-artikel.html')
+ await view('/redaktion/alle-artikel.html')
  assert.ok(await page.locator('.article-index a').count()>10)
  assert.match(await page.locator('.article-index a').first().getAttribute('href'),/artikel=az/)
- await view('/hilfe/github-editor.html?artikel=az')
+ await view('/redaktion/github-editor.html?artikel=az')
  await page.locator('.article-editor-link').first().waitFor()
  await page.locator('#VPSidebarNav a[href*="artikel=az"]').first().waitFor({state:'attached'})
  await view('/bilder/')
@@ -130,7 +130,7 @@ try{
   assert.ok(await page.locator('.book-toc li').count()>0,link)
   assert.equal(await page.locator('.article-print-controls').count(),0)
  }
- for(const route of ['/druck/hilfe.html', project.repo.endsWith('SVWS-Schulungen') ? '/druck/arnsberg.html' : '/druck/datenbanken-installation.html']){
+ for(const route of ['/druck/redaktion.html', project.repo.endsWith('SVWS-Schulungen') ? '/druck/arnsberg.html' : '/druck/datenbanken-installation.html']){
   await view(route)
   await page.locator('.book-toolbar button').click()
   await page.waitForFunction(()=>window.__printCount===1)

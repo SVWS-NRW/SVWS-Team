@@ -25,6 +25,6 @@ Mit der [Checkliste für Beratungsanfragen](/beratung/anfrage-vorbereiten) berei
 
 ## Information & Austausch
 
-Informationen werden vor allem über die Fachberater-Koordinationen der Bezirksregierungen weitergeleitet. Der Austausch findet im [Forum](/neu-im-team/kommunikation#forum-geschutzter-austausch), über die Koordinationen und auf der jährlichen [SVWS-Convention in Düsseldorf](/fortbildung/convention) statt.
+Informationen werden vor allem über die Fachberater-Koordinationen der Bezirksregierungen weitergeleitet. Der Austausch findet im [Forum](/neu-im-team/kommunikation#forum-geschutzter-austausch), über die Koordinationen und auf der jährlichen [SVWS-Convention in Düsseldorf](/workshops/convention) statt.
 
 Das öffentliche SVWS Team-Hub bündelt dazu Materialien und Lösungswissen über Bezirksregierungsgrenzen hinweg. Es ist die gemeinsame Wissensdatenbank; Diskussionen und fallbezogener Austausch bleiben in den genannten Kommunikationswegen.

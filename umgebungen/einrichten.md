@@ -14,7 +14,7 @@ Prüfe zuerst die [Auswahl der Umgebung](./auswahl.md). Benötigt werden geeigne
 | Windows-Einrichtung in der SchILD3-Doku nachvollziehen | [Installation von SVWS-Server und SchILD-NRW 3](https://schild3.svws-nrw.de/administration/installation/installation-svws-server-und-schild-nrw-3.html) |
 | SchILD-NRW 3 verbinden | [SVWS-Dokumentation: SchILD-NRW 3](https://doku.svws-nrw.de/deployment/Schild-NRW3/) |
 | Linux oder Docker bewusst auswählen | [Offizielle Installationsmethoden](https://doku.svws-nrw.de/deployment/) |
-| Programme, Releases und weitere Dokumentationen finden | [Wichtige Links](/wissen/links) |
+| Programme, Releases und weitere Dokumentationen finden | [Wichtige Links](/neu-im-team/links) |
 
 Die neue Adresse der SchILD3-Dokumentation wird in der Linksammlung ergänzt, sobald sie verlässlich erreichbar ist. Eine erwartete Adresse ersetzt keine verfügbare Anleitung.
 

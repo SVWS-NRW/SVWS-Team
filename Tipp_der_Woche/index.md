@@ -4,8 +4,8 @@ Die veröffentlichten Beiträge findest Du jetzt in zwei getrennten Sammlungen:
 
 | Sammlung | Inhalt |
 | --- | --- |
-| [SchILD-Tipps](/wissen/schild-tipps) | Veröffentlichte SchILD-Tipps nach Datum |
-| [SVWS-Tipps](/wissen/svws-tipps) | Veröffentlichte SVWS-Hinweise nach Datum |
+| [SchILD-Tipps](/tipps/schild-tipps) | Veröffentlichte SchILD-Tipps nach Datum |
+| [SVWS-Tipps](/tipps/svws-tipps) | Veröffentlichte SVWS-Hinweise nach Datum |
 
 Suchst Du nach einem bestimmten Fehlerbild? Die [thematische Problemlösungssammlung](/beratung/probleme) führt Dich direkt zu passenden Artikeln.
 
