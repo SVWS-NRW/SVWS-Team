@@ -6,7 +6,7 @@ Du kannst einen SchILD2-Ausgangsbestand öffnen, seinen Zustand prüfen und die 
 
 ## 1. Den SchILD2-Arbeitsplatz vorbereiten
 
-Beschaffe SchILD-NRW 2 und ergänzende Werkzeuge über die offiziellen [Downloads und Dokumentationen](/wissen/links). Richte eine eigene Testinstallation und eine Kopie des Ausgangsbestands ein. Dokumentiere Programmversion und Verbindung, damit Du nicht versehentlich den Schulbestand öffnest.
+Beschaffe SchILD-NRW 2 und ergänzende Werkzeuge über die offiziellen [Downloads und Dokumentationen](/neu-im-team/links). Richte eine eigene Testinstallation und eine Kopie des Ausgangsbestands ein. Dokumentiere Programmversion und Verbindung, damit Du nicht versehentlich den Schulbestand öffnest.
 
 Öffne zunächst eine bekannte Testdatenbank. Prüfe Schulnummer, Schulform, Abschnitt und den benötigten Arbeitsablauf. Für einen konkreten Fall folgt die [geschützte Übernahme](../Datenbanken/problemdatenbanken.md).
 

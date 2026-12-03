@@ -13,7 +13,7 @@
 | [Fachberatersuche](https://www.svws.nrw.de/service/fachberatersuche) | Zuständigkeit für eine Schule finden |
 | [Service und Zuständigkeiten](https://www.svws.nrw.de/service-0) | Fachberatersuche, Forum und zuständige Unterstützungsangebote |
 | [Fortbildungen für Schulen](https://www.svws.nrw.de/service/fortbildungen) | Fortbildungsangebote für Schulen finden |
-| [Interne Teamangebote](/fortbildung/) | Fortbildungen und Austausch für das Fachberatungsteam finden |
+| [Interne Teamangebote](/workshops/) | Fortbildungen und Austausch für das Fachberatungsteam finden |
 | [support@svws-nrw.de](mailto:support@svws-nrw.de) | Zentrale Kontaktadresse für das Team |
 
 ## Teststände & Werkzeuge

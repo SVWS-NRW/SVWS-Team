@@ -2,7 +2,7 @@
 
 Der **Stift** neben dem Drucksymbol öffnet den GitHub-Dateieditor für den angezeigten Artikel. Dieser Weg eignet sich für kleine Textänderungen an einer Datei. Sie benötigen ein GitHub-Konto und müssen kein Programm installieren. Die Bilder zeigen den Ablauf mit Schreibzugriff auf das Dokumentationsrepository. Ohne diesen Zugriff kann GitHub stattdessen zunächst einen Fork, also eine eigene Repository-Kopie, anbieten.
 
-Speichern Sie Ihren Vorschlag in einem eigenen **Branch** und reichen Sie ihn als **Pull Request gegen `dev`** ein. Dadurch können die Verantwortlichen die Änderung vor der Übernahme prüfen. Weitere Erläuterungen stehen unter [An der Dokumentation mitarbeiten](/hilfe/mitarbeiten).
+Speichern Sie Ihren Vorschlag in einem eigenen **Branch** und reichen Sie ihn als **Pull Request gegen `dev`** ein. Dadurch können die Verantwortlichen die Änderung vor der Übernahme prüfen. Weitere Erläuterungen stehen unter [An der Dokumentation mitarbeiten](/redaktion/mitarbeiten).
 
 Die Bildschirmbeispiele zeigen die SchILD-NRW-2-Dokumentation. Die Schritte gelten auch hier. Die Schaltflächen dieser Dokumentation öffnen das Repository SVWS-Team.
 
@@ -16,7 +16,7 @@ Die Bildschirmbeispiele zeigen die SchILD-NRW-2-Dokumentation. Die Schritte gelt
 
 ### 2. Den Text bearbeiten
 
-Korrigieren oder ergänzen Sie den Text. Unter **Preview** können Sie die Markdown-Darstellung kontrollieren. Erhalten Sie bestehende Bildpfade und Linkziele, wenn Sie nur Text ändern möchten. Die Seite [Markdown und Gestaltung](/hilfe/markdown-und-gestaltung) erläutert die Schreibweise von Überschriften, Links und Bildern.
+Korrigieren oder ergänzen Sie den Text. Unter **Preview** können Sie die Markdown-Darstellung kontrollieren. Erhalten Sie bestehende Bildpfade und Linkziele, wenn Sie nur Text ändern möchten. Die Seite [Markdown und Gestaltung](/redaktion/markdown-und-gestaltung) erläutert die Schreibweise von Überschriften, Links und Bildern.
 
 ![Die Datei des Artikels ist im GitHub-Editor geöffnet.](/bilder/hilfe/bearbeiten/github-text-bearbeiten.png)
 
@@ -56,6 +56,6 @@ Eine Administratorin oder ein Administrator prüft den Vorschlag und übernimmt 
 
 ## Weiterführende Hilfe
 
-- [Mit VS Code im Browser bearbeiten](/hilfe/vscode-editor) eignet sich für umfangreichere Änderungen und mehrere Dateien.
-- [Artikel schreiben](/hilfe/artikel-schreiben) beschreibt den Aufbau verständlicher Anleitungen.
+- [Mit VS Code im Browser bearbeiten](/redaktion/vscode-editor) eignet sich für umfangreichere Änderungen und mehrere Dateien.
+- [Artikel schreiben](/redaktion/artikel-schreiben) beschreibt den Aufbau verständlicher Anleitungen.
 - Die [GitHub-Anleitung zum Bearbeiten von Dateien](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files) erläutert den Dateieditor und das Einreichen von Änderungen.

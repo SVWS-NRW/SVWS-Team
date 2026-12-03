@@ -2,7 +2,7 @@
 
 Mit der **VS**-Schaltfläche öffnen Sie die Markdown-Datei eines Artikels direkt in VS Code im Browser. Dort können Sie Texte bearbeiten und Ihren Vorschlag zur Prüfung einreichen. Sie benötigen ein GitHub-Konto; eine Installation ist nicht erforderlich. Die Anleitung zeigt den Ablauf mit Schreibzugriff auf das Dokumentationsrepository. Ohne diesen Zugriff bietet GitHub die Mitarbeit über eine eigene Repository-Kopie, einen sogenannten Fork, an.
 
-Ein eigener **Branch** hält Ihren Vorschlag vom gemeinsamen Arbeitsstand `dev` getrennt. **Commit und Push** speichern ihn auf GitHub. Erst der anschließende **Pull Request** reicht ihn zur Übernahme ein. Die Begriffe und weitere Hilfen finden Sie unter [An der Dokumentation mitarbeiten](/hilfe/mitarbeiten).
+Ein eigener **Branch** hält Ihren Vorschlag vom gemeinsamen Arbeitsstand `dev` getrennt. **Commit und Push** speichern ihn auf GitHub. Erst der anschließende **Pull Request** reicht ihn zur Übernahme ein. Die Begriffe und weitere Hilfen finden Sie unter [An der Dokumentation mitarbeiten](/redaktion/mitarbeiten).
 
 Die Bildschirmbeispiele zeigen die SchILD-NRW-2-Dokumentation. Die Schritte gelten auch hier. Die Schaltflächen dieser Dokumentation öffnen das Repository SVWS-Team.
 
@@ -16,7 +16,7 @@ Die Bildschirmbeispiele zeigen die SchILD-NRW-2-Dokumentation. Die Schritte gelt
 
 ### 2. Den Artikel bearbeiten
 
-Ändern Sie den Text im geöffneten Editor. Die Datei enthält Markdown: Überschriften beginnen beispielsweise mit `#`. Lassen Sie bestehende Bildpfade und Linkziele erhalten, wenn Sie nur den Text verbessern möchten. Beispiele finden Sie unter [Markdown und Gestaltung](/hilfe/markdown-und-gestaltung).
+Ändern Sie den Text im geöffneten Editor. Die Datei enthält Markdown: Überschriften beginnen beispielsweise mit `#`. Lassen Sie bestehende Bildpfade und Linkziele erhalten, wenn Sie nur den Text verbessern möchten. Beispiele finden Sie unter [Markdown und Gestaltung](/redaktion/markdown-und-gestaltung).
 
 ![Die Markdown-Datei des Artikels ist in VS Code zur Bearbeitung geöffnet.](/bilder/hilfe/bearbeiten/vscode-text-bearbeiten.png)
 
@@ -106,6 +106,6 @@ Eine Administratorin oder ein Administrator prüft den Pull Request und übernim
 
 ## Weiterführende Hilfe
 
-- [Mit dem GitHub-Editor bearbeiten](/hilfe/github-editor) erklärt den kürzeren Weg für einzelne Dateien.
-- [Artikel schreiben](/hilfe/artikel-schreiben) hilft beim Aufbau verständlicher Anleitungen.
+- [Mit dem GitHub-Editor bearbeiten](/redaktion/github-editor) erklärt den kürzeren Weg für einzelne Dateien.
+- [Artikel schreiben](/redaktion/artikel-schreiben) hilft beim Aufbau verständlicher Anleitungen.
 - Die [GitHub-Anleitung zu VS Code im Browser](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor) erläutert Branches und Quellcodeverwaltung.

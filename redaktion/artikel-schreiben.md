@@ -4,9 +4,9 @@ title: Artikel schreiben und bearbeiten
 
 # Artikel schreiben und bearbeiten
 
-Schreiben Sie so, dass auch Personen ohne Vorkenntnisse den beschriebenen Arbeitsschritt verstehen. Diese Hinweise gelten für neue Artikel und für die Überarbeitung bestehender Texte. Kopierbare Bausteine finden Sie unter [Markdown und Gestaltung](/hilfe/markdown-und-gestaltung).
+Schreiben Sie so, dass auch Personen ohne Vorkenntnisse den beschriebenen Arbeitsschritt verstehen. Diese Hinweise gelten für neue Artikel und für die Überarbeitung bestehender Texte. Kopierbare Bausteine finden Sie unter [Markdown und Gestaltung](/redaktion/markdown-und-gestaltung).
 
-Den Weg vom Bearbeiten bis zum geprüften Änderungsvorschlag erläutern [Mit VS Code im Browser bearbeiten](/hilfe/vscode-editor) und [Mit dem GitHub-Editor bearbeiten](/hilfe/github-editor). Einen Überblick bietet [An der Dokumentation mitarbeiten](/hilfe/mitarbeiten).
+Den Weg vom Bearbeiten bis zum geprüften Änderungsvorschlag erläutern [Mit VS Code im Browser bearbeiten](/redaktion/vscode-editor) und [Mit dem GitHub-Editor bearbeiten](/redaktion/github-editor). Einen Überblick bietet [An der Dokumentation mitarbeiten](/redaktion/mitarbeiten).
 
 ## Eine klare Aufgabe beschreiben
 
@@ -96,7 +96,7 @@ Erhalten Sie bestehende Artikeladressen und benötigte Abschnittsanker. Prüfen 
 
 Ordnen Sie den Artikel einem passenden Themenbereich zu und verlinken Sie ihn in dessen Übersicht oder Menü. Der Speicherort allein erzeugt keinen Menüeintrag. Wo es sinnvoll ist, kann zusätzlich die Programmreferenz auf denselben Fachartikel verweisen; dafür ist keine zweite Kopie des Artikels nötig.
 
-Veröffentlichte Seiten erscheinen automatisch unter [Alle Artikel A–Z](/hilfe/alle-artikel) und werden von der lokalen Suche erfasst. Die technischen Schritte für Dateien, Menüeinträge, lokale Vorschau und Pull Requests stehen unter [An der Dokumentation mitarbeiten](/hilfe/mitarbeiten).
+Veröffentlichte Seiten erscheinen automatisch unter [Alle Artikel A–Z](/redaktion/alle-artikel) und werden von der lokalen Suche erfasst. Die technischen Schritte für Dateien, Menüeinträge, lokale Vorschau und Pull Requests stehen unter [An der Dokumentation mitarbeiten](/redaktion/mitarbeiten).
 
 ## Vor dem Einreichen gegenlesen
 

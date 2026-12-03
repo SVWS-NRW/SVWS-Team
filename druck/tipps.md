@@ -1,5 +1,5 @@
 ---
-title: Hilfe – Druckansicht
+title: Tipps – Druckansicht
 search: false
 outline: false
 prev: false
@@ -7,9 +7,9 @@ next: false
 ---
 
 <script setup>
-import { data } from './hilfe.data.mjs'
+import { data } from './tipps.data.mjs'
 </script>
 
-# Hilfe – Druckansicht
+# Tipps – Druckansicht
 
 <SectionPrintBook :articles="data.articles" :title="data.title" />
