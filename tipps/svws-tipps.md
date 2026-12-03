@@ -1,6 +1,6 @@
 # SVWS-Tipps
 
-Hier findest Du die veröffentlichten SVWS-Hinweise nach Datum. Suchst Du nach einem bestimmten Fehlerbild? Die [**thematische Problemlösungssammlung**](/beratung/probleme) führt Dich direkt zu passenden Artikeln.
+Hier findest Du die veröffentlichten SVWS-Hinweise nach Datum.
 
 **Programmstand beachten**
 

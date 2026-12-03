@@ -11,7 +11,7 @@ Du findest die passende Erklärung und kannst einen Vergleich für Beratung oder
 | Den älteren SchILD2-Arbeitsablauf vergleichen | [SchILD2-Doku](https://schild2.svws-nrw.de/) |
 | Geänderte Konzepte im SVWS-Client | [Offizielle Übersicht „Was ist neu?“](https://doku.svws-nrw.de/svws-client/dokumentationsartikel/%C3%A4nderungen/) |
 | Datenübernahme und Einrichtung einordnen | [SVWS-Installationsdokumentation](https://doku.svws-nrw.de/deployment/) |
-| Aktuelle Dokumentationsadressen prüfen | [Wichtige Links](/neu-im-team/links) |
+| Aktuelle Dokumentationsadressen prüfen | [Wichtige Links](/hilfe/links) |
 
 ## Einen Vergleich durchführen
 

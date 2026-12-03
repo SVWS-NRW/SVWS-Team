@@ -3,7 +3,7 @@ from pathlib import Path
 import json, os, shutil, subprocess, tempfile, unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SECTION = ROOT / "Fachberatung_Anleitungen/Test-_und_Schulungsserver"
+SECTION = ROOT / "spielwiese/schulungsumgebungen"
 SHELL = os.environ.get("FBM_BASH", "bash")
 
 class ScriptChecks(unittest.TestCase):

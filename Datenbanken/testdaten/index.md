@@ -1,6 +1,6 @@
 # Testdatenbanken
 
-Hier findest Du alle Testdatenbanken nach Schulform. Wähle einen passenden Bestand und lade ihn über den Dateinamen herunter. Die [Anleitung zum Einspielen](/umgebungen/testdaten) hilft Dir bei der Einrichtung.
+Hier findest Du alle Testdatenbanken nach Schulform. Wähle einen passenden Bestand und lade ihn über den Dateinamen herunter. Anleitungen zur Einrichtung findest Du unter [Spielwiese](/spielwiese/).
 
 ## Grundschule {#grundschule}
 

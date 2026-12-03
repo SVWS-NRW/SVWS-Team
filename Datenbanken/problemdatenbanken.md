@@ -30,10 +30,10 @@ Besteht Unklarheit über den erlaubten Weg, kläre ihn über die zuständige Ste
 
 Bewahre die empfangene Ausgangsdatei unverändert und zugriffsbeschränkt auf. Importiere die Arbeitskopie in ein eigenes, eindeutig bezeichnetes Schema der Testumgebung. Vermeide automatisch öffentlich synchronisierte Ablagen und einen gemeinsamen Schulungsserver als Fallablage.
 
-Prüfe nach dem Import Fallkennung, Datenstand und die ausgewählte Verbindung. Verwende keine Root-Zugangsdaten als allgemeinen Übungszugang. Die weitere Untersuchung folgt unter [Datenbankfall bearbeiten](/umgebungen/lokale-analyse).
+Prüfe nach dem Import Fallkennung, Datenstand und die ausgewählte Verbindung. Verwende keine Root-Zugangsdaten als allgemeinen Übungszugang. Halte die Ergebnisse der Untersuchung im geschützten Beratungsfall fest.
 
 ## 5. Den Fall abschließen
 
 Dokumentiere Ergebnis und vereinbarte nächste Schritte. Gib keine bearbeitete Komplettdatenbank ungeprüft in den Schulbetrieb zurück. Eine Übernahme von Änderungen wird gesondert mit der Schule abgestimmt und fachlich geprüft.
 
-Behandle Sicherungen, Arbeitskopien, Exporte, Freigaben und Zugangsdaten nach der vereinbarten Aufbewahrung und Löschung. Für die Weitergabe an die Landesfachberatung nutze den [vorbereiteten Supportweg](/beratung/anfrage-vorbereiten).
+Behandle Sicherungen, Arbeitskopien, Exporte, Freigaben und Zugangsdaten nach der vereinbarten Aufbewahrung und Löschung. Für die Weitergabe an die Landesfachberatung nutze den vorbereiteten Supportweg.

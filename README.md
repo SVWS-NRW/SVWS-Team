@@ -20,7 +20,7 @@ npm run docs:dev
 
 Bearbeite die Markdown-Dateien auf einem eigenen Arbeitsbranch und reiche Deine Änderung als Pull Request gegen `dev` ein. Den Merge übernimmt die zuständige Redaktion.
 
-In der Rubrik **Redaktion** findest Du [Artikel schreiben und bearbeiten](./redaktion/artikel-schreiben.md) und [Markdown und Gestaltung](./redaktion/markdown-und-gestaltung.md). Die Anleitung zur [Mitarbeit](./CONTRIBUTING.md) erklärt auch, wie Du Artikel über GitHub oder VS Code im Browser öffnest. Der [Redaktions- und Veröffentlichungsworkflow](./WORKFLOW.md) beschreibt die Prüfungen und Freigaben.
+In der Rubrik **Redaktion** findest Du [Artikel schreiben und bearbeiten](./hilfe/redaktion/artikel-schreiben.md) und [Markdown und Gestaltung](./hilfe/redaktion/markdown-und-gestaltung.md). Die Anleitung zur [Mitarbeit](./CONTRIBUTING.md) erklärt auch, wie Du Artikel über GitHub oder VS Code im Browser öffnest. Der [Redaktions- und Veröffentlichungsworkflow](./WORKFLOW.md) beschreibt die Prüfungen und Freigaben.
 
 ## Prüfen
 

@@ -30,7 +30,7 @@ Mit einem Account kannst Du Kategorien abonnieren und ungelesene oder unbeantwor
 
 ## Fragen an das Team
 
-Wenn Du mit einem Beratungsfall nicht weiterkommst, erreichst Du die Landesfachberatung mit Anne, David und Jens in der Regel über [support@svws-nrw.de](mailto:support@svws-nrw.de). Auch telefonischer Kontakt ist möglich. IT-Dienstleister werden ebenfalls durch die Landesfachberatung betreut. Für Zuständigkeiten hilft Dir die [Rollenübersicht](./rollen.md), für die Vorbereitung einer Rückfrage die [Checkliste für Beratungsfälle](/beratung/anfrage-vorbereiten).
+Wenn Du mit einem Beratungsfall nicht weiterkommst, erreichst Du die Landesfachberatung mit Anne, David und Jens in der Regel über [support@svws-nrw.de](mailto:support@svws-nrw.de). Auch telefonischer Kontakt ist möglich. IT-Dienstleister werden ebenfalls durch die Landesfachberatung betreut. Für Zuständigkeiten hilft Dir die [Rollenübersicht](./rollen.md).
 
 ## An Dokumentation & Entwicklung mitarbeiten
 
