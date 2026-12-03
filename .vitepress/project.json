@@ -3,17 +3,14 @@
   "site": "SVWS Team-Hub",
   "articleRoots": [
     "Datenbanken",
-    "Fachberatung_Anleitungen",
     "Fachberatung_Fortbildungen",
     "Tipp_der_Woche",
-    "beratung",
     "workshops",
-    "moderation",
     "neu-im-team",
     "technik",
-    "umgebungen",
     "tipps",
-    "redaktion",
-    "bilder"
+    "bilder",
+    "spielwiese",
+    "hilfe"
   ]
 }

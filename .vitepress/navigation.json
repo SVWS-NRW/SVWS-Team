@@ -17,101 +17,6 @@
       {
         "text": "Zusammenarbeit",
         "link": "/neu-im-team/rollen"
-      },
-      {
-        "text": "Wichtige Links",
-        "link": "/neu-im-team/links"
-      }
-    ],
-    "schulungen": [
-      {
-        "text": "Rubrik drucken",
-        "link": "/druck/moderation",
-        "description": "Alle Artikel der Rubrik als Druckansicht."
-      },
-      {
-        "text": "Übersicht",
-        "link": "/moderation/",
-        "description": "Eine Schulung planen, durchführen und nachbereiten.",
-        "collapsed": true
-      },
-      {
-        "text": "Schulung vorbereiten",
-        "link": "/moderation/vorbereiten",
-        "description": "Lernziele, Material und Raum abstimmen."
-      },
-      {
-        "text": "Schulung durchführen",
-        "link": "/moderation/durchfuehren",
-        "description": "Aufgaben anleiten und Lernfortschritt prüfen."
-      },
-      {
-        "text": "Schulung nachbereiten",
-        "link": "/moderation/nachbereiten",
-        "description": "Ergebnisse sichern und den Raum übergeben."
-      },
-      {
-        "text": "Schulungsvorlagen",
-        "link": "/moderation/vorlagen",
-        "description": "Vorlagen für Ablauf, Aufgaben und Moderationsmaterial."
-      },
-      {
-        "text": "Material weiterentwickeln",
-        "link": "/moderation/material-pflegen",
-        "description": "Erprobte Aufgaben und Anleitungen pflegen."
-      },
-      {
-        "text": "Schulungsumgebung",
-        "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "Arbeitsplätze & lokale VMs",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/VirtuaBox_SchulungsClient/",
-            "description": "Planung: vorhandene PCs oder mitgebrachte Laptops; Arbeitsplatz und Server-VM unterscheiden."
-          },
-          {
-            "text": "VirtualBox und Debian-VM",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/VirtuaBox_SchulungsClient/Virtualbox_Installation/",
-            "description": "Lokaler Weg: Hypervisor auf Windows, Serverbetriebssystem in der VM; passende Netzmodi wählen."
-          },
-          {
-            "text": "Windows-Testserver",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Windows_Testserver/",
-            "description": "Lokaler Weg: SVWS-Server und MariaDB direkt auf Windows, SchILD-NRW 3 zusätzlich einrichten."
-          },
-          {
-            "text": "Docker-Schulungsserver",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Docker_Schulungsserver/",
-            "description": "Zentral oder in einer VM: ein bewusst versioniertes Projekt aus SVWS-Server und MariaDB."
-          },
-          {
-            "text": "Proxmox-Schulungsserver",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Proxmox_Schulungsserver/",
-            "description": "Raumserver: Gäste und Arbeitsplätze zuordnen; VM als Standard, LXC als eigene Alternative."
-          },
-          {
-            "text": "Proxmox installieren",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Proxmox_Schulungsserver/Proxmox_Installation/",
-            "description": "Nur Hostadministration: Hypervisor, Storage und Netz vorbereiten; keine SVWS-Installation auf dem Host."
-          },
-          {
-            "text": "SVWS-Tools ergänzen",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/SVWS-Tools/",
-            "description": "Benötigte Anwendungen ergänzen; statische Apps und zusätzliche Serverdienste unterscheiden."
-          },
-          {
-            "text": "Wartung & Rücksetzen",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Moderatoren_Schulungsserver/Wartung",
-            "description": "Betrieb: einzelne Übungsstände wiederherstellen, Updates prüfen; historische Raumoberfläche einordnen."
-          },
-          {
-            "text": "Skripte & Prüfstatus",
-            "link": "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/",
-            "description": "Gezielte Werkzeuge, Ausführungsorte, Parameter und belastbare Grenzen der Skriptprüfung."
-          }
-        ],
-        "description": "Räume mit vorhandenen PCs oder mitgebrachten Laptops vorbereiten und betreuen."
       }
     ],
     "testdaten": [
@@ -139,201 +44,6 @@
         "text": "Problemdatenbanken",
         "link": "/Datenbanken/problemdatenbanken",
         "description": "SQLite-Sicherungen geschützt austauschen."
-      }
-    ],
-    "beratung": [
-      {
-        "text": "Rubrik drucken",
-        "link": "/druck/fachberatung",
-        "description": "Alle Artikel der Rubrik als Druckansicht."
-      },
-      {
-        "text": "Übersicht",
-        "link": "/beratung/",
-        "description": "Den passenden Beratungsweg wählen."
-      },
-      {
-        "text": "Arbeitsplatz vorbereiten",
-        "link": "/beratung/arbeitsplatz",
-        "description": "Die persönliche Testumgebung zusammenstellen.",
-        "items": [
-          {
-            "text": "Testumgebung",
-            "link": "/umgebungen/",
-            "description": "Den eigenen Beratungsarbeitsplatz vorbereiten.",
-            "collapsed": true,
-            "items": [
-              {
-                "text": "Umgebung wählen",
-                "link": "/umgebungen/auswahl",
-                "description": "Rechner, vorhandenen Server oder VM passend auswählen."
-              },
-              {
-                "text": "PC oder Laptop einrichten",
-                "link": "/umgebungen/einrichten",
-                "description": "Einrichtung mit den aktuellen Wiki-Anleitungen."
-              },
-              {
-                "text": "SchILD2 und Migrationstool",
-                "link": "/umgebungen/schild2",
-                "description": "Ausgangsdaten prüfen und Migrationswege unterscheiden."
-              },
-              {
-                "text": "DBeaver und Access",
-                "link": "/umgebungen/dbeaver",
-                "description": "Verbindungen, Datenanalyse und Reparaturgrenzen."
-              },
-              {
-                "text": "Testdaten einspielen",
-                "link": "/umgebungen/testdaten",
-                "description": "Getrennte Schemata anlegen und fachlich prüfen."
-              },
-              {
-                "text": "Warten und zurücksetzen",
-                "link": "/umgebungen/wartung",
-                "description": "Versionen, Sicherungen und Rückwege beherrschen."
-              }
-            ]
-          },
-          {
-            "text": "Ergänzende Installationsbilder",
-            "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/",
-            "description": "Frühere Bildfolgen mit aktuellen Einstiegshinweisen.",
-            "collapsed": true,
-            "items": [
-              {
-                "text": "SVWS-AdminClient",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/AdminTool/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "DBeaver",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/DBeaver/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "Installationshandout",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/Handout/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "SchILD-NRW 3 installieren",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/Installation_SchILD3/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "SVWS-Server installieren",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/Installation_SVWS/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "Zertifikat installieren",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/Installation_Zertifikat/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "Logdateien",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/Log_Files/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              },
-              {
-                "text": "Sichten im SVWS-Client",
-                "link": "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/SVWS_Client_Sichten/",
-                "description": "Erhaltene Bildfolge; tatsächliche Einstellungen im aktuellen Verfahren prüfen."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "text": "Supportfall bearbeiten",
-        "link": "/beratung/ablauf",
-        "description": "Von der Anfrage zum überprüften Ergebnis.",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "Erstgespräch",
-            "link": "/beratung/erstgespraech",
-            "description": "Anliegen und Umgebung verständlich erfassen."
-          },
-          {
-            "text": "Telefon und Fernhilfe",
-            "link": "/beratung/fernunterstuetzung",
-            "description": "Gemeinsam am Schulrechner eingrenzen."
-          },
-          {
-            "text": "Schulbesuch",
-            "link": "/beratung/schulbesuch",
-            "description": "Vorbereitung, Diagnose und Übergabe vor Ort."
-          },
-          {
-            "text": "Datenbankfall untersuchen",
-            "link": "/umgebungen/lokale-analyse",
-            "description": "Eine Kopie nachvollziehbar analysieren."
-          },
-          {
-            "text": "Ergebnis und Weitergabe",
-            "link": "/beratung/anfrage-vorbereiten",
-            "description": "Lösung prüfen oder Landesfachberatung einbeziehen."
-          }
-        ]
-      },
-      {
-        "text": "Installation und Migration",
-        "link": "/beratung/installation",
-        "description": "Schulinstallation begleiten und Umstieg eingrenzen.",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "Systemüberblick",
-            "link": "/beratung/systemueberblick",
-            "description": "Server, Datenhaltung und Anwendungen auseinanderhalten."
-          },
-          {
-            "text": "Migrationsprobleme",
-            "link": "/beratung/migration",
-            "description": "SchILD2-Ausgangsdaten und SVWS-Ergebnis prüfen."
-          },
-          {
-            "text": "Migrationswege",
-            "link": "/Fachberatung_Anleitungen/DBMigration/",
-            "description": "Die beiden Migrationsschritte unterscheiden."
-          },
-          {
-            "text": "SQL-Fallbeispiel",
-            "link": "/Fachberatung_Anleitungen/DBReparatur/",
-            "description": "Ein konkreter Reparaturfall mit begrenzter Übertragbarkeit."
-          }
-        ]
-      },
-      {
-        "text": "Probleme und Lösungen",
-        "link": "/beratung/probleme",
-        "description": "Nach Fehlerbild zu vorhandenen Hilfen."
-      },
-      {
-        "text": "Technische Vertiefung",
-        "link": "/Fachberatung_Anleitungen/",
-        "description": "Spezialthemen gezielt nachschlagen.",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "API-Beispiele",
-            "link": "/Fachberatung_Anleitungen/API-examples/"
-          },
-          {
-            "text": "Reporting",
-            "link": "/Fachberatung_Anleitungen/Reporting/"
-          },
-          {
-            "text": "Reporting: Beispielreport: Schülerliste",
-            "link": "/Fachberatung_Anleitungen/Reporting/BeispielreportSchuelerliste/"
-          },
-          {
-            "text": "Reporting: Reporting im Überblick",
-            "link": "/Fachberatung_Anleitungen/Reporting/Uebersicht/"
-          }
-        ]
       }
     ],
     "workshops": [
@@ -545,77 +255,159 @@
             "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/tools"
           }
         ]
+      },
+      {
+        "text": "SVWS-Reports",
+        "link": "/tipps/svws-reports/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Übersicht Thymeleaf-Attribute",
+            "link": "/tipps/svws-reports/Uebersicht/"
+          },
+          {
+            "text": "Beispielreport Schülerliste",
+            "link": "/tipps/svws-reports/BeispielreportSchuelerliste/"
+          }
+        ]
       }
     ],
-    "redaktion": [
+    "spielwiese": [
       {
         "text": "Rubrik drucken",
-        "link": "/druck/redaktion",
+        "link": "/druck/spielwiese",
         "description": "Alle Artikel der Rubrik als Druckansicht."
       },
       {
         "text": "Übersicht",
-        "link": "/redaktion/"
+        "link": "/spielwiese/"
       },
       {
-        "text": "Mitarbeiten",
-        "link": "/redaktion/mitarbeiten"
+        "text": "Schulungsumgebungen",
+        "link": "/spielwiese/schulungsumgebungen/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Arbeitsplätze & lokale VMs",
+            "link": "/spielwiese/schulungsumgebungen/VirtuaBox_SchulungsClient/",
+            "description": "Planung: vorhandene PCs oder mitgebrachte Laptops; Arbeitsplatz und Server-VM unterscheiden."
+          },
+          {
+            "text": "VirtualBox und Debian-VM",
+            "link": "/spielwiese/schulungsumgebungen/VirtuaBox_SchulungsClient/Virtualbox_Installation/",
+            "description": "Lokaler Weg: Hypervisor auf Windows, Serverbetriebssystem in der VM; passende Netzmodi wählen."
+          },
+          {
+            "text": "Windows-Testserver",
+            "link": "/spielwiese/schulungsumgebungen/Windows_Testserver/",
+            "description": "Lokaler Weg: SVWS-Server und MariaDB direkt auf Windows, SchILD-NRW 3 zusätzlich einrichten."
+          },
+          {
+            "text": "Docker-Schulungsserver",
+            "link": "/spielwiese/schulungsumgebungen/Docker_Schulungsserver/",
+            "description": "Zentral oder in einer VM: ein bewusst versioniertes Projekt aus SVWS-Server und MariaDB."
+          },
+          {
+            "text": "Proxmox-Schulungsserver",
+            "link": "/spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/",
+            "description": "Raumserver: Gäste und Arbeitsplätze zuordnen; VM als Standard, LXC als eigene Alternative."
+          },
+          {
+            "text": "Proxmox installieren",
+            "link": "/spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/Proxmox_Installation/",
+            "description": "Nur Hostadministration: Hypervisor, Storage und Netz vorbereiten; keine SVWS-Installation auf dem Host."
+          },
+          {
+            "text": "SVWS-Tools ergänzen",
+            "link": "/spielwiese/schulungsumgebungen/SVWS-Tools/",
+            "description": "Benötigte Anwendungen ergänzen; statische Apps und zusätzliche Serverdienste unterscheiden."
+          },
+          {
+            "text": "Wartung & Rücksetzen",
+            "link": "/spielwiese/schulungsumgebungen/Moderatoren_Schulungsserver/Wartung",
+            "description": "Betrieb: einzelne Übungsstände wiederherstellen, Updates prüfen; historische Raumoberfläche einordnen."
+          },
+          {
+            "text": "Skripte & Prüfstatus",
+            "link": "/spielwiese/schulungsumgebungen/Installationsskripte/",
+            "description": "Gezielte Werkzeuge, Ausführungsorte, Parameter und belastbare Grenzen der Skriptprüfung."
+          }
+        ],
+        "description": "Räume mit vorhandenen PCs oder mitgebrachten Laptops vorbereiten und betreuen."
+      }
+    ],
+    "hilfe": [
+      {
+        "text": "Rubrik drucken",
+        "link": "/druck/hilfe",
+        "description": "Alle Artikel der Rubrik als Druckansicht."
       },
       {
-        "text": "Redaktionsworkflow",
-        "link": "/redaktion/redaktionsworkflow"
+        "text": "Übersicht",
+        "link": "/hilfe/"
       },
       {
-        "text": "Mit VS Code bearbeiten",
-        "link": "/redaktion/vscode-editor"
+        "text": "Wichtige Links",
+        "link": "/hilfe/links"
       },
       {
-        "text": "Mit GitHub bearbeiten",
-        "link": "/redaktion/github-editor"
-      },
-      {
-        "text": "Artikel schreiben",
-        "link": "/redaktion/artikel-schreiben"
-      },
-      {
-        "text": "Markdown und Gestaltung",
-        "link": "/redaktion/markdown-und-gestaltung"
-      },
-      {
-        "text": "Bilderkatalog",
-        "link": "/bilder/"
-      },
-      {
-        "text": "Alle Artikel A–Z",
-        "link": "/redaktion/alle-artikel"
+        "text": "Redaktion",
+        "link": "/hilfe/redaktion/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Mitarbeiten",
+            "link": "/hilfe/redaktion/mitarbeiten"
+          },
+          {
+            "text": "Redaktionsworkflow",
+            "link": "/hilfe/redaktion/redaktionsworkflow"
+          },
+          {
+            "text": "Mit VS Code bearbeiten",
+            "link": "/hilfe/redaktion/vscode-editor"
+          },
+          {
+            "text": "Mit GitHub bearbeiten",
+            "link": "/hilfe/redaktion/github-editor"
+          },
+          {
+            "text": "Artikel schreiben",
+            "link": "/hilfe/redaktion/artikel-schreiben"
+          },
+          {
+            "text": "Markdown und Gestaltung",
+            "link": "/hilfe/redaktion/markdown-und-gestaltung"
+          },
+          {
+            "text": "Bilderkatalog",
+            "link": "/bilder/"
+          },
+          {
+            "text": "Alle Artikel A–Z",
+            "link": "/hilfe/redaktion/alle-artikel"
+          }
+        ]
       }
     ]
   },
   "routes": {
     "/neu-im-team/": "team",
-    "/schulungsmodule/VonSchild2_ZuSchild3/": "schulungen",
     "/Datenbanken/": "testdaten",
-    "/umgebungen/": "beratung",
-    "/Fachberatung_Anleitungen/Test-_und_Schulungsserver/": "schulungen",
-    "/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/": "beratung",
-    "/beratung/": "beratung",
-    "/Fachberatung_Anleitungen/": "beratung",
     "/workshops/": "workshops",
     "/Fachberatung_Fortbildungen/": "workshops",
     "/tipps/": "tipps",
     "/Tipp_der_Woche/": "tipps",
-    "/moderation/": "schulungen",
     "/technik/": "testdaten",
-    "/umgebungen/lokale-analyse": "beratung",
-    "/redaktion/": "redaktion",
-    "/bilder/": "redaktion",
     "/druck/neu-im-team": "team",
-    "/druck/fachberatung": "beratung",
-    "/druck/moderation": "schulungen",
     "/druck/datenbanken-installation": "testdaten",
     "/druck/workshops": "workshops",
     "/druck/tipps": "tipps",
-    "/druck/redaktion": "redaktion"
+    "/spielwiese/": "spielwiese",
+    "/druck/spielwiese": "spielwiese",
+    "/hilfe/": "hilfe",
+    "/bilder/": "hilfe",
+    "/druck/hilfe": "hilfe"
   },
   "nav": [
     {
@@ -629,16 +421,6 @@
       "activeMatch": "(?:^/neu-im-team/)|(?:^/druck/neu-im-team(?:[.]html)?$)"
     },
     {
-      "text": "Fachberatung",
-      "link": "/beratung/",
-      "activeMatch": "(?:^/(beratung/|umgebungen/|Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/|Fachberatung_Anleitungen/(?!Test-_und_Schulungsserver/)))|(?:^/druck/fachberatung(?:[.]html)?$)"
-    },
-    {
-      "text": "Moderation",
-      "link": "/moderation/",
-      "activeMatch": "(?:^/(moderation/|schulungsmodule/|Fachberatung_Anleitungen/Test-_und_Schulungsserver/))|(?:^/druck/moderation(?:[.]html)?$)"
-    },
-    {
       "text": "Datenbanken",
       "link": "/Datenbanken/",
       "activeMatch": "(?:^/(Datenbanken/|technik/))|(?:^/druck/datenbanken-installation(?:[.]html)?$)"
@@ -649,19 +431,23 @@
       "activeMatch": "(?:^/(workshops/|Fachberatung_Fortbildungen/(?!Installation_Fachberatung_Moderation_offline/)))|(?:^/druck/workshops(?:[.]html)?$)"
     },
     {
-      "text": "Redaktion",
-      "link": "/redaktion/",
-      "activeMatch": "(?:^/(redaktion|bilder)(/|$))|(?:^/druck/redaktion(?:[.]html)?$)"
+      "text": "Spielwiese",
+      "link": "/spielwiese/",
+      "activeMatch": "^/(?:spielwiese/|druck/spielwiese(?:[.]html)?$)"
+    },
+    {
+      "text": "Hilfe",
+      "link": "/hilfe/",
+      "activeMatch": "^/(?:hilfe/|bilder/|druck/hilfe(?:[.]html)?$)"
     }
   ],
   "sectionLabels": {
     "team": "Neu im Team",
-    "beratung": "Fachberatung",
-    "schulungen": "Moderation",
     "testdaten": "Datenbanken",
     "workshops": "Workshops",
     "tipps": "Tipps",
-    "redaktion": "Redaktion"
+    "spielwiese": "Spielwiese",
+    "hilfe": "Hilfe"
   },
   "aliases": {
     "/Tipp_der_Woche/": "/tipps/",

@@ -22,13 +22,9 @@ features:
     details: "Ankommen, Rollen kennenlernen und verlässliche Kommunikationswege finden."
     link: /neu-im-team/
     linkText: Einstieg öffnen
-  - title: "Fachberatung"
-    details: "Den Beratungsarbeitsplatz vorbereiten und Supportfälle nachvollziehbar bearbeiten."
-    link: /beratung/
-    linkText: Einstieg öffnen
-  - title: "Moderation"
-    details: "Schulungen vorbereiten, durchführen und nachbereiten."
-    link: /moderation/
+  - title: "Spielwiese"
+    details: "Schulungs- und Testumgebungen für SchILD-NRW und SVWS einrichten."
+    link: /spielwiese/
     linkText: Einstieg öffnen
   - title: "Datenbanken"
     details: "Testdaten und Schulungsdaten finden sowie Problemdaten geschützt austauschen."
@@ -50,12 +46,12 @@ features:
 
 | Aufgabe | Dein direkter Einstieg |
 | --- | --- |
-| Einen Supportfall übernehmen | [Beratungsablauf](/beratung/ablauf) |
-| Den eigenen PC oder Laptop vorbereiten | [Testumgebung einrichten](/umgebungen/einrichten) |
+
+
 | Eine SQLite-Sicherung einer Schule übernehmen | [Problemdatenbanken geschützt austauschen](/Datenbanken/problemdatenbanken) |
-| Eine Schulung organisieren | [Moderation](/moderation/) |
-| Raum und Übungsdaten bereitstellen | [Schulungsumgebung](/Fachberatung_Anleitungen/Test-_und_Schulungsserver/) und [Daten nach Modul](/Datenbanken/schulungen/) |
-| Neuerungen oder ein Fehlerbild prüfen | [Aktuelle Hinweise](/tipps/) und [Probleme und Lösungen](/beratung/probleme) |
+
+| Raum und Übungsdaten bereitstellen | [Schulungsumgebung](/spielwiese/schulungsumgebungen/) und [Daten nach Modul](/Datenbanken/schulungen/) |
+
 | Etwas erstmals selbst durchführen | [Workshopmaterialien](/workshops/) |
 
 ## Neueste veröffentlichte Hinweise
@@ -66,7 +62,7 @@ Die Tabelle wird aus den vorhandenen datierten [SchILD- und SVWS-Tipps](/tipps/)
 
 ## Verlässliche Quellen nutzen
 
-Dieses Portal beschreibt Arbeitsabläufe für Fachberatung und Moderation. Die ausführliche Programmbedienung und Installation bleiben in den zuständigen Dokumentationen. [Wichtige Links](/neu-im-team/links) erschließt diese Quellen; die [Umstiegsorientierung](/tipps/umstieg) hilft beim Vergleich SchILD2/SchILD3.
+Die ausführliche Programmbedienung und Installation bleiben in den zuständigen Dokumentationen. [Wichtige Links](/hilfe/links) erschließt diese Quellen; die [Umstiegsorientierung](/tipps/umstieg) hilft beim Vergleich SchILD2/SchILD3.
 
 ## Wissen gemeinsam pflegen
 
