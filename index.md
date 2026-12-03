@@ -48,7 +48,6 @@ features:
 | --- | --- |
 
 
-| Eine SQLite-Sicherung einer Schule übernehmen | [Problemdatenbanken geschützt austauschen](/Datenbanken/problemdatenbanken) |
 
 | Raum und Übungsdaten bereitstellen | [Schulungsumgebung](/spielwiese/schulungsumgebungen/) und [Daten nach Modul](/Datenbanken/schulungen/) |
 

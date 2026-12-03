@@ -1,6 +1,6 @@
 # Datenbanken {#datenbanken}
 
-Wähle den Bestand nach Deiner Aufgabe. **Testdaten dienen dem Ausprobieren, Schulungsdaten müssen zu den konkreten Aufgaben passen. Problemdatenbanken sind fallbezogene Sicherungen einer Schule.**
+Wähle den Bestand nach Deiner Aufgabe. **Testdaten dienen dem Ausprobieren, Schulungsdaten müssen zu den konkreten Aufgaben passen.**
 
 <NavigationOverview path="/Datenbanken/" label="Datenbestand" />
 
