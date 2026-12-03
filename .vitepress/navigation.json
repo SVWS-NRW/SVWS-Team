@@ -334,6 +334,47 @@
           }
         ],
         "description": "Räume mit vorhandenen PCs oder mitgebrachten Laptops vorbereiten und betreuen."
+      },
+      {
+        "text": "Virtualisierungsplattformen",
+        "link": "/spielwiese/virtualisierungsplattformen/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Proxmox",
+            "link": "/spielwiese/virtualisierungsplattformen/Proxmox/",
+            "description": "Proxmox auf Debian einrichten und LXC sowie virtuelle Netze konfigurieren."
+          },
+          {
+            "text": "VirtualBox und Schulungsclients",
+            "link": "/spielwiese/virtualisierungsplattformen/VirtuaBox/",
+            "description": "Anforderungen an Schulungsclients und Grundlagen für ihre Einrichtung."
+          },
+          {
+            "text": "VirtualBox und Debian installieren",
+            "link": "/spielwiese/virtualisierungsplattformen/VirtuaBox/Virtualbox_Installation/",
+            "description": "VirtualBox unter Windows installieren, eine Debian-VM einrichten und Snapshots verwenden."
+          }
+        ]
+      },
+      {
+        "text": "Skriptpakete",
+        "link": "/spielwiese/#skriptpakete",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Docker-Skripte",
+            "link": "/spielwiese/skripte/docker/"
+          },
+          {
+            "text": "Proxmox-Skripte",
+            "link": "/spielwiese/skripte/proxmox/"
+          },
+          {
+            "text": "Testserver-Skripte",
+            "link": "/spielwiese/skripte/testserver/"
+          }
+        ]
       }
     ],
     "hilfe": [
@@ -416,9 +457,9 @@
       "activeMatch": "(?:^/(tipps/|Tipp_der_Woche/))|(?:^/druck/tipps(?:[.]html)?$)"
     },
     {
-      "text": "Neu im Team",
-      "link": "/neu-im-team/",
-      "activeMatch": "(?:^/neu-im-team/)|(?:^/druck/neu-im-team(?:[.]html)?$)"
+      "text": "Spielwiese",
+      "link": "/spielwiese/",
+      "activeMatch": "^/(?:spielwiese/|druck/spielwiese(?:[.]html)?$)"
     },
     {
       "text": "Datenbanken",
@@ -431,9 +472,9 @@
       "activeMatch": "(?:^/(workshops/|Fachberatung_Fortbildungen/(?!Installation_Fachberatung_Moderation_offline/)))|(?:^/druck/workshops(?:[.]html)?$)"
     },
     {
-      "text": "Spielwiese",
-      "link": "/spielwiese/",
-      "activeMatch": "^/(?:spielwiese/|druck/spielwiese(?:[.]html)?$)"
+      "text": "Neu im Team",
+      "link": "/neu-im-team/",
+      "activeMatch": "(?:^/neu-im-team/)|(?:^/druck/neu-im-team(?:[.]html)?$)"
     },
     {
       "text": "Hilfe",
