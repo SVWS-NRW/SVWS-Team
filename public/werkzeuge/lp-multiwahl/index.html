@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LP-Multiwahl – Laufbahnplanungen automatisch füllen</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2316325c%27/%3E%3Cpath d=%27M8 17l5 5 11-12%27 stroke=%27%23fff%27 stroke-width=%273.5%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1d2433; --muted:#5d6779; --line:#e2e6ec; --accent:#1f6feb; --ok:#1a7f37; --warn:#9a6700; --err:#cf222e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { background:#16325c; color:#fff; padding:22px 0; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 20px; }
+  header h1 { margin:0; font-size:22px; font-weight:650; }
+  header p { margin:4px 0 0; opacity:.85; }
+  main.wrap { padding-top:24px; padding-bottom:48px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px; margin-bottom:20px; }
+  h2 { font-size:17px; margin:0 0 12px; }
+  .drop { display:block; width:100%; max-width:560px; border:2px dashed #b8c2d1; border-radius:10px; padding:16px 18px; text-align:center; background:#fafbfc; cursor:pointer; transition:.15s; overflow-wrap:anywhere; }
+  .drop.over { border-color:var(--accent); background:#eef4ff; }
+  .drop strong { display:block; font-size:15px; margin-bottom:2px; }
+  .drop small { display:block; color:var(--muted); }
+  #liste { margin-top:10px; color:var(--muted); font-size:13px; }
+  .row { display:flex; gap:18px; align-items:center; flex-wrap:wrap; margin-top:16px; }
+  label.cb { display:flex; gap:8px; align-items:center; }
+  button, .btn { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:10px 18px; font-size:15px; font-weight:600; cursor:pointer; text-decoration:none; display:inline-block; font-family:inherit; }
+  button:disabled { opacity:.5; cursor:default; }
+  button.link { background:none; color:var(--accent); padding:0; font-size:14px; font-weight:500; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.03em; }
+  .st { font-weight:600; white-space:nowrap; }
+  .st.ok { color:var(--ok); } .st.uebersprungen { color:var(--warn); } .st.fehler { color:var(--err); }
+  .abi span { display:inline-block; background:#eef1f5; border-radius:4px; padding:0 6px; margin:0 3px 2px 0; font-size:12.5px; }
+  .abi span.lk { background:#dbe8ff; font-weight:600; }
+  .muted { color:var(--muted); font-size:13px; }
+  .hinweis { background:#fff8e6; border:1px solid #f0d58c; border-radius:8px; padding:10px 14px; font-size:13.5px; }
+  .fehlerbox { background:#ffebe9; border:1px solid #f5b5b0; border-radius:8px; padding:10px 14px; }
+  .lokal { display:flex; gap:10px; align-items:flex-start; background:#eef7f0; border:1px solid #b7dfc1; border-radius:8px; padding:10px 14px; font-size:13.5px; margin:0 0 16px; }
+  .lokal b { color:var(--ok); }
+  ol { margin:6px 0 0 18px; padding:0; } li { margin:3px 0; }
+  details.regler-box { margin-top:16px; border:1px solid var(--line); border-radius:10px; padding:10px 16px; }
+  details.regler-box summary { font-weight:600; cursor:pointer; }
+  .regler-gruppen { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:14px; }
+  fieldset.regler { border:1px solid var(--line); border-radius:8px; margin:0; padding:6px 12px 10px; min-width:0; }
+  fieldset.regler legend { font-weight:600; padding:0 6px; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; }
+  .regel { display:grid; grid-template-columns:118px 1fr 92px; gap:10px; align-items:center; padding:3px 0; }
+  .regel label.cb { font-size:14px; gap:6px; }
+  .regel input[type=range] { width:100%; min-width:0; accent-color:var(--accent); }
+  .regel input[type=range]:disabled { opacity:.35; }
+  .regel output { font-variant-numeric:tabular-nums; font-size:13.5px; text-align:right; white-space:nowrap; }
+  .regel.aus output { color:var(--muted); }
+  .kumu-regel { border-top:1px dashed var(--line); margin-top:6px; padding-top:8px; }
+  .regel.ef label { font-size:14px; }
+  .summe { font-size:13px; color:var(--err); }
+  @media (max-width:420px) { .regel { grid-template-columns:1fr 84px; } .regel input[type=range] { grid-column:1 / -1; grid-row:2; } }
+  table.auswertung { width:auto; margin:4px 0 16px; }
+  table.auswertung td, table.auswertung th { padding:4px 14px 4px 0; border:0; }
+  .zusammen { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+  progress { width:100%; max-width:560px; height:10px; accent-color:var(--accent); }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>LP-Multiwahl</h1>
+  <p>Laufbahnplanungsdateien (.lp) des SVWS-Servers mit zufälligen, gültigen Fachwahlen füllen</p>
+</div></header>
+<main class="wrap">
+
+  <div class="card fehlerbox" id="browserFehler" hidden>
+    Dieser Browser unterstützt die benötigte Komprimierung (Compression Streams) nicht.
+    Bitte eine aktuelle Version von Firefox, Chrome, Edge oder Safari verwenden.
+  </div>
+
+  <div class="card" id="ergebnis" hidden>
+    <div class="zusammen">
+      <h2 style="margin:0" id="ergTitel"></h2>
+      <button type="button" id="zipBtn">Alle gefüllten Dateien als ZIP herunterladen</button>
+    </div>
+    <div id="warnungen"></div>
+    <table class="auswertung" id="auswertung" hidden>
+      <thead><tr><th>Voreinstellung</th><th>Ziel</th><th>Ergebnis</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <table id="tabelle">
+      <thead><tr><th>Datei</th><th>Schüler/in</th><th>Status</th><th>Abiturfächer</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted" style="margin-bottom:0">Die Ergebnisse existieren nur in diesem Browserfenster. Beim Schließen oder Neuladen der Seite sind sie weg.</p>
+  </div>
+
+  <div class="card">
+    <h2>Dateien auswählen</h2>
+    <p class="lokal"><span>🔒</span><span><b>Die Daten bleiben auf diesem Rechner.</b> Die .lp-Dateien werden nur hier im Browser gelesen und verarbeitet,
+      es wird nichts hochgeladen und nichts auf dem Server gespeichert. Mehrere Personen können das Tool gleichzeitig nutzen.</span></p>
+    <form id="form">
+      <label class="drop" id="drop">
+        <strong>.lp-Dateien hierher ziehen oder klicken</strong>
+        <small>Mehrfachauswahl möglich (z. B. alle Dateien eines Abiturjahrgangs) – auch als ZIP-Archiv</small>
+        <input type="file" id="dateien" accept=".lp,.zip" multiple hidden>
+        <div id="liste"></div>
+      </label>
+      <details class="regler-box" id="reglerBox">
+        <summary>Voreinstellungen für den Jahrgang</summary>
+        <p class="muted" style="margin:6px 0 10px">Nur angehakte Regler werden berücksichtigt. Die Anteile werden genau auf die ausgewählten Schüler/innen verteilt;
+          wer nicht ausgewählt wird, bekommt das Fach in dieser Form nicht.</p>
+        <div class="regler-gruppen">
+          <fieldset class="regler" id="lkRegler"><legend>Leistungskurse</legend><div class="muted summe" id="summe"></div></fieldset>
+          <fieldset class="regler" id="gkRegler"><legend>Grundkurse in der Q1</legend></fieldset>
+          <fieldset class="regler" id="efRegler"><legend>Einführungsphase</legend>
+            <div class="regel ef">
+              <label for="ohneE">Ohne Englisch</label>
+              <input type="range" id="ohneE" min="0" max="10" step="1" value="0" aria-label="Höchstzahl Schüler/innen ohne Englisch in der EF">
+              <output for="ohneE"></output>
+            </div>
+            <p class="muted" style="margin:4px 0 0">Höchstens so viele Schüler/innen belegen Englisch in EF.1/EF.2 nicht; alle anderen belegen Englisch.
+              Standard: 0. Wer Englisch laut Sprachenfolge nicht belegen kann, zählt zuerst zu diesen Ausnahmen.</p>
+          </fieldset>
+        </div>
+      </details>
+      <div class="row">
+        <label class="cb"><input type="checkbox" id="ueberschreiben" checked> Vorhandene Fachwahlen überschreiben</label>
+        <button type="submit" id="los" disabled>Laufbahnen erzeugen</button>
+      </div>
+      <div class="row" id="fortschrittZeile" hidden>
+        <progress id="fortschritt" value="0" max="1"></progress>
+        <span class="muted" id="fortschrittText"></span>
+      </div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>So funktioniert es</h2>
+    <ol>
+      <li>Im SVWS-Client unter <em>Oberstufe → Laufbahnplanung</em> die Laufbahnplanungen des Abiturjahrgangs als .lp-Dateien exportieren.</li>
+      <li>Die Dateien hier auswählen. Für jede Schülerin und jeden Schüler wird eine zufällige Laufbahn nach APO-GOSt (ab Abitur 2030) erzeugt – passend zur Sprachenfolge und zum Fächerangebot der Datei.</li>
+      <li>Die gefüllten Dateien herunterladen und im SVWS-Client bzw. in der WebLuPO wieder importieren.</li>
+    </ol>
+    <p class="hinweis" style="margin-top:14px">
+      Über die Voreinstellungen lassen sich Anteile für Leistungskurse, Grundkurse in der Q1, das Verhältnis Kunst : Musik und die Höchstzahl der Schüler/innen ohne Englisch in der EF vorgeben.
+      Berücksichtigt werden u. a.: 11 Fächer in EF.1 und EF.2 (Spielraum für die Blockung), 2 Leistungskurse und 5 Abiturfächer, 40 Kurse in der Q-Phase (möglichst je 10 in Q1.1, Q1.2, Q2.1 und Q2.2), Projektkurs mit Referenzfach,
+      Fremdsprachen- und Naturwissenschafts-Schwerpunkt, Zusatzkurse GE/SW, Schriftlichkeiten, gleichwertige komplexe Leistungsnachweise (GKL)
+      sowie die schulspezifischen Fächerkombinationen und Wählbarkeiten aus der Datei.
+      Nicht automatisch geplant werden bilinguale Bildungsgänge und Schüler/innen mit bereits bewerteten Halbjahren.
+    </p>
+  </div>
+
+  <p class="muted">LP-Multiwahl 2.1 · Verarbeitung vollständig im Browser, ohne Datenübertragung.</p>
+</main>
+
+<script>
+/*
+ * LP-Multiwahl – Generator (läuft vollständig im Browser)
+ * Erzeugt zufällige, regelkonforme Laufbahnen nach APO-GOSt (ab Abitur 2030)
+ * für Laufbahnplanungsdateien (.lp, GostLaufbahnplanungExportV2) des SVWS-Servers.
+ */
+(function (global) {
+'use strict';
+
+const MAX_VERSUCHE = 400;
+const HJ_NAMEN = ['EF.1', 'EF.2', 'Q1.1', 'Q1.2', 'Q2.1', 'Q2.2'];
+
+/* ---------------------------------------------------------------------- Zufall */
+const Zufall = {
+  chance: p => Math.random() < p,
+  eins(a) { a = Array.from(a); return a.length ? a[Math.floor(Math.random() * a.length)] : null; },
+  mischen(a) {
+    a = Array.from(a);
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  },
+};
+
+class GeneratorFehler extends Error {}
+const fehler = m => { throw new GeneratorFehler(m); };
+
+/* ---------------------------------------------------------------------- Fächer */
+const FS_ZEICHEN = 'ECFGHIKLNOPRSTUZ';
+const KAT = {
+  D: 'D', M: 'M', SP: 'SP', PX: 'PX', VX: 'VX',
+  KU: 'KUMU', MU: 'KUMU',
+  LI: 'LIT', IN: 'LIT', VO: 'LIT',
+  GE: 'GE', SW: 'SW', PL: 'PL',
+  EK: 'GWS', PA: 'GWS', PS: 'GWS', RK: 'GWS',
+  HR: 'REL', OR: 'REL', YR: 'REL', ER: 'REL', KR: 'REL', IL: 'REL',
+  BI: 'NWK', CH: 'NWK', PH: 'NWK',
+  EL: 'NWN', IF: 'NWN', TC: 'NWN',
+};
+
+class Faecher {
+  constructor(faecher) {
+    this.alle = new Map();
+    this.kat = new Map();
+    for (const f of faecher || []) {
+      const id = Number(f.id);
+      this.alle.set(id, f);
+      const k = Faecher.kategorie(f);
+      if (k !== null) this.kat.set(id, k);
+    }
+  }
+  static kategorie(f) {
+    if ('istPruefungsordnungsRelevant' in f && !f.istPruefungsordnungsRelevant) return null;
+    if (f.biliSprache) return null;
+    const k = String(f.kuerzel ?? '').toUpperCase();
+    if (f.istFremdsprache && /^[A-Z][0-9]?$/.test(k) && FS_ZEICHEN.includes(k[0])) return 'FS';
+    return KAT[k] ?? null;
+  }
+  katVon(id) { return this.kat.get(id) ?? ''; }
+  kuerzel(id) { return String(this.alle.get(id).kuerzel ?? '').toUpperCase(); }
+  anzeige(id) { const f = this.alle.get(id); return f.kuerzelAnzeige ? String(f.kuerzelAnzeige) : String(f.kuerzel); }
+  moeglich(id, h) { return !!(this.alle.get(id).istMoeglich || [])[h]; }
+  moeglichVonBis(id, von, bis) { for (let h = von; h <= bis; h++) if (!this.moeglich(id, h)) return false; return true; }
+  durchgehend(id) { return this.moeglichVonBis(id, 0, 5); }
+  istNeueFS(id) { return this.katVon(id) === 'FS' && !!this.alle.get(id).istFremdSpracheNeuEinsetzend; }
+  sprache(id) { return this.kuerzel(id)[0]; }
+  abiLK(id) { return !!this.alle.get(id).istMoeglichAbiLK; }
+  abiGK(id) { return !!this.alle.get(id).istMoeglichAbiGK; }
+  inhalt(id) { return this.katVon(id) === 'FS' ? 'FS-' + this.sprache(id) : this.kuerzel(id); }
+  ids(...kategorien) { const r = []; for (const [id, k] of this.kat) if (kategorien.includes(k)) r.push(id); return r; }
+  aufgabenfeld(id) {
+    switch (this.katVon(id)) {
+      case 'D': case 'FS': case 'KUMU': case 'LIT': return 1;
+      case 'GE': case 'SW': case 'PL': case 'GWS': case 'REL': return 2;
+      case 'M': case 'NWK': case 'NWN': return 3;
+    }
+    return 0;
+  }
+}
+
+/* ---------------------------------------------------------------------- Sprachenfolge */
+class Sprachen {
+  constructor(schueler) {
+    this.belegungen = schueler.sprachbelegungen || [];
+    this.mitPruefung = new Set();
+    for (const p of schueler.sprachpruefungen || []) {
+      if (p.sprache) this.mitPruefung.add(String(p.sprache).toUpperCase());
+      if (p.ersetzteSprache) this.mitPruefung.add(String(p.ersetzteSprache).toUpperCase());
+    }
+  }
+  hatPruefungen() { return this.mitPruefung.size > 0; }
+  static jg(k) {
+    if (k === null || k === undefined || k === '') return 0;
+    switch (String(k)) { case 'EF': return 11; case 'Q1': return 12; case 'Q2': return 13; }
+    const n = Number(k);
+    return Number.isFinite(n) ? Math.trunc(n) : 0;
+  }
+  static endetInSekI(b) {
+    const bis = b.belegungBisJahrgang ?? null;
+    if (bis === null) return true;
+    const n = Sprachen.jg(bis);
+    if (n <= 8) return false;
+    if ((n === 9 || n === 10) && Number(b.belegungBisAbschnitt ?? 0) === 1) return false;
+    return true;
+  }
+  static dauer(b) {
+    const von = Sprachen.jg(b.belegungVonJahrgang ?? null);
+    let bis = Sprachen.jg(b.belegungBisJahrgang ?? null);
+    if (bis === 0 || bis > 10) bis = 10;
+    return bis - von + 1;
+  }
+  belegung(s) { return this.belegungen.find(b => String(b.sprache ?? '').toUpperCase() === s) || null; }
+  minJahre(s, n) {
+    const b = this.belegung(s);
+    if (!b || !Sprachen.endetInSekI(b)) return false;
+    const von = Sprachen.jg(b.belegungVonJahrgang ?? null);
+    return von > 0 && von <= 10 && Sprachen.dauer(b) >= n;
+  }
+  fortfuehrbar(s) { return !this.mitPruefung.has(s) && this.minJahre(s, 2); }
+  neuEinsetzbar(s) { return !this.mitPruefung.has(s) && !this.minJahre(s, 2); }
+  fenster(von, bis, n) {
+    const r = [];
+    for (const b of this.belegungen) {
+      if (!b.sprache || (b.belegungVonJahrgang ?? null) === null || !Sprachen.endetInSekI(b)) continue;
+      const v = Sprachen.jg(b.belegungVonJahrgang);
+      if (v > 0 && v >= von && v <= bis && Sprachen.dauer(b) >= n) r.push({ key: v * 100 + r.length, s: String(b.sprache).toUpperCase() });
+    }
+    return r.sort((a, b) => a.key - b.key).map(x => x.s);
+  }
+  zweiAb5bis7() { return this.fenster(5, 7, 4).length >= 2; }
+  eineAb5bis7() { return this.fenster(5, 7, 4).length >= 1; }
+  eineAb8() { return this.fenster(8, 10, 2)[0] ?? null; }
+}
+
+/* ---------------------------------------------------------------------- Laufbahn */
+class Laufbahn {
+  constructor() { this.p = new Map(); }
+  hat(id) { return this.p.has(id); }
+  get(id) { return this.p.get(id); }
+  setze(id, von, bis, kursart = 'GK', pflicht = true) {
+    if (!this.p.has(id)) this.p.set(id, { k: Array(6).fill(null), s: Array(6).fill(false), abi: null, ref: null, pflicht });
+    const b = this.p.get(id);
+    for (let h = von; h <= bis; h++) b.k[h] = kursart;
+    if (pflicht) b.pflicht = true;
+  }
+  schriftlich(id, von, bis, wert = true) {
+    const b = this.p.get(id);
+    for (let h = von; h <= bis; h++) if (b.k[h] !== null) b.s[h] = wert;
+  }
+  belegt(id, h) { return this.p.has(id) && this.p.get(id).k[h] !== null; }
+  belegtVonBis(id, von, bis) { for (let h = von; h <= bis; h++) if (!this.belegt(id, h)) return false; return true; }
+  ende(id) { for (let h = 5; h >= 0; h--) if (this.belegt(id, h)) return h; return -1; }
+  kurseQ() { let n = 0; for (const b of this.p.values()) for (let h = 2; h <= 5; h++) if (b.k[h] !== null) n++; return n; }
+}
+
+const kurseJeHalbjahr = lb => {
+  const c = [0, 0, 0, 0];
+  for (const b of lb.p.values()) for (let h = 2; h <= 5; h++) if (b.k[h] !== null) c[h - 2]++;
+  return c;
+};
+const diff = (a, b) => a.filter(x => !b.includes(x));
+
+/* ---------------------------------------------------------------------- Generator */
+class LaufbahnGenerator {
+  constructor(daten) {
+    this.daten = daten;
+    this.F = new Faecher(daten.faecher || []);
+    this.hinweise = [];
+    this.lkVorgabe = { pflicht: [], verboten: [] };
+    this.gkVorgabe = { pflicht: [], verboten: [] };
+    this.efVorgabe = [];      // je Eintrag: Fach-IDs, von denen eines in EF.1 und EF.2 belegt sein muss
+    this.stufenFehler = [];
+  }
+  gkVerboten(id) { return this.gkVorgabe.verboten.includes(id); }
+
+  idsZuKuerzel(k) {
+    const F = this.F; k = String(k).toUpperCase();
+    const r = [];
+    for (const [id, kat] of F.kat) {
+      if (kat === 'FS' && k.length === 1) { if (F.sprache(id) === k && !F.istNeueFS(id)) r.push(id); }
+      else if (F.kuerzel(id) === k) r.push(id);
+    }
+    return r;
+  }
+
+  /** vorgabe (Kürzel): {lkPflicht, gkPflicht, gkVerboten, lkVerboten, gesperrt}; unerfüllbare Teile werden schrittweise gelockert */
+  erzeuge(schueler, vorgabe = {}) {
+    const typen = ['lkPflicht', 'gkPflicht', 'gkVerboten', 'lkVerboten', 'efPflicht', 'gesperrt'];
+    const voll = {};
+    for (const t of typen) voll[t] = [...new Set(vorgabe[t] || [])];
+    const stufen = [voll];
+    const einzel = [];
+    for (const k of Zufall.mischen(voll.gkPflicht)) einzel.push(['gkPflicht', k]);
+    for (const k of Zufall.mischen(voll.gkVerboten)) einzel.push(['gkVerboten', k]);
+    for (const k of Zufall.mischen(voll.lkPflicht)) einzel.push(['lkPflicht', k]);
+    for (const k of voll.efPflicht) einzel.push(['efPflicht', k]);
+    for (const [t, k] of einzel.slice(0, 10)) { const x = { ...voll }; x[t] = diff(x[t], [k]); stufen.push(x); }
+    let x = { ...voll };
+    for (const t of ['gkPflicht', 'gkVerboten', 'lkPflicht', 'lkVerboten', 'gesperrt', 'efPflicht']) { if (!x[t].length) continue; x = { ...x, [t]: [] }; stufen.push(x); }
+
+    for (let nr = 0; nr < stufen.length; nr++) {
+      const st = stufen[nr], letzte = nr === stufen.length - 1;
+      const katOriginal = new Map(this.F.kat);
+      let r;
+      try {
+        const map = l => l.flatMap(k => this.idsZuKuerzel(k));
+        const pflicht = st.lkPflicht.map(k => { const ids = this.idsZuKuerzel(k); if (!ids.length) fehler(`${k} wird nicht angeboten.`); return ids[0]; });
+        const gkPflicht = st.gkPflicht.map(k => { const ids = this.idsZuKuerzel(k); if (!ids.length) fehler(`${k} wird nicht angeboten.`); return Zufall.eins(ids); });
+        this.lkVorgabe = { pflicht, verboten: map(st.lkVerboten) };
+        this.gkVorgabe = { pflicht: gkPflicht, verboten: map(st.gkVerboten) };
+        this.efVorgabe = st.efPflicht.map(k => { const ids = this.idsZuKuerzel(k); if (!ids.length) fehler(`${k} wird nicht angeboten.`); return ids; });
+        for (const id of map(st.gesperrt)) this.F.kat.delete(id);
+        r = this.erzeugeIntern(schueler);
+      } catch (e) {
+        if (!(e instanceof GeneratorFehler)) throw e;
+        this.stufenFehler.push(e.message);
+        if (letzte) throw e;
+        continue;
+      } finally {
+        this.F.kat = katOriginal;
+        this.lkVorgabe = { pflicht: [], verboten: [] };
+        this.gkVorgabe = { pflicht: [], verboten: [] };
+        this.efVorgabe = [];
+      }
+      const text = { lkPflicht: '%s-LK', gkPflicht: '%s-GK in Q1', gkVerboten: 'kein %s-GK in Q1', lkVerboten: 'kein %s-LK', gesperrt: 'kein %s', efPflicht: '%s in der EF' };
+      const verfehlt = [];
+      for (const t of typen) for (const k of diff(voll[t], st[t])) verfehlt.push(text[t].replace('%s', k));
+      if (verfehlt.length) r.hinweise.push('Voreinstellung nicht erfüllbar: ' + verfehlt.join(', ') + '.');
+      r.vorgabeErfuellt = !verfehlt.length;
+      return r;
+    }
+    fehler('unbekannt');
+  }
+
+  erzeugeIntern(schueler) {
+    const sprachen = new Sprachen(schueler);
+    this.hinweise = [];
+    if (sprachen.hatPruefungen()) this.hinweise.push('Sprachprüfungen vorhanden – diese Sprachen wurden nicht verplant.');
+    const zaehler = new Map();
+    for (let v = 0; v < MAX_VERSUCHE; v++) {
+      // Stufen: (1) 11 Fächer EF + 10 Kurse je Q-Halbjahr, (2) 11 Fächer EF, (3) Mindestanforderungen
+      const streng = v < Math.floor(MAX_VERSUCHE / 2);
+      const ef11 = v < Math.floor(MAX_VERSUCHE * 17 / 20);
+      try {
+        const lb = this.versuch(schueler, sprachen, streng, ef11);
+        const gkl = this.waehleGKL(lb);
+        this.pruefeFachkombinationen(lb);
+        this.pruefeEndkontrolle(lb);
+        if (!ef11) this.hinweise.push(`EF mit ${this.zaehleEF(lb)} statt 11 Fächern (11 war nicht möglich).`);
+        if (!streng) this.hinweise.push(`Kursverteilung Q1/Q2: ${kurseJeHalbjahr(lb).join('/')} (10 je Halbjahr war nicht möglich).`);
+        return { fachbelegungen: this.export(lb), gkl, hinweise: this.hinweise, laufbahn: lb };
+      } catch (e) {
+        if (!(e instanceof GeneratorFehler)) throw e;
+        zaehler.set(e.message, (zaehler.get(e.message) || 0) + 1);
+      }
+    }
+    fehler([...zaehler.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+  }
+
+  versuch(schueler, sp, streng, ef11 = true) {
+    const F = this.F;
+    const lb = new Laufbahn();
+    const einzig = kat => Zufall.eins(F.ids(kat).filter(id => F.durchgehend(id)));
+    const D = einzig('D'), M = einzig('M'), SP = einzig('SP');
+    if (D === null) fehler('Deutsch ist nicht durchgehend wählbar.');
+    if (M === null) fehler('Mathematik ist nicht durchgehend wählbar.');
+    if (SP === null) fehler('Sport ist nicht durchgehend wählbar.');
+
+    // ---------- Fremdsprachen ----------
+    const fsFort = F.ids('FS').filter(id => !F.istNeueFS(id) && sp.fortfuehrbar(F.sprache(id)) && F.moeglichVonBis(id, 0, 1));
+    const fsFortDurch = fsFort.filter(id => F.durchgehend(id));
+    const fsNeu = F.ids('FS').filter(id => F.istNeueFS(id) && sp.neuEinsetzbar(F.sprache(id)) && F.durchgehend(id));
+
+    let zweiteFS = null;   // null | 'neu' | {ef: fachID}
+    if (!sp.zweiAb5bis7()) {
+      const optionen = [];
+      if (fsNeu.length) optionen.push('neu');
+      const ab8 = sp.eineAb5bis7() ? sp.eineAb8() : null;
+      if (ab8 !== null) for (const id of fsFort) if (F.sprache(id) === ab8) optionen.push({ ef: id });
+      if (!optionen.length) fehler('Die Sprachenfolge erfordert eine neu einsetzende Fremdsprache, die nicht angeboten wird.');
+      zweiteFS = Zufall.eins(optionen);
+    }
+    let neueFS = null;
+    if (zweiteFS === 'neu') neueFS = Zufall.eins(fsNeu);
+    if (!fsFortDurch.length) {
+      if (!fsFort.length) fehler('Keine fortführbare Fremdsprache der Sprachenfolge wird angeboten.');
+      if (neueFS === null) {
+        if (!fsNeu.length) fehler('Keine Fremdsprache kann durchgehend belegt werden.');
+        neueFS = Zufall.eins(fsNeu);
+      }
+    }
+
+    // ---------- Abiturfächer ----------
+    const ausschlussInhalt = ids => { const s = new Set(); for (const id of ids) { const k = F.inhalt(id); if (s.has(k)) return false; s.add(k); } return true; };
+    const abiPool = [];
+    for (const [id, k] of F.kat) {
+      if (!['D', 'M', 'FS', 'KUMU', 'GE', 'SW', 'PL', 'GWS', 'REL', 'NWK', 'NWN'].includes(k)) continue;
+      if (!F.durchgehend(id)) continue;
+      if (k === 'FS') {
+        if (F.istNeueFS(id)) { if (id !== neueFS) continue; }
+        else if (!fsFortDurch.includes(id)) continue;
+      }
+      if (k === 'D' && id !== D) continue;
+      if (k === 'M' && id !== M) continue;
+      abiPool.push(id);
+    }
+    if (this.lkVorgabe.pflicht.includes(SP) && F.abiLK(SP)) abiPool.push(SP);   // Sport-LK nur über Voreinstellung (nur 2. LK)
+    const lk1Pool = abiPool.filter(id => F.abiLK(id) && ['D', 'M', 'FS', 'NWK'].includes(F.katVon(id)) && !F.istNeueFS(id));
+    const lkPool = abiPool.filter(id => F.abiLK(id) && !F.istNeueFS(id));
+    const gkPool = abiPool.filter(id => F.abiGK(id) && F.katVon(id) !== 'SP' && !this.gkVerboten(id));
+    if (!lk1Pool.length) fehler('Kein Fach ist als 1. Leistungskurs wählbar (D, M, FS, BI, CH, PH).');
+
+    const pxFaecher = F.ids('PX').filter(id => F.moeglich(id, 4) && F.moeglich(id, 5));
+    if (!pxFaecher.length) fehler('Es wird kein Projektkurs in der Q2 angeboten.');
+
+    const pflicht = this.lkVorgabe.pflicht, verboten = this.lkVorgabe.verboten;
+    for (const id of pflicht) if (!lkPool.includes(id)) fehler('Vorgegebener Leistungskurs ist für diese/n Schüler/in nicht wählbar.');
+    const erlaubt1 = lk1Pool.filter(id => !verboten.includes(id));
+    const erlaubt = lkPool.filter(id => !verboten.includes(id));
+    const waehleLKs = () => {
+      const opt = [];
+      if (pflicht.length === 2) {
+        const [a, b] = pflicht;
+        if (lk1Pool.includes(a)) opt.push([a, b]);
+        if (lk1Pool.includes(b)) opt.push([b, a]);
+        return Zufall.eins(opt);
+      }
+      if (pflicht.length === 1) {
+        const p = pflicht[0];
+        if (lk1Pool.includes(p)) { const x = Zufall.eins(erlaubt.filter(id => id !== p)); if (x !== null) opt.push([p, x]); }
+        const x = Zufall.eins(erlaubt1.filter(id => id !== p)); if (x !== null) opt.push([x, p]);
+        return Zufall.eins(opt);
+      }
+      const a = Zufall.eins(erlaubt1);
+      const b = a === null ? null : Zufall.eins(erlaubt.filter(id => id !== a));
+      return b === null ? null : [a, b];
+    };
+
+    let abi = null;
+    for (let t = 0; t < 60 && abi === null; t++) {
+      const lks = waehleLKs();
+      if (lks === null) continue;
+      const [lk1, lk2] = lks;
+      const pxAlsAbi5 = Zufall.chance(0.4);
+      const anzahlGK = pxAlsAbi5 ? 2 : 3;
+      const gk = Zufall.mischen(gkPool.filter(id => id !== lk1 && id !== lk2)).slice(0, anzahlGK);
+      if (gk.length < anzahlGK) continue;
+      const alle = [lk1, lk2, ...gk];
+      if (!ausschlussInhalt(alle)) continue;
+      if (alle.includes(SP) && alle.some(id => F.katVon(id) === 'REL')) continue;      // max. eines aus Sport/Religion
+      const hatD = alle.includes(D) ? 1 : 0, hatM = alle.includes(M) ? 1 : 0;
+      const anzFS = alle.filter(id => F.katVon(id) === 'FS').length;
+      if (hatD + hatM + Math.min(1, anzFS) < 2) continue;                              // zwei aus D, M, FS
+      const af = new Set();
+      for (const id of alle) { const a = F.katVon(id) === 'REL' ? 0 : F.aufgabenfeld(id); if (a) af.add(a); }
+      if (af.size < 3) continue;                                                       // alle Aufgabenfelder
+      if (anzFS > 0 && alle.some(id => F.istNeueFS(id)) && neueFS === null) continue;
+      abi = { lk1, lk2, gk, pxAbi: pxAlsAbi5 };
+    }
+    if (abi === null) fehler('Keine gültige Kombination von Abiturfächern gefunden.');
+
+    // ---------- Grundgerüst ----------
+    lb.setze(D, 0, 5);
+    lb.setze(M, 0, 5);
+    if (abi.lk2 !== SP) lb.setze(SP, 0, 5);
+    lb.setze(abi.lk1, 0, 5); lb.setze(abi.lk1, 2, 5, 'LK'); lb.get(abi.lk1).abi = 1;
+    lb.setze(abi.lk2, 0, 5); lb.setze(abi.lk2, 2, 5, 'LK'); lb.get(abi.lk2).abi = 2;
+    abi.gk.forEach((id, i) => { lb.setze(id, 0, 5); lb.get(id).abi = 3 + i; });
+
+    // Voreinstellung: Grundkurse in der Q1
+    for (const id of this.gkVorgabe.pflicht) {
+      if (lb.hat(id)) { if (lb.get(id).k[2] !== 'GK') fehler('GK-Vorgabe kollidiert mit Leistungskurs.'); continue; }
+      if (F.katVon(id) === 'LIT') {
+        if (!F.moeglichVonBis(id, 2, 3)) fehler('Literatur ist in der Q1 nicht wählbar.');
+        lb.setze(id, 2, 3); continue;
+      }
+      if (!F.moeglichVonBis(id, 0, 3)) fehler('GK-Vorgabe: Fach in EF/Q1 nicht wählbar.');
+      lb.setze(id, 0, (F.durchgehend(id) && Zufall.chance(0.6)) ? 5 : 3);
+    }
+
+    // Fremdsprache 1 (fortgeführt, durchgehend)
+    let fs1 = null;
+    for (const id of lb.p.keys()) if (fsFortDurch.includes(id)) { fs1 = id; break; }
+    if (fs1 === null && fsFortDurch.length) {
+      const fs1Kand = fsFortDurch.filter(id => neueFS === null || F.sprache(id) !== F.sprache(neueFS));
+      const bevorzugt = fs1Kand.filter(id => this.efVorgabe.some(ids => ids.includes(id)));
+      fs1 = Zufall.eins(bevorzugt.length ? bevorzugt : fs1Kand);
+      if (fs1 === null) fehler('Fremdsprachen kollidieren.');
+      lb.setze(fs1, 0, 5);
+    }
+    if (fs1 === null) lb.setze(Zufall.eins(fsFort), 0, 1);       // nur neu einsetzende FS durchgehend + fortgeführte FS in der EF
+    if (neueFS !== null) lb.setze(neueFS, 0, 5);
+    if (zweiteFS && typeof zweiteFS === 'object' && !lb.hat(zweiteFS.ef)) lb.setze(zweiteFS.ef, 0, 1);
+
+    // Voreinstellung: Fach (z. B. Englisch) in EF.1 und EF.2
+    for (const ids of this.efVorgabe) {
+      if (ids.some(id => lb.belegtVonBis(id, 0, 1))) continue;
+      const kand = ids.filter(id => !lb.hat(id) && F.moeglichVonBis(id, 0, 1)
+        && (F.katVon(id) !== 'FS' || fsFort.includes(id)));
+      const id = Zufall.eins(kand);
+      if (id === null) fehler(`${F.anzeige(ids[0])} kann in der EF nicht belegt werden (Sprachenfolge/Angebot).`);
+      lb.setze(id, 0, (F.durchgehend(id) && Zufall.chance(0.5)) ? 5 : 1);
+    }
+
+    // Naturwissenschaft (klassisch, durchgehend)
+    let nwk = null;
+    for (const id of lb.p.keys()) if (F.katVon(id) === 'NWK' && lb.belegtVonBis(id, 0, 5)) { nwk = id; break; }
+    if (nwk === null) {
+      nwk = Zufall.eins(F.ids('NWK').filter(id => F.durchgehend(id) && (lb.hat(id) ? lb.get(id).k[2] === 'GK' : !this.gkVerboten(id))));
+      if (nwk === null) fehler('Keine Naturwissenschaft (BI, CH, PH) ist durchgehend wählbar.');
+      lb.setze(nwk, 0, 5);
+    }
+
+    // Religion bzw. Philosophie als Ersatz
+    let rel = null;
+    for (const id of lb.p.keys()) if (F.katVon(id) === 'REL') { rel = id; break; }
+    if (rel === null) {
+      rel = Zufall.eins(F.ids('REL').filter(id => F.moeglichVonBis(id, 0, 3)));
+      if (rel !== null) lb.setze(rel, 0, 3);
+    }
+
+    // Gesellschaftswissenschaft durchgehend
+    let gwDurch = null;
+    for (const id of lb.p.keys()) if (['GE', 'SW', 'GWS', 'PL'].includes(F.katVon(id)) && lb.belegtVonBis(id, 0, 5)) {
+      if (F.katVon(id) === 'PL' && rel === null) continue;
+      gwDurch = id; break;
+    }
+    if (gwDurch === null) {
+      gwDurch = Zufall.eins(F.ids('GE', 'SW', 'GWS', 'PL').filter(id => F.durchgehend(id) && !(F.katVon(id) === 'PL' && rel === null)
+        && (lb.hat(id) ? (lb.get(id).k[2] === 'GK' && !lb.get(id).k.includes('ZK')) : !this.gkVerboten(id))));
+      if (gwDurch === null) fehler('Keine Gesellschaftswissenschaft ist durchgehend wählbar.');
+      lb.setze(gwDurch, 0, 5);
+    }
+    if (rel === null) {
+      const pl = Zufall.eins(F.ids('PL').filter(id => F.moeglichVonBis(id, 0, 3) && id !== gwDurch));
+      if (pl === null) fehler('Weder Religionslehre noch Philosophie (EF.1–Q1.2) wählbar.');
+      if (!lb.hat(pl)) lb.setze(pl, 0, 3);
+      rel = pl;
+    }
+
+    // Geschichte und Sozialwissenschaften (bis Q1.2 oder Zusatzkurs)
+    for (const kat of ['GE', 'SW']) {
+      let vorhanden = false;
+      for (const id of lb.p.keys()) if (F.katVon(id) === kat) { vorhanden = true; break; }
+      if (vorhanden) continue;
+      const name = kat === 'GE' ? 'Geschichte' : 'Sozialwissenschaften';
+      const id = Zufall.eins(F.ids(kat).filter(i => F.moeglichVonBis(i, 0, 1)));
+      if (id === null) fehler(`${name} ist nicht wählbar.`);
+      const zk = this.zusatzkursBeginn(kat);
+      const zkMoeglich = zk !== null && F.moeglich(id, zk) && F.moeglich(id, zk + 1);
+      const q1Moeglich = F.moeglichVonBis(id, 0, 3) && !this.gkVerboten(id);
+      if (zkMoeglich && (!q1Moeglich || Zufall.chance(0.3))) { lb.setze(id, 0, 1); lb.setze(id, zk, zk + 1, 'ZK'); }
+      else if (q1Moeglich) lb.setze(id, 0, 3);
+      else fehler(`${name} kann weder bis Q1.2 noch als Zusatzkurs belegt werden.`);
+    }
+
+    // Kunst oder Musik bis Q1.2
+    let kumu = null;
+    for (const id of lb.p.keys()) if (F.katVon(id) === 'KUMU') { kumu = id; break; }
+    if (kumu === null) {
+      kumu = Zufall.eins(F.ids('KUMU').filter(id => F.moeglichVonBis(id, 0, 3)));
+      if (kumu === null) fehler('Weder Kunst noch Musik ist bis Q1.2 wählbar.');
+      lb.setze(kumu, 0, 3);
+    }
+
+    // Schwerpunkt: zwei durchgehende FS oder zwei durchgehende NW
+    const fsDurch = [...lb.p.keys()].filter(id => F.katVon(id) === 'FS' && lb.belegtVonBis(id, 0, 5));
+    const nwDurch = [...lb.p.keys()].filter(id => ['NWK', 'NWN'].includes(F.katVon(id)) && lb.belegtVonBis(id, 0, 5));
+    if (nwDurch.length < 2 && (fsDurch.length < 2 || Zufall.chance(0.35))) {
+      const kand = F.ids('NWK', 'NWN').filter(id => F.durchgehend(id) && !nwDurch.includes(id)
+        && (lb.hat(id) ? lb.get(id).k[2] === 'GK' : !this.gkVerboten(id)));
+      const spr = fsDurch.map(id => F.sprache(id));
+      const fs2 = fsFortDurch.filter(id => !lb.hat(id) && !spr.includes(F.sprache(id)));
+      const nw2 = Zufall.eins(kand);
+      if (fsDurch.length === 1 && fs2.length && (nw2 === null || Zufall.chance(0.15))) lb.setze(Zufall.eins(fs2), 0, 5);
+      else if (nw2 !== null) lb.setze(nw2, 0, 5);
+      else if (fsDurch.length < 2) fehler('Schwerpunkt (2 NW oder 2 FS durchgehend) nicht erfüllbar.');
+    }
+
+    // ---------- Sport als Abiturfach: genug nicht einzubringende Kurse ----------
+    if (lb.hat(SP) && lb.get(SP).abi !== null) {
+      let relQ = null, kml = null;
+      for (const [id, b] of lb.p) {
+        const kat = F.katVon(id);
+        if (b.abi !== null || lb.ende(id) !== 3 || !F.moeglichVonBis(id, 4, 5)) continue;
+        if (kat === 'REL') relQ = id;
+        if (kat === 'KUMU') kml = id;
+      }
+      const vxF = Zufall.eins(F.ids('VX').filter(id => F.moeglichVonBis(id, 2, 5)));
+      const li = Zufall.eins(F.ids('LIT').filter(id => F.moeglichVonBis(id, 2, 3) && !this.gkVerboten(id) && !lb.hat(id)));
+      const bausteine = {};
+      if (relQ !== null) bausteine.rel = () => lb.setze(relQ, 4, 5);
+      if (kml !== null) bausteine.kml = () => lb.setze(kml, 4, 5);
+      if (li !== null) bausteine.li = () => lb.setze(li, 2, 3);
+      if (vxF !== null) { bausteine.vx1 = () => lb.setze(vxF, 2, 3, 'VTF'); bausteine.vx2 = () => lb.setze(vxF, 4, 5, 'VTF'); }
+      for (const k of Zufall.mischen(Object.keys(bausteine)).slice(0, 2)) bausteine[k]();
+    }
+
+    this.waehleProjektkurs(lb, abi.pxAbi, pxFaecher);
+    this.setzeSchriftlichkeit(lb, gwDurch, nwk);
+    this.gleicheKurszahlAus(lb, streng);
+    this.fuelleEF(lb, ef11);
+    if (lb.hat(SP) && lb.get(SP).abi !== null && this.sichereReduktion(lb) < 4) fehler('Sport als Abiturfach: zu wenige frei einbringbare Kurse.');
+    return lb;
+  }
+
+  /** untere Abschätzung der nicht einzubringenden Kurse (VX, REL bzw. KU/MU/LI über 2 Kurse hinaus) */
+  sichereReduktion(lb) {
+    const F = this.F;
+    let vx = 0, rel = 0, relAbi = false, kml = 0, kmlAbi = false;
+    for (const [id, b] of lb.p) {
+      let n = 0; for (let h = 2; h <= 5; h++) if (b.k[h] !== null) n++;
+      switch (F.katVon(id)) {
+        case 'VX': vx += n; break;
+        case 'REL': rel += n; relAbi = relAbi || b.abi !== null; break;
+        case 'KUMU': case 'LIT': kml += n; kmlAbi = kmlAbi || b.abi !== null; break;
+      }
+    }
+    return vx + (relAbi ? 0 : Math.max(0, rel - 2)) + (kmlAbi ? 0 : Math.max(0, kml - 2));
+  }
+
+  zusatzkursBeginn(kat) {
+    const d = this.daten;
+    const hat = kat === 'GE' ? d.hatZusatzkursGE : d.hatZusatzkursSW;
+    const beginn = kat === 'GE' ? d.beginnZusatzkursGE : d.beginnZusatzkursSW;
+    if (!hat || beginn === null || beginn === undefined) return null;
+    const i = HJ_NAMEN.indexOf(String(beginn));
+    return (i < 2 || i > 4) ? null : i;
+  }
+
+  waehleProjektkurs(lb, alsAbi5, pxFaecher) {
+    const F = this.F;
+    const optionen = [];
+    for (const px of pxFaecher) {
+      const f = F.alle.get(px);
+      for (let ref of [f.referenzfach1ID ?? null, f.referenzfach2ID ?? null]) {
+        if (ref === null) continue;
+        ref = Number(ref);
+        if (!F.kat.has(ref) || ['PX', 'VX', 'LIT', 'SP'].includes(F.katVon(ref))) continue;
+        if (!lb.belegtVonBis(ref, 0, 3)) continue;
+        if (alsAbi5 && lb.get(ref).abi !== null) continue;
+        optionen.push([px, ref]);
+      }
+    }
+    if (!optionen.length && alsAbi5) { this.waehleProjektkurs(lb, false, pxFaecher); this.ergaenzeAbi5GK(lb); return; }
+    if (!optionen.length) fehler('Kein Projektkurs passt zu den gewählten Referenzfächern.');
+    const [px, ref] = Zufall.eins(optionen);
+    lb.setze(px, 4, 5, 'PJK');
+    lb.get(px).ref = ref;
+    if (alsAbi5) lb.get(px).abi = 5;
+  }
+
+  ergaenzeAbi5GK(lb) {
+    const F = this.F;
+    const inhalte = new Set();
+    for (const [id, b] of lb.p) if (b.abi !== null) inhalte.add(F.inhalt(id));
+    const kand = [...F.kat.keys()].filter(id => ['KUMU', 'GE', 'SW', 'PL', 'GWS', 'NWK', 'NWN'].includes(F.katVon(id))
+      && F.durchgehend(id) && F.abiGK(id) && !inhalte.has(F.inhalt(id)) && (!lb.hat(id) || lb.belegtVonBis(id, 0, 5))
+      && (lb.hat(id) || !this.gkVerboten(id)));
+    const id = Zufall.eins(kand);
+    if (id === null) fehler('Kein 5. Abiturfach gefunden.');
+    lb.setze(id, 0, 5);
+    lb.get(id).abi = 5;
+  }
+
+  setzeSchriftlichkeit(lb, gwDurch, nwk) {
+    const F = this.F;
+    for (const b of lb.p.values()) b.s = Array(6).fill(false);
+    for (const [id, b] of lb.p) {
+      const kat = F.katVon(id);
+      if (['D', 'M', 'FS'].includes(kat)) lb.schriftlich(id, 0, 1);
+      if (kat === 'PX') continue;
+      const abi = b.abi;
+      if (abi === 1 || abi === 2 || abi === 3) lb.schriftlich(id, 2, 5);
+      else if (abi === 4 || abi === 5) lb.schriftlich(id, 2, 4);
+      else if (['D', 'M'].includes(kat) || F.istNeueFS(id)) lb.schriftlich(id, 2, 4);
+      if (F.istNeueFS(id)) lb.schriftlich(id, 0, 4);
+    }
+    lb.schriftlich(nwk, 0, 1);
+    lb.schriftlich(gwDurch, 0, 1);
+    lb.schriftlich(nwk, 2, 4);
+    for (const id of lb.p.keys()) if (F.katVon(id) === 'FS' && lb.belegtVonBis(id, 0, 5)) lb.schriftlich(id, 2, 4);
+    let gwOk = false;
+    for (const [id, b] of lb.p) if (['GE', 'SW', 'PL', 'GWS', 'REL'].includes(F.katVon(id)) && b.abi !== null && b.abi <= 5) gwOk = true;
+    if (!gwOk) lb.schriftlich(gwDurch, 2, 4);
+    for (const [id, b] of lb.p) if (F.katVon(id) === 'PX' && b.ref !== null) lb.schriftlich(b.ref, 2, 3);
+    for (const id of lb.p.keys()) {
+      if (['SP', 'PX', 'VX', 'LIT'].includes(F.katVon(id))) continue;
+      if (Zufall.chance(0.25)) lb.schriftlich(id, 0, 1);
+    }
+    for (const [id, b] of lb.p) if (b.abi === null || b.abi >= 4) lb.schriftlich(id, 5, 5, false);
+    for (const [id, b] of lb.p) if (b.abi === 1 || b.abi === 2 || b.abi === 3) lb.schriftlich(id, 5, 5, true);
+  }
+
+  /** genau 40 Kurse in der Q-Phase; bei streng zusätzlich 10 je Halbjahr */
+  gleicheKurszahlAus(lb, streng) {
+    const F = this.F;
+    const vx = Zufall.eins(F.ids('VX'));
+    const abstand = c => streng ? c.reduce((d, x) => d + Math.abs(x - 10), 0) : Math.abs(c.reduce((a, b) => a + b, 0) - 40);
+    for (let i = 0; i < 80; i++) {
+      const c = kurseJeHalbjahr(lb);
+      const d0 = abstand(c);
+      if (d0 === 0) return;
+      const aktionen = [];
+      // Fach, das nach Q1.2 endet, bis Q2.2 verlängern
+      for (const [id, b] of lb.p) {
+        if (['PX', 'VX', 'LIT'].includes(F.katVon(id)) || b.k.includes('ZK')) continue;
+        if (lb.ende(id) === 3 && F.moeglichVonBis(id, 4, 5)) aktionen.push([[0, 0, 1, 1], () => lb.setze(id, 4, 5, 'GK', false)]);
+      }
+      // neues Fach ab EF.1
+      for (const id of F.kat.keys()) {
+        if (lb.hat(id) || !this.darfZusaetzlich(lb, id) || this.gkVerboten(id)) continue;
+        if (F.moeglichVonBis(id, 0, 3)) aktionen.push([[1, 1, 0, 0], () => lb.setze(id, 0, 3, 'GK', false)]);
+        if (F.durchgehend(id)) aktionen.push([[1, 1, 1, 1], () => lb.setze(id, 0, 5, 'GK', false)]);
+      }
+      // GE/SW: Q1-Grundkurs durch Zusatzkurs ersetzen
+      for (const [id, b] of lb.p) {
+        const kat = F.katVon(id);
+        if (!['GE', 'SW'].includes(kat) || b.abi !== null || lb.ende(id) !== 3 || b.k[2] !== 'GK') continue;
+        if (this.gkVorgabe.pflicht.includes(id)) continue;
+        let istRef = false;
+        for (const b2 of lb.p.values()) if (b2.ref === id) istRef = true;
+        if (istRef) continue;
+        const zk = this.zusatzkursBeginn(kat);
+        if (zk === null || !F.moeglich(id, zk) || !F.moeglich(id, zk + 1)) continue;
+        const delta = [-1, -1, 0, 0]; delta[zk - 2]++; delta[zk - 1]++;
+        aktionen.push([delta, () => { b.k[2] = b.k[3] = null; b.s[2] = b.s[3] = false; lb.setze(id, zk, zk + 1, 'ZK'); }]);
+      }
+      // Zusatzkurs durch Grundkurs in der Q1 ersetzen
+      for (const [id, b] of lb.p) {
+        if (!b.k.includes('ZK') || this.gkVerboten(id) || !lb.belegtVonBis(id, 0, 1) || !F.moeglichVonBis(id, 2, 3)) continue;
+        const delta = [1, 1, 0, 0];
+        for (let h = 2; h <= 5; h++) if (b.k[h] === 'ZK') delta[h - 2]--;
+        aktionen.push([delta, () => {
+          for (let h = 2; h <= 5; h++) if (b.k[h] === 'ZK') { b.k[h] = null; b.s[h] = false; }
+          lb.setze(id, 2, 3);
+        }]);
+      }
+      // Literatur in zwei aufeinanderfolgenden Halbjahren
+      for (const id of F.ids('LIT')) {
+        if (lb.hat(id)) continue;
+        if (F.moeglichVonBis(id, 2, 3) && !this.gkVerboten(id)) aktionen.push([[1, 1, 0, 0], () => lb.setze(id, 2, 3, 'GK', false)]);
+        if (F.moeglichVonBis(id, 4, 5)) aktionen.push([[0, 0, 1, 1], () => lb.setze(id, 4, 5, 'GK', false)]);
+      }
+      // Vertiefungskurs in einem Halbjahr (max. 4)
+      if (vx !== null) {
+        const anz = lb.hat(vx) ? lb.get(vx).k.filter(k => k !== null).length : 0;
+        if (anz < 4) for (let h = 2; h <= 5; h++) if (F.moeglich(vx, h) && !lb.belegt(vx, h)) {
+          const delta = [0, 0, 0, 0]; delta[h - 2] = 1;
+          aktionen.push([delta, () => lb.setze(vx, h, h, 'VTF', false)]);
+        }
+      }
+      // freiwillige Belegungen zurücknehmen
+      for (const [id, b] of lb.p) {
+        if (b.pflicht) continue;
+        const kat = F.katVon(id);
+        if (kat === 'VX') {
+          for (let h = 2; h <= 5; h++) if (lb.belegt(id, h)) { const delta = [0, 0, 0, 0]; delta[h - 2] = -1; aktionen.push([delta, () => { b.k[h] = null; }]); }
+          continue;
+        }
+        if (kat === 'LIT') { aktionen.push([lb.belegt(id, 2) ? [-1, -1, 0, 0] : [0, 0, -1, -1], () => lb.p.delete(id)]); continue; }
+        if (lb.ende(id) === 5 && lb.belegt(id, 2)) aktionen.push([[0, 0, -1, -1], () => { b.k[4] = b.k[5] = null; }]);
+        else if (lb.ende(id) === 3 && lb.belegt(id, 2)) aktionen.push([[-1, -1, 0, 0], () => { b.k[2] = b.k[3] = null; }]);
+      }
+      const gut = [];
+      for (const [delta, fn] of aktionen) {
+        const neu = c.map((x, j) => x + delta[j]);
+        if (abstand(neu) < d0) gut.push(fn);
+      }
+      if (!gut.length) break;
+      Zufall.eins(gut)();
+      if (vx !== null && lb.hat(vx) && !lb.get(vx).k.some(k => k !== null)) lb.p.delete(vx);
+    }
+    fehler(streng ? 'Je Halbjahr 10 Kurse in der Q-Phase nicht erreichbar.' : 'Die Kurszahl 40 in der Q-Phase konnte nicht erreicht werden.');
+  }
+
+  darfZusaetzlich(lb, id) {
+    const F = this.F;
+    const kat = F.katVon(id);
+    if (['PX', 'VX', 'LIT', 'SP', 'D', 'M', 'FS'].includes(kat)) return false;   // Fremdsprachen nicht zusätzlich (Sprachenfolge)
+    if (['GE', 'SW', 'REL'].includes(kat)) for (const j of lb.p.keys()) if (F.katVon(j) === kat) return false;
+    for (const j of lb.p.keys()) if (F.inhalt(j) === F.inhalt(id)) return false;
+    return true;
+  }
+
+  zaehleEF(lb) {
+    const c = [0, 0];
+    for (const [id, b] of lb.p) for (let h = 0; h <= 1; h++) if (b.k[h] !== null && this.F.katVon(id) !== 'VX') c[h]++;
+    return Math.min(...c);
+  }
+
+  /** EF: genau 11 Fächer in EF.1 und EF.2; falls nicht möglich (ef11 = false) mindestens 10 */
+  fuelleEF(lb, ef11 = true) {
+    const F = this.F;
+    const anzahl = h => { let n = 0; for (const [id, b] of lb.p) if (b.k[h] !== null && F.katVon(id) !== 'VX') n++; return n; };
+    aussen:
+    for (const durchgang of [1, 2]) for (const id of Zufall.mischen([...lb.p.keys()])) {
+      if (Math.max(anzahl(0), anzahl(1)) <= 11) break aussen;
+      const b = lb.get(id);
+      if (!b) continue;
+      if (durchgang === 1 && !b.pflicht && lb.ende(id) <= 1) lb.p.delete(id);
+      if (durchgang === 2 && b.k.includes('ZK') && b.k[2] === null && b.k[3] === null && b.k[0] !== null) {
+        b.k[0] = b.k[1] = null; b.s[0] = b.s[1] = false;     // Zusatzkurs GE/SW ohne EF-Belegung
+      }
+    }
+    for (let i = 0; i < 12 && Math.min(anzahl(0), anzahl(1)) < 11; i++) {
+      const id = Zufall.eins([...F.kat.keys()].filter(id => !lb.hat(id) && F.moeglichVonBis(id, 0, 1) && this.darfZusaetzlich(lb, id)));
+      if (id === null) break;
+      lb.setze(id, 0, 1, 'GK', false);
+      if (Zufall.chance(0.3)) lb.schriftlich(id, 0, 1);
+    }
+    if (ef11 && (anzahl(0) !== 11 || anzahl(1) !== 11)) fehler('In der EF können nicht genau 11 Fächer belegt werden.');
+    if (Math.min(anzahl(0), anzahl(1)) < 10) fehler('In der EF können nicht 10 Fächer belegt werden.');
+  }
+
+  waehleGKL(lb) {
+    const F = this.F;
+    const vorgaben = this.daten.gkl || [];
+    const gkl = Array(6).fill(null);
+    for (const af of [1, 2, 3]) {
+      let pflicht = false;
+      for (const [id, b] of lb.p) {
+        if (F.aufgabenfeld(id) !== af) continue;
+        for (let h = 0; h <= 1; h++) if (b.k[h] === 'GK' && b.s[h]) pflicht = true;
+      }
+      if (pflicht) {
+        const wahl = Zufall.eins(vorgaben.filter(v => Number(v.idHalbjahr) <= 1 && this.passtGKL(lb, v, af)));
+        if (wahl === null) {
+          const vorhanden = vorgaben.some(v => Number(v.idHalbjahr) <= 1 && F.alle.has(Number(v.idFach)) && F.aufgabenfeld(Number(v.idFach)) === af);
+          fehler(vorhanden ? `Kein passender gleichwertiger Leistungsnachweis (GKL) in der EF für Aufgabenfeld ${af}.`
+                           : `Für die EF sind im Aufgabenfeld ${af} keine GKL-Vorgaben in der Datei definiert.`);
+        }
+        gkl[af - 1] = Number(wahl.id);
+      }
+      const kand = vorgaben.filter(v => [2, 3, 4].includes(Number(v.idHalbjahr)) && this.passtGKL(lb, v, af));
+      if (kand.length) gkl[2 + af] = Number(Zufall.eins(kand).id);
+    }
+    return gkl;
+  }
+
+  passtGKL(lb, v, af) {
+    const fid = Number(v.idFach), h = Number(v.idHalbjahr);
+    if (!this.F.kat.has(fid) || this.F.aufgabenfeld(fid) !== af || !lb.hat(fid)) return false;
+    return lb.get(fid).k[h] === 'GK' && lb.get(fid).s[h];
+  }
+
+  pruefeFachkombinationen(lb) {
+    for (const k of this.daten.fachkombinationen || []) {
+      const f1 = Number(k.fachID1), f2 = Number(k.fachID2);
+      const ka1 = k.kursart1 ?? null, ka2 = k.kursart2 ?? null;
+      for (let h = 0; h <= 5; h++) {
+        if (!(k.gueltigInHalbjahr || [])[h]) continue;
+        const b1 = lb.belegt(f1, h) && (ka1 === null || ka1 === '' || lb.get(f1).k[h] === ka1);
+        if (!b1) continue;
+        const b2 = lb.belegt(f2, h) && (ka2 === null || ka2 === '' || lb.get(f2).k[h] === ka2);
+        if (Number(k.typ) === 0 && b2) fehler('Unzulässige Fächerkombination: ' + (k.hinweistext ?? ''));
+        if (Number(k.typ) === 1 && !b2) fehler('Geforderte Fächerkombination fehlt: ' + (k.hinweistext ?? ''));
+      }
+    }
+  }
+
+  pruefeEndkontrolle(lb) {
+    if (lb.kurseQ() !== 40) fehler('Kurszahl ungleich 40.');
+    const abi = [...lb.p.values()].filter(b => b.abi !== null).map(b => b.abi).sort();
+    if (abi.join() !== '1,2,3,4,5') fehler('Abiturfächer unvollständig.');
+    for (const id of this.gkVorgabe.pflicht)
+      if (!lb.hat(id) || lb.get(id).k[2] !== 'GK' || lb.get(id).k[3] !== 'GK') fehler('GK-Vorgabe nicht erfüllt.');
+    for (const id of this.gkVorgabe.verboten)
+      if (lb.hat(id) && (lb.get(id).k[2] === 'GK' || lb.get(id).k[3] === 'GK')) fehler('GK-Verbot nicht eingehalten.');
+    for (const id of this.lkVorgabe.pflicht)
+      if (!lb.hat(id) || lb.get(id).k[2] !== 'LK') fehler('LK-Vorgabe nicht erfüllt.');
+    for (const ids of this.efVorgabe)
+      if (!ids.some(id => lb.belegtVonBis(id, 0, 1))) fehler('EF-Vorgabe nicht erfüllt.');
+    for (const [id, b] of lb.p) for (let h = 0; h <= 5; h++)
+      if (b.k[h] !== null && !this.F.moeglich(id, h)) fehler('Fach in einem Halbjahr nicht wählbar.');
+  }
+
+  export(lb) {
+    const F = this.F;
+    const sort = id => Number(F.alle.get(id).sortierung ?? 32000);
+    const ids = [...lb.p.keys()].sort((a, b) => (sort(a) - sort(b)) || (a - b));
+    const r = [];
+    for (const id of ids) {
+      const b = lb.get(id);
+      if (!b.k.some(k => k !== null)) continue;
+      r.push({
+        fachID: id,
+        abiturFach: b.abi,
+        kursart: b.k.slice(),
+        schriftlich: b.k.map((k, h) => k !== null && b.s[h]),
+        idReferenzfach: b.ref,
+      });
+    }
+    return r;
+  }
+}
+
+/* ---------------------------------------------------------------------- Datei-Ebene (ohne I/O) */
+
+/** prüft die Datei und liefert null oder einen Grund, warum sie nicht gefüllt wird */
+function pruefeDaten(daten, ueberschreiben) {
+  const rev = Number(daten.lpRevision ?? 0);
+  if (rev !== 2) return { status: 'fehler', meldung: `Nicht unterstützte LP-Revision (${rev}). Bitte die Dateien mit einer aktuellen SVWS-Version exportieren.` };
+  if (Number(daten.abiturjahr ?? 0) < 2030) return { status: 'fehler', meldung: `Abiturjahrgang ${daten.abiturjahr ?? '?'} – unterstützt wird die APO-GOSt ab Abitur 2030.` };
+  const s = (daten.schueler || [])[0];
+  if (!s) return { status: 'fehler', meldung: 'Die Datei enthält keinen Schüler.' };
+  if ((s.bewertetesHalbjahr || []).includes(true)) return { status: 'uebersprungen', meldung: 'Es liegen bereits bewertete Halbjahre vor.' };
+  if (s.bilingualeSprache) return { status: 'uebersprungen', meldung: 'Bilingualer Bildungsgang wird nicht automatisch geplant.' };
+  const hatWahlen = (s.fachbelegungen || []).some(fb => (fb.kursart || []).some(k => k));
+  if (hatWahlen && !ueberschreiben) return { status: 'uebersprungen', meldung: 'Enthält bereits Fachwahlen (nicht überschrieben).' };
+  return null;
+}
+
+/** füllt die (bereits entpackten) Daten einer .lp-Datei; verändert `daten` */
+function fuelleDaten(daten, ueberschreiben, vorgabe = {}) {
+  const s0 = (daten.schueler || [])[0] || {};
+  const info = { name: [s0.nachname, s0.vorname].filter(Boolean).join(', '), abijahr: Number(daten.abiturjahr) };
+  const grund = pruefeDaten(daten, ueberschreiben);
+  if (grund) return { ...info, ...grund };
+  const s = daten.schueler[0];
+  const gen = new LaufbahnGenerator(daten);
+  const erg = gen.erzeuge(s, vorgabe);
+  s.fachbelegungen = erg.fachbelegungen;
+  s.gkl = erg.gkl;
+
+  const F = gen.F;
+  const abi = {};
+  for (const fb of erg.fachbelegungen) if (fb.abiturFach !== null) abi[fb.abiturFach] = F.anzeige(fb.fachID);
+  const stat = { lk: [], belegt: [], gkQ1: [], efBelegt: [], q: [0, 0, 0, 0], ef: [0, 0] };
+  for (const fb of erg.fachbelegungen) {
+    for (let h = 2; h <= 5; h++) if (fb.kursart[h] !== null) stat.q[h - 2]++;
+    for (let h = 0; h <= 1; h++) if (fb.kursart[h] !== null && F.kuerzel(fb.fachID) !== 'VX') stat.ef[h]++;
+    let kz = F.kuerzel(fb.fachID);
+    if (F.katVon(fb.fachID) === 'FS' && !F.istNeueFS(fb.fachID)) kz = F.sprache(fb.fachID);
+    if (fb.abiturFach === 1 || fb.abiturFach === 2) stat.lk.push(kz);
+    if (fb.kursart.some(k => k !== null)) stat.belegt.push(kz);
+    if (fb.kursart[2] === 'GK' || fb.kursart[3] === 'GK') stat.gkQ1.push(kz);
+    if (fb.kursart[0] !== null && fb.kursart[1] !== null) stat.efBelegt.push(kz);
+  }
+  return { ...info, status: 'ok', meldung: erg.hinweise.join(' '), abi, stat };
+}
+
+/* ---------------------------------------------------------------------- Voreinstellungen */
+const LK_REGLER = { D: 'Deutsch', M: 'Mathematik', E: 'Englisch', BI: 'Biologie', PH: 'Physik', GE: 'Geschichte', EK: 'Erdkunde', SP: 'Sport' };
+const GK_REGLER = { BI: 'Biologie', CH: 'Chemie', PH: 'Physik', IF: 'Informatik', GE: 'Geschichte', EK: 'Erdkunde', PA: 'Pädagogik', LI: 'Literatur' };
+const REGLER_STANDARD = {
+  kumu: 50,
+  LK: { D: 30, M: 35, E: 30, BI: 25, PH: 10, GE: 15, EK: 10, SP: 5 },
+  GK: { BI: 40, CH: 25, PH: 20, IF: 15, GE: 50, EK: 30, PA: 30, LI: 20 },
+};
+function lkAngeboten(daten, k) {
+  const gen = new LaufbahnGenerator(daten);
+  return gen.idsZuKuerzel(k).some(id => gen.F.abiLK(id) && gen.F.durchgehend(id));
+}
+/** kann diese/r Schüler/in das Fach (Kürzel) in EF.1 und EF.2 belegen? (bei Fremdsprachen: fortführbar laut Sprachenfolge) */
+function efMoeglich(daten, k) {
+  const gen = new LaufbahnGenerator(daten);
+  const s = (daten.schueler || [])[0] || {};
+  const sp = new Sprachen(s);
+  return gen.idsZuKuerzel(k).some(id => gen.F.moeglichVonBis(id, 0, 1) && (gen.F.katVon(id) !== 'FS' || sp.fortfuehrbar(gen.F.sprache(id))));
+}
+
+function gkQ1Angeboten(daten, k) {
+  const gen = new LaufbahnGenerator(daten);
+  return gen.idsZuKuerzel(k).some(id => k === 'LI' ? gen.F.moeglichVonBis(id, 2, 3) : gen.F.moeglichVonBis(id, 0, 3));
+}
+
+const cmp = (a, b) => a < b ? -1 : a > b ? 1 : 0;
+const cmpArr = (a, b) => { for (let i = 0; i < a.length; i++) { const c = cmp(a[i], b[i]); if (c) return c; } return 0; };
+
+/** verteilt die Anteile exakt auf n Schüler/innen → [Vorgaben je Index, Warnungen] */
+/**
+ * optionen.efOhneMax: { kuerzel: 'E', max: 0..10, unmoeglich: Set<Index> } – höchstens max Schüler/innen ohne dieses Fach in der EF;
+ * wer es laut Sprachenfolge nicht belegen kann, zählt zuerst zu den Ausnahmen.
+ */
+function verteileVorgaben(n, lkAnteile, kuProzent, gkAnteile = {}, optionen = {}) {
+  const vorgaben = Array.from({ length: n }, () => ({ lkPflicht: [], lkVerboten: [], gkPflicht: [], gkVerboten: [], gesperrt: [], efPflicht: [] }));
+  const warn = [];
+  if (n === 0) return [vorgaben, warn];
+  const last = Array(n).fill(0);
+  const absteigend = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+  for (const [k, prozent] of absteigend(lkAnteile)) {
+    const soll = Math.round(n * prozent / 100);
+    // Schüler/innen, die das Fach in der EF gar nicht belegen können, bekommen es auch nicht als LK
+    const ausgeschlossen = (optionen.efOhneMax && optionen.efOhneMax.kuerzel === k) ? new Set(optionen.efOhneMax.unmoeglich || []) : new Set();
+    const frei = Zufall.mischen([...Array(n).keys()].filter(i => last[i] < 2 && !ausgeschlossen.has(i))).sort((a, b) => last[a] - last[b]);
+    const gewaehlt = new Set(frei.slice(0, soll));
+    if (gewaehlt.size < soll) warn.push(`${k}-LK: nur ${gewaehlt.size} statt ${soll} Schüler/innen möglich (max. 2 LKs je Person).`);
+    for (let i = 0; i < n; i++) {
+      if (gewaehlt.has(i)) { vorgaben[i].lkPflicht.push(k); last[i]++; }
+      else vorgaben[i].lkVerboten.push(k);
+    }
+  }
+  const nw = ['BI', 'CH', 'PH'];
+  const hatNW = i => [...vorgaben[i].lkPflicht, ...vorgaben[i].gkPflicht].some(k => nw.includes(k));
+  for (const [k, prozent] of absteigend(gkAnteile)) {
+    const soll = Math.round(n * prozent / 100);
+    const lastGK = i => vorgaben[i].gkPflicht.length + (vorgaben[i].lkPflicht.includes('SP') ? 3 : 0);
+    const kand = Zufall.mischen([...Array(n).keys()].filter(i => !vorgaben[i].lkPflicht.includes(k)))
+      .sort((a, b) => nw.includes(k) ? cmpArr([+hatNW(a), lastGK(a)], [+hatNW(b), lastGK(b)]) : lastGK(a) - lastGK(b));
+    const gewaehlt = new Set(kand.slice(0, soll));
+    if (gewaehlt.size < soll) warn.push(`${k}-GK in Q1: nur ${gewaehlt.size} statt ${soll} Schüler/innen möglich (die übrigen haben ${k} als LK).`);
+    for (let i = 0; i < n; i++) {
+      if (gewaehlt.has(i)) { vorgaben[i].gkPflicht.push(k); if (!vorgaben[i].lkVerboten.includes(k)) vorgaben[i].lkVerboten.push(k); }
+      else vorgaben[i].gkVerboten.push(k);
+    }
+  }
+  if (nw.every(k => k in gkAnteile)) {
+    const ohne = [...Array(n).keys()].filter(i => !hatNW(i)).length;
+    if (ohne > 0) warn.push(`Für ${ohne} Schüler/innen bleibt nach den Reglern weder BI, CH noch PH (LK oder GK) – dort wird die Vorgabe gelockert, denn eine Naturwissenschaft ist Pflicht.`);
+  }
+  const efo = optionen.efOhneMax;
+  if (efo && n > 0) {
+    const unmoeglich = [...(efo.unmoeglich || [])].filter(i => i < n);
+    if (unmoeglich.length > efo.max)
+      warn.push(`${unmoeglich.length} Schüler/innen können ${efo.name || efo.kuerzel} in der EF laut Sprachenfolge bzw. Fächerangebot nicht belegen – mehr als die erlaubten ${efo.max}.`);
+    const frei = new Set(unmoeglich);
+    // restliche Ausnahmen zufällig – aber nicht an Schüler/innen mit LK in diesem Fach
+    const rest = Zufall.mischen([...Array(n).keys()].filter(i => !frei.has(i) && !vorgaben[i].lkPflicht.includes(efo.kuerzel)));
+    for (const i of rest) { if (frei.size >= efo.max) break; frei.add(i); }
+    for (let i = 0; i < n; i++) if (!frei.has(i)) vorgaben[i].efPflicht.push(efo.kuerzel);
+  }
+  if (kuProzent !== null && kuProzent !== undefined) {
+    const anzKU = Math.round(n * kuProzent / 100);
+    Zufall.mischen([...Array(n).keys()]).forEach((i, j) => vorgaben[i].gesperrt.push(j < anzKU ? 'MU' : 'KU'));
+  }
+  return [vorgaben, warn];
+}
+
+const LPM = { GeneratorFehler, LaufbahnGenerator, pruefeDaten, fuelleDaten, verteileVorgaben, lkAngeboten, gkQ1Angeboten, efMoeglich,
+              LK_REGLER, GK_REGLER, REGLER_STANDARD };
+if (typeof module !== 'undefined' && module.exports) module.exports = LPM;
+else global.LPM = LPM;
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+</script>
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+
+/* ------------------------------------------------------------------ Komprimierung */
+const unterstuetzt = 'DecompressionStream' in window && 'CompressionStream' in window;
+if (!unterstuetzt) { $('browserFehler').hidden = false; }
+
+const durchStream = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
+const gunzip = bytes => durchStream(bytes, new DecompressionStream('gzip'));
+const gzip = bytes => durchStream(bytes, new CompressionStream('gzip'));
+const inflateRaw = bytes => durchStream(bytes, new DecompressionStream('deflate-raw'));
+const utf8 = new TextDecoder('utf-8'), utf8enc = new TextEncoder();
+
+async function lpLesen(bytes) {
+  const json = (bytes[0] === 0x1f && bytes[1] === 0x8b) ? utf8.decode(await gunzip(bytes)) : utf8.decode(bytes);
+  try { return JSON.parse(json); } catch (e) { throw new Error('Die Datei ist keine gültige Laufbahnplanungsdatei (gzip/JSON).'); }
+}
+const lpSchreiben = async daten => gzip(utf8enc.encode(JSON.stringify(daten)));
+
+/* ------------------------------------------------------------------ ZIP lesen / schreiben */
+async function zipLesen(bytes) {
+  const dv = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  let eocd = -1;
+  for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+  if (eocd < 0) throw new Error('Das ZIP-Archiv ist beschädigt.');
+  const anzahl = dv.getUint16(eocd + 10, true);
+  let p = dv.getUint32(eocd + 16, true);
+  const r = [];
+  for (let n = 0; n < anzahl; n++) {
+    if (dv.getUint32(p, true) !== 0x02014b50) break;
+    const methode = dv.getUint16(p + 10, true), groesse = dv.getUint32(p + 20, true);
+    const nameLen = dv.getUint16(p + 28, true), extraLen = dv.getUint16(p + 30, true), kommLen = dv.getUint16(p + 32, true);
+    const offset = dv.getUint32(p + 42, true);
+    const name = utf8.decode(bytes.subarray(p + 46, p + 46 + nameLen));
+    p += 46 + nameLen + extraLen + kommLen;
+    if (!/\.lp$/i.test(name) || name.includes('__MACOSX')) continue;
+    const start = offset + 30 + dv.getUint16(offset + 26, true) + dv.getUint16(offset + 28, true);
+    const daten = bytes.subarray(start, start + groesse);
+    if (methode === 0) r.push({ name, bytes: daten.slice() });
+    else if (methode === 8) r.push({ name, bytes: await inflateRaw(daten) });
+  }
+  return r;
+}
+
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = b => { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+
+function zipErzeugen(dateien) {   // [{name, bytes}] → Blob (Methode "stored", .lp ist bereits komprimiert)
+  const d = new Date();
+  const zeit = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
+  const datum = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+  const teile = [], zentral = [];
+  let offset = 0;
+  for (const { name, bytes } of dateien) {
+    const nb = utf8enc.encode(name), crc = crc32(bytes);
+    const lh = new DataView(new ArrayBuffer(30));
+    [[0, 0x04034b50, 4], [4, 20, 2], [6, 0x0800, 2], [8, 0, 2], [10, zeit, 2], [12, datum, 2], [14, crc, 4], [18, bytes.length, 4], [22, bytes.length, 4], [26, nb.length, 2], [28, 0, 2]]
+      .forEach(([o, v, l]) => l === 4 ? lh.setUint32(o, v, true) : lh.setUint16(o, v, true));
+    const ch = new DataView(new ArrayBuffer(46));
+    [[0, 0x02014b50, 4], [4, 20, 2], [6, 20, 2], [8, 0x0800, 2], [10, 0, 2], [12, zeit, 2], [14, datum, 2], [16, crc, 4], [20, bytes.length, 4], [24, bytes.length, 4],
+     [28, nb.length, 2], [30, 0, 2], [32, 0, 2], [34, 0, 2], [36, 0, 2], [38, 0, 4], [42, offset, 4]]
+      .forEach(([o, v, l]) => l === 4 ? ch.setUint32(o, v, true) : ch.setUint16(o, v, true));
+    teile.push(lh, nb, bytes); zentral.push(ch, nb);
+    offset += 30 + nb.length + bytes.length;
+  }
+  const groesseZentral = zentral.reduce((s, x) => s + x.byteLength, 0);
+  const ende = new DataView(new ArrayBuffer(22));
+  [[0, 0x06054b50, 4], [4, 0, 2], [6, 0, 2], [8, dateien.length, 2], [10, dateien.length, 2], [12, groesseZentral, 4], [16, offset, 4], [20, 0, 2]]
+    .forEach(([o, v, l]) => l === 4 ? ende.setUint32(o, v, true) : ende.setUint16(o, v, true));
+  return new Blob([...teile, ...zentral, ende], { type: 'application/zip' });
+}
+
+function herunterladen(blob, name) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+/* ------------------------------------------------------------------ Regler */
+const { LK_REGLER, GK_REGLER, REGLER_STANDARD } = LPM;
+const SPEICHER = 'lp-multiwahl-regler';
+let gespeichert = {};
+try { gespeichert = JSON.parse(localStorage.getItem(SPEICHER) || '{}') || {}; } catch (e) { gespeichert = {}; }
+
+function regelZeile(name, text, wert, art, step = 1) {
+  const div = document.createElement('div');
+  div.className = 'regel' + (art === 'kumu' ? ' kumu-regel' : '');
+  const g = gespeichert[name] || {};
+  div.innerHTML = `<label class="cb"><input type="checkbox" data-name="${name}"> <span></span></label>
+    <input type="range" min="0" max="100" step="${step}" data-art="${art}" data-name="${name}"><output></output>`;
+  div.querySelector('span').textContent = text;
+  div.querySelector('input[type=checkbox]').checked = !!g.aktiv;
+  const sl = div.querySelector('input[type=range]');
+  sl.value = Number.isFinite(g.wert) ? g.wert : wert;
+  sl.setAttribute('aria-label', art === 'kumu' ? 'Verhältnis Kunst zu Musik' : `Anteil ${text}-${art.toUpperCase()}`);
+  return div;
+}
+const lkBox = $('lkRegler'), gkBox = $('gkRegler');
+for (const [k, bez] of Object.entries(LK_REGLER)) lkBox.insertBefore(regelZeile('LK_' + k, bez, REGLER_STANDARD.LK[k], 'lk'), $('summe'));
+for (const [k, bez] of Object.entries(GK_REGLER)) gkBox.appendChild(regelZeile('GK_' + k, bez, REGLER_STANDARD.GK[k], 'gk'));
+gkBox.appendChild(regelZeile('kumu', 'Kunst : Musik', REGLER_STANDARD.kumu, 'kumu', 5));
+const regeln = Array.from(document.querySelectorAll('.regel:not(.ef)'));
+const ohneE = $('ohneE');
+ohneE.value = Number.isFinite(gespeichert.ohneE) ? Math.max(0, Math.min(10, gespeichert.ohneE)) : 0;
+if (regeln.some(r => r.querySelector('input[type=checkbox]').checked)) $('reglerBox').open = true;
+
+function leseRegler() {
+  const r = {};
+  for (const z of regeln) {
+    const cb = z.querySelector('input[type=checkbox]'), sl = z.querySelector('input[type=range]');
+    r[cb.dataset.name] = { aktiv: cb.checked, wert: Number(sl.value) };
+  }
+  r.ohneE = Number(ohneE.value);
+  return r;
+}
+function aktualisiere() {
+  let summe = 0;
+  for (const z of regeln) {
+    const cb = z.querySelector('input[type=checkbox]'), sl = z.querySelector('input[type=range]'), out = z.querySelector('output');
+    sl.disabled = !cb.checked; z.classList.toggle('aus', !cb.checked);
+    const v = +sl.value;
+    if (!cb.checked) out.textContent = 'zufällig';
+    else if (sl.dataset.art === 'kumu') out.textContent = `KU ${v} : ${100 - v} MU`;
+    else { out.textContent = v + ' %'; if (sl.dataset.art === 'lk') summe += v; }
+  }
+  ohneE.nextElementSibling.textContent = `höchstens ${ohneE.value}`;
+  $('summe').textContent = summe > 200 ? `⚠ Zusammen ${summe} % – jede/r hat nur 2 LKs (max. 200 %).` : '';
+  try { localStorage.setItem(SPEICHER, JSON.stringify(leseRegler())); } catch (e) { /* Speichern nicht möglich – egal */ }
+}
+regeln.forEach(z => z.addEventListener('input', aktualisiere));
+ohneE.addEventListener('input', aktualisiere);
+aktualisiere();
+
+/* ------------------------------------------------------------------ Dateiauswahl */
+const drop = $('drop'), input = $('dateien'), los = $('los');
+let auswahl = [];
+function zeige() {
+  const n = auswahl.length;
+  los.disabled = n === 0 || !unterstuetzt;
+  $('liste').textContent = n ? `${n} Datei(en) ausgewählt: ${auswahl.slice(0, 3).map(f => f.name).join(', ')}${n > 3 ? ` und ${n - 3} weitere` : ''}` : '';
+}
+input.addEventListener('change', () => { auswahl = Array.from(input.files); zeige(); });
+['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => { auswahl = Array.from(e.dataTransfer.files).filter(f => /\.(lp|zip)$/i.test(f.name)); zeige(); });
+
+/* ------------------------------------------------------------------ Verarbeitung */
+let ergebnisDateien = [];   // [{name, bytes}] – nur im Speicher dieses Fensters
+const pause = () => new Promise(r => setTimeout(r, 0));
+
+function eindeutig(name, vergeben) {
+  let n = name.split(/[\\/]/).pop().replace(/[\u0000-\u001f<>:"|?*]/g, '_') || 'datei.lp';
+  if (!/\.lp$/i.test(n)) n += '.lp';
+  let kand = n, i = 2;
+  while (vergeben.has(kand.toLowerCase())) kand = n.replace(/\.lp$/i, `_${i++}.lp`);
+  vergeben.add(kand.toLowerCase());
+  return kand;
+}
+
+$('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!auswahl.length) return;
+  los.disabled = true; los.textContent = 'Wird erzeugt …';
+  $('fortschrittZeile').hidden = false;
+  const fortschritt = (wert, max, text) => { $('fortschritt').max = max; $('fortschritt').value = wert; $('fortschrittText').textContent = text; };
+  try {
+    await verarbeite(fortschritt);
+  } catch (err) {
+    alert('Unerwarteter Fehler: ' + err.message);
+  } finally {
+    los.disabled = false; los.textContent = 'Laufbahnen erzeugen';
+    $('fortschrittZeile').hidden = true;
+  }
+});
+
+async function verarbeite(fortschritt) {
+  const ueberschreiben = $('ueberschreiben').checked;
+  const regler = leseRegler();
+
+  // 1) Dateien einlesen (auch aus ZIP-Archiven)
+  fortschritt(0, 1, 'Dateien werden gelesen …');
+  const roh = [], vergeben = new Set();
+  for (const f of auswahl) {
+    const bytes = new Uint8Array(await f.arrayBuffer());
+    if (/\.zip$/i.test(f.name)) {
+      try { for (const z of await zipLesen(bytes)) roh.push({ name: eindeutig(z.name, vergeben), bytes: z.bytes }); }
+      catch (err) { roh.push({ name: eindeutig(f.name.replace(/\.zip$/i, '.lp'), vergeben), fehler: err.message }); }
+    } else roh.push({ name: eindeutig(f.name, vergeben), bytes });
+  }
+  roh.sort((a, b) => a.name.localeCompare(b.name, 'de', { numeric: true, sensitivity: 'base' }));
+  for (const r of roh) {
+    if (r.fehler) continue;
+    try { r.daten = await lpLesen(r.bytes); } catch (err) { r.fehler = err.message; }
+  }
+
+  // 2) Voreinstellungen exakt auf die füllbaren Dateien verteilen
+  const fuellbar = roh.filter(r => r.daten && !LPM.pruefeDaten(r.daten, ueberschreiben));
+  const warnungen = [];
+  const lkAnteile = {}, gkAnteile = {};
+  for (const [k, bez] of Object.entries(LK_REGLER)) if (regler['LK_' + k].aktiv) {
+    if (fuellbar.length && !LPM.lkAngeboten(fuellbar[0].daten, k)) { warnungen.push(`${bez} wird in diesem Jahrgang nicht als Leistungskurs (EF.1–Q2.2) angeboten – der Regler wird ignoriert.`); continue; }
+    lkAnteile[k] = regler['LK_' + k].wert;
+  }
+  for (const [k, bez] of Object.entries(GK_REGLER)) if (regler['GK_' + k].aktiv) {
+    if (fuellbar.length && !LPM.gkQ1Angeboten(fuellbar[0].daten, k)) { warnungen.push(`${bez} wird in diesem Jahrgang nicht als Grundkurs in der Q1 angeboten – der Regler wird ignoriert.`); continue; }
+    gkAnteile[k] = regler['GK_' + k].wert;
+  }
+  if (Object.values(lkAnteile).reduce((a, b) => a + b, 0) > 200) warnungen.push('Die LK-Anteile ergeben zusammen mehr als 200 % – nicht alle Vorgaben sind erfüllbar.');
+  for (const k of Object.keys(lkAnteile)) if (k in gkAnteile && lkAnteile[k] + gkAnteile[k] > 100) warnungen.push(`${k}: LK- und GK-Anteil ergeben zusammen mehr als 100 %.`);
+  // Englisch in der EF: höchstens regler.ohneE Ausnahmen; wer Englisch nicht belegen kann, zählt zuerst dazu
+  const unmoeglich = new Set();
+  fuellbar.forEach((r, i) => { if (!LPM.efMoeglich(r.daten, 'E')) unmoeglich.add(i); });
+  const [vorgaben, w] = LPM.verteileVorgaben(fuellbar.length, lkAnteile, regler.kumu.aktiv ? regler.kumu.wert : null, gkAnteile,
+    { efOhneMax: { kuerzel: 'E', name: 'Englisch', max: regler.ohneE, unmoeglich } });
+  warnungen.push(...w);
+  fuellbar.forEach((r, i) => { r.vorgabe = vorgaben[i]; });
+
+  // 3) Laufbahnen erzeugen (in Portionen, damit die Seite reagiert)
+  const ergebnisse = [];
+  ergebnisDateien = [];
+  for (let i = 0; i < roh.length; i++) {
+    const r = roh[i];
+    if (i % 5 === 0) { fortschritt(i, roh.length, `${i} von ${roh.length} Laufbahnen erzeugt …`); await pause(); }
+    if (r.fehler) { ergebnisse.push({ datei: r.name, status: 'fehler', meldung: r.fehler }); continue; }
+    let erg;
+    try { erg = LPM.fuelleDaten(r.daten, ueberschreiben, r.vorgabe || {}); }
+    catch (err) { erg = { status: 'fehler', meldung: err.message }; }
+    if (erg.status === 'ok') {
+      const bytes = await lpSchreiben(r.daten);
+      ergebnisDateien.push({ name: r.name, bytes });
+      erg.index = ergebnisDateien.length - 1;
+    }
+    ergebnisse.push({ datei: r.name, ...erg });
+    r.daten = null; r.bytes = null;
+  }
+  fortschritt(roh.length, roh.length, 'Fertig.');
+  zeigeErgebnis(ergebnisse, warnungen, regler);
+}
+
+/* ------------------------------------------------------------------ Ergebnis anzeigen */
+function zelle(tr, inhalt, klasse) {
+  const td = document.createElement('td');
+  if (klasse) td.className = klasse;
+  if (inhalt instanceof Node) td.appendChild(inhalt); else td.textContent = inhalt ?? '';
+  tr.appendChild(td);
+  return td;
+}
+
+function zeigeErgebnis(ergebnisse, warnungen, regler) {
+  const ok = ergebnisse.filter(e => e.status === 'ok');
+  $('ergebnis').hidden = false;
+  $('ergTitel').textContent = `${ok.length} von ${ergebnisse.length} Dateien gefüllt`;
+  $('zipBtn').hidden = ok.length === 0;
+
+  const wBox = $('warnungen'); wBox.textContent = '';
+  for (const w of warnungen) { const p = document.createElement('p'); p.className = 'hinweis'; p.textContent = w; wBox.appendChild(p); }
+
+  // Auswertung der Voreinstellungen
+  const aw = [];
+  if (ok.length) {
+    const proz = n => `${Math.round(100 * n / ok.length)} % (${n})`;
+    for (const [k, bez] of Object.entries(LK_REGLER)) if (regler['LK_' + k].aktiv)
+      aw.push([`${bez}-LK`, regler['LK_' + k].wert + ' %', proz(ok.filter(e => e.stat.lk.includes(k)).length)]);
+    for (const [k, bez] of Object.entries(GK_REGLER)) if (regler['GK_' + k].aktiv)
+      aw.push([`${bez}-GK in Q1`, regler['GK_' + k].wert + ' %', proz(ok.filter(e => e.stat.gkQ1.includes(k)).length)]);
+    aw.push(['Ohne Englisch in der EF', `höchstens ${regler.ohneE}`, `${ok.filter(e => !e.stat.efBelegt.includes('E')).length} Schüler/innen`]);
+    aw.push(['11 Fächer in der EF', 'alle', `${ok.filter(e => e.stat.ef.join() === '11,11').length} von ${ok.length}`]);
+    aw.push(['10 Kurse je Q-Halbjahr', 'möglichst alle', `${ok.filter(e => e.stat.q.join() === '10,10,10,10').length} von ${ok.length}`]);
+    if (regler.kumu.aktiv) aw.push(['Kunst : Musik', `${regler.kumu.wert} : ${100 - regler.kumu.wert}`,
+      `${ok.filter(e => e.stat.belegt.includes('KU')).length} : ${ok.filter(e => e.stat.belegt.includes('MU')).length} Schüler/innen`]);
+  }
+  const awT = $('auswertung'), awB = awT.querySelector('tbody');
+  awB.textContent = ''; awT.hidden = !aw.length;
+  for (const z of aw) { const tr = document.createElement('tr'); z.forEach(x => zelle(tr, x)); awB.appendChild(tr); }
+
+  // Tabelle je Datei
+  const tb = $('tabelle').querySelector('tbody');
+  tb.textContent = '';
+  const statusText = { ok: 'gefüllt', uebersprungen: 'übersprungen', fehler: 'Fehler' };
+  for (const e of ergebnisse) {
+    const tr = document.createElement('tr');
+    zelle(tr, e.datei);
+    zelle(tr, e.name || '');
+    const st = document.createElement('div');
+    const sp = document.createElement('span'); sp.className = 'st ' + e.status; sp.textContent = statusText[e.status] || e.status; st.appendChild(sp);
+    if (e.meldung) { const m = document.createElement('div'); m.className = 'muted'; m.textContent = e.meldung; st.appendChild(m); }
+    zelle(tr, st);
+    const abi = document.createElement('div');
+    for (const [nr, k] of Object.entries(e.abi || {})) {
+      const s = document.createElement('span'); if (+nr <= 2) s.className = 'lk'; s.title = `${nr}. Abiturfach`; s.textContent = `${nr}: ${k}`; abi.appendChild(s);
+    }
+    zelle(tr, abi, 'abi');
+    if (e.status === 'ok') {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'link'; b.textContent = 'Download';
+      b.addEventListener('click', () => { const d = ergebnisDateien[e.index]; herunterladen(new Blob([d.bytes], { type: 'application/octet-stream' }), d.name); });
+      zelle(tr, b);
+    } else zelle(tr, '');
+    tb.appendChild(tr);
+  }
+  $('ergebnis').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+$('zipBtn').addEventListener('click', () => {
+  if (ergebnisDateien.length) herunterladen(zipErzeugen(ergebnisDateien), 'Laufbahnplanungen_gefuellt.zip');
+});
+})();
+</script>
+</body>
+</html>

@@ -17,3 +17,7 @@ Die [Schulungsumgebungen](./schulungsumgebungen/) zeigen, welche Einrichtung zu 
 - [Docker-Skripte](./skripte/docker/) für SVWS-Instanzen mit Docker Compose
 - [Proxmox-Skripte](./skripte/proxmox/) für LXC-Container und den Reverse-Proxy
 - [Testserver-Skripte](./skripte/testserver/) für Debian, SVWS und die ergänzenden Anwendungen
+
+## Werkzeuge
+
+Mit [LP-Multiwahl](./lp-multiwahl) kannst Du Laufbahnplanungen für einen Testjahrgang automatisch mit Fachwahlen füllen.

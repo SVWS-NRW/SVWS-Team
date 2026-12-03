@@ -375,6 +375,11 @@
             "link": "/spielwiese/skripte/testserver/"
           }
         ]
+      },
+      {
+        "text": "LP-Multiwahl",
+        "link": "/spielwiese/lp-multiwahl",
+        "description": "Laufbahnplanungen für einen Testjahrgang mit zufälligen Fachwahlen füllen."
       }
     ],
     "hilfe": [
