@@ -1,10 +1,16 @@
 # Spielwiese
 
-Hier findest Du Anleitungen, um SchILD-NRW und SVWS in einer Schulungs- oder Testumgebung auszuprobieren. Die [Schulungsumgebungen](./schulungsumgebungen/) zeigen, welche Einrichtung zu Deinen Geräten und zum Schulungsraum passt.
-
 ## Virtualisierungsplattformen
 
-Die [Virtualisierungsplattformen](./virtualisierungsplattformen/) führen durch die Einrichtung von Proxmox und VirtualBox. Die Anleitungen enthalten Bildschirmfotos für die Einrichtung der Testumgebung.
+Davids ausführliche Anleitungen führen mit Bildschirmfotos durch die Einrichtung einer Testumgebung:
+
+- [Proxmox](./virtualisierungsplattformen/Proxmox/)
+- [VirtualBox und Schulungsclients](./virtualisierungsplattformen/VirtuaBox/)
+- [VirtualBox unter Windows und Debian in einer VM installieren](./virtualisierungsplattformen/VirtuaBox/Virtualbox_Installation/)
+
+## Schulungsumgebungen
+
+Die [Schulungsumgebungen](./schulungsumgebungen/) zeigen, welche Einrichtung zu Deinen Geräten und zum Schulungsraum passt.
 
 ## Skriptpakete
 
