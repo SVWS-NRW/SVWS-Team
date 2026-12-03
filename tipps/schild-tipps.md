@@ -3,7 +3,7 @@
 | SchILD-NRW 2 - Tipp der Woche: |
 | --- |
 
-Hier findest Du die veröffentlichten SchILD-Tipps nach Datum. Suchst Du nach einem bestimmten Fehlerbild? Die [**thematische Problemlösungssammlung**](/beratung/probleme) führt Dich direkt zu passenden Artikeln.
+Hier findest Du die veröffentlichten SchILD-Tipps nach Datum.
 
 **Programmstand beachten**
 

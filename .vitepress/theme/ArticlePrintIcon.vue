@@ -6,7 +6,7 @@ import { printDocument } from './print-document.mjs'
 const { page } = useData()
 const editorLinks = computed(() => {
   if (page.value.relativePath.startsWith('druck/')) return null
-  const sources = { 'redaktion/mitarbeiten.md': 'CONTRIBUTING.md', 'redaktion/redaktionsworkflow.md': 'WORKFLOW.md' }
+  const sources = { 'hilfe/redaktion/mitarbeiten.md': 'CONTRIBUTING.md', 'hilfe/redaktion/redaktionsworkflow.md': 'WORKFLOW.md' }
   const source = sources[page.value.relativePath] || page.value.relativePath
   const path = source.split('/').map(encodeURIComponent).join('/')
   return {

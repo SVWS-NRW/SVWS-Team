@@ -38,7 +38,7 @@ try{
   const response=await page.goto(base+route,{waitUntil:'networkidle'})
   assert.equal(response.status(),200,route)
  }
- const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Tipps','Neu im Team','Fachberatung','Moderation','Datenbanken','Workshops','Redaktion']
+ const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Tipps','Neu im Team','Datenbanken','Workshops','Spielwiese','Hilfe']
  await page.setViewportSize({width:1440,height:900})
  await view('/')
  for(const [label,route] of [['Impressum','impressum'],['Datenschutzerklärung','datenschutz'],['Barrierefreiheitserklärung','barrierefreiheit'],['Leichte Sprache','leichtesprache'],['Lizenz','LICENSE']]){
@@ -66,37 +66,27 @@ try{
   const entries=(await sidebar.locator('.VPSidebarItem.level-1 > .item a').allTextContents()).map(text=>text.trim())
   if(section.link==='/neu-im-team/'){
    assert.equal((await sidebar.locator('.VPSidebarItem.level-0 > .item').innerText()).trim(),'Neu im Team')
-   assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit','Wichtige Links'])
+   assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit'])
   }
   if(section.link==='/Datenbanken/'){
    assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken','Problemdatenbanken'])
   }
  }
- await view('/moderation/')
- const sidebarLinks=await page.locator('#VPSidebarNav a').allTextContents()
- assert.deepEqual(sidebarLinks.slice(0,7).map(text=>text.trim()),['Rubrik drucken','Übersicht','Schulung vorbereiten','Schulung durchführen','Schulung nachbereiten','Schulungsvorlagen','Material weiterentwickeln'])
- await view('/beratung/arbeitsplatz.html')
- const workplace=page.locator('#VPSidebarNav .VPSidebarItem.level-1').filter({has:page.getByRole('link',{name:'Arbeitsplatz vorbereiten',exact:true})})
- const children=(await workplace.locator('.VPSidebarItem.level-2 > .item a').allTextContents()).map(text=>text.trim())
- assert.deepEqual(children,['Testumgebung','Ergänzende Installationsbilder'])
- await view('/moderation/')
- const moderation=(await page.locator('#VPSidebarNav .VPSidebarItem.level-1 > .item a').allTextContents()).map(text=>text.trim())
- assert.equal(moderation.at(-1),'Schulungsumgebung')
- for(const [route,section] of [['/umgebungen/einrichten.html','Fachberatung'],['/Fachberatung_Fortbildungen/Installation_Fachberatung_Moderation_offline/','Fachberatung'],['/Fachberatung_Anleitungen/Test-_und_Schulungsserver/','Moderation']]){
+ for(const [route,section] of [['/spielwiese/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
   await view(route)
   assert.deepEqual((await page.locator('.VPNavBarMenu > a.active').allTextContents()).map(text=>text.trim()),[section],route)
  }
  await view('/technik/')
  await page.waitForURL('**/Datenbanken/')
- const article='/redaktion/github-editor.html'
+ const article='/hilfe/redaktion/github-editor.html'
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:900})
   await view(article)
   const controls=page.locator('h1 .article-print-controls')
   await controls.waitFor()
   assert.deepEqual(await controls.locator('a').evaluateAll(links=>links.map(link=>link.href)),[
-   'https://github.com/'+project.repo+'/edit/dev/redaktion/github-editor.md',
-   'https://github.dev/'+project.repo+'/blob/dev/redaktion/github-editor.md'
+   'https://github.com/'+project.repo+'/edit/dev/hilfe/redaktion/github-editor.md',
+   'https://github.dev/'+project.repo+'/blob/dev/hilfe/redaktion/github-editor.md'
   ])
   for(const dark of [false,true]){
    await page.evaluate(value=>document.documentElement.classList.toggle('dark',value),dark)
@@ -108,16 +98,16 @@ try{
   await controls.locator('button').click()
   await page.waitForFunction(()=>window.__printCount===1)
  }
- await view('/redaktion/mitarbeiten.html')
+ await view('/hilfe/redaktion/mitarbeiten.html')
  await page.locator('.article-editor-link').first().waitFor()
  assert.equal(await page.locator('.article-editor-link').first().getAttribute('href'),'https://github.com/'+project.repo+'/edit/dev/CONTRIBUTING.md')
- await view('/redaktion/redaktionsworkflow.html')
+ await view('/hilfe/redaktion/redaktionsworkflow.html')
  await page.locator('.article-editor-link').first().waitFor()
  assert.equal(await page.locator('.article-editor-link').first().getAttribute('href'),'https://github.com/'+project.repo+'/edit/dev/WORKFLOW.md')
- await view('/redaktion/alle-artikel.html')
+ await view('/hilfe/redaktion/alle-artikel.html')
  assert.ok(await page.locator('.article-index a').count()>10)
  assert.match(await page.locator('.article-index a').first().getAttribute('href'),/artikel=az/)
- await view('/redaktion/github-editor.html?artikel=az')
+ await view('/hilfe/redaktion/github-editor.html?artikel=az')
  await page.locator('.article-editor-link').first().waitFor()
  await page.locator('#VPSidebarNav a[href*="artikel=az"]').first().waitFor({state:'attached'})
  await view('/bilder/')
@@ -130,7 +120,7 @@ try{
   assert.ok(await page.locator('.book-toc li').count()>0,link)
   assert.equal(await page.locator('.article-print-controls').count(),0)
  }
- for(const route of ['/druck/redaktion.html', project.repo.endsWith('SVWS-Schulungen') ? '/druck/arnsberg.html' : '/druck/datenbanken-installation.html']){
+ for(const route of ['/druck/hilfe.html', project.repo.endsWith('SVWS-Schulungen') ? '/druck/arnsberg.html' : '/druck/datenbanken-installation.html']){
   await view(route)
   await page.locator('.book-toolbar button').click()
   await page.waitForFunction(()=>window.__printCount===1)

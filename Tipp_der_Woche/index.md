@@ -7,7 +7,7 @@ Die veröffentlichten Beiträge findest Du jetzt in zwei getrennten Sammlungen:
 | [SchILD-Tipps](/tipps/schild-tipps) | Veröffentlichte SchILD-Tipps nach Datum |
 | [SVWS-Tipps](/tipps/svws-tipps) | Veröffentlichte SVWS-Hinweise nach Datum |
 
-Suchst Du nach einem bestimmten Fehlerbild? Die [thematische Problemlösungssammlung](/beratung/probleme) führt Dich direkt zu passenden Artikeln.
+
 
 **Programmstand beachten**
 
