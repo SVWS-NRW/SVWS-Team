@@ -8,4 +8,4 @@ LP-Multiwahl füllt exportierte Laufbahnplanungsdateien mit zufälligen Fachwahl
 
 Die Dateien werden vollständig im Browser verarbeitet. Sie werden dabei nicht an einen Server übertragen.
 
-<a href="../werkzeuge/lp-multiwahl/index.html" style="display:inline-block;padding:8px 18px;border-radius:20px;background:var(--vp-button-brand-bg);color:var(--vp-button-brand-text);font-weight:600;text-decoration:none">LP-Multiwahl öffnen</a>
+<a href="../werkzeuge/lp-multiwahl/index.html" target="_self" style="display:inline-block;padding:8px 18px;border-radius:20px;background:var(--vp-button-brand-bg);color:var(--vp-button-brand-text);font-weight:600;text-decoration:none">LP-Multiwahl öffnen</a>
