@@ -10,7 +10,7 @@ import { recentTips } from './recent.mjs';
 import { footerFor } from './navigation.mjs';
 import { configureMarkdown, containerLabels } from './markdown.mjs';
 
-const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx'].filter(Boolean).join(',');
+const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx', 'sh'].filter(Boolean).join(',');
 process.env.VITE_EXTRA_EXTENSIONS = extraExtensions;
 prepareImageCatalog();
 

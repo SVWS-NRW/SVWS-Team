@@ -38,7 +38,7 @@ try{
   const response=await page.goto(base+route,{waitUntil:'networkidle'})
   assert.equal(response.status(),200,route)
  }
- const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Tipps','Neu im Team','Datenbanken','Workshops','Spielwiese','Hilfe']
+ const headings=project.repo.endsWith('SVWS-Schulungen')?['Arnsberg','Detmold','Düsseldorf','Köln','Münster','Hilfe']:['Tipps','Spielwiese','Datenbanken','Workshops','Neu im Team','Hilfe']
  await page.setViewportSize({width:1440,height:900})
  await view('/')
  for(const [label,route] of [['Impressum','impressum'],['Datenschutzerklärung','datenschutz'],['Barrierefreiheitserklärung','barrierefreiheit'],['Leichte Sprache','leichtesprache'],['Lizenz','LICENSE']]){
