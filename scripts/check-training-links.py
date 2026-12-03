@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 import ipaddress, json, re
 
 root=Path(__file__).resolve().parents[1]
-section=root/"Fachberatung_Anleitungen/Test-_und_Schulungsserver"
+section=root/"spielwiese/schulungsumgebungen"
 inventory={}
 for file in section.rglob("*"):
     if file.suffix not in {".md",".sh",".example"}: continue

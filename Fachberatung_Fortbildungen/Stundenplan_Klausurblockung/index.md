@@ -4,7 +4,6 @@
 ::: info Veranstaltungsunterlagen – keine vollständige Anleitung
 Diese Seite hält Themen und gegebenenfalls Begleitlinks einer Fortbildung fest. Die mündliche Demonstration ist damit nicht vollständig dokumentiert. Frühere Aussagen zum „aktuellen“ Stand gelten für den damaligen Zusammenhang.
 
-Für die praktische Arbeit: [Passenden Lernweg wählen](/fortbildung/lernwege). Fehlende Ausarbeitungen stehen im [Inhaltsstand](/fortbildung/inhaltsstand).
 :::
 
 ### Inhalte

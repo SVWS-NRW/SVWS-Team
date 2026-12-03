@@ -32,8 +32,8 @@ export function createSectionPrintLoader(section) {
         let html = page.html.replace(/<img\b[^>]*?\bsrc="([^"]+)"/g, (all, src) => all.replace('src="' + src + '"', 'src="' + escape(printImageUrl(normalize(src),entry.path)) + '"'))
           .replace(/<NavigationOverview\b[^>]*\bpath="([^"]+)"[^>]*\/>/g, renderOverview)
           .replace(/<ImageCatalog\s*\/>/g, '<p>Die Bildsuche steht im <a href="/bilder/">Bilderkatalog</a> zur Verfügung.</p>')
-        if (entry.key === '/hilfe/alle-artikel') {
-          const { default: articleIndex } = await import('../hilfe/artikel.data.mjs')
+        if (entry.key === '/hilfe/redaktion/alle-artikel') {
+          const { default: articleIndex } = await import('../hilfe/redaktion/artikel.data.mjs')
           const index = await articleIndex.load()
           html = html.replace(/<p>\{\{ articles.length \}\}[\s\S]*?<\/p>/, '<p>'+index.length+' Seiten</p>')
             .replace(/<ol class="article-index">[\s\S]*?<\/ol>/, '<ol>'+index.map(article=>'<li><a href="'+escape(article.url)+'">'+escape(article.title)+'</a></li>').join('')+'</ol>')
