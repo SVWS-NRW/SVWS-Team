@@ -8,8 +8,12 @@ Einzelne Beiträge beschreiben versionsabhängige Probleme oder Übergangslösun
 
 ## 👉 SVWS-Hack der Woche
 
-| **📅 12.10.2026** | **ℹ️ [Bug in der Oberstufenapp](/Tipp_der_Woche/SVWS-Hack_der_Woche/bugInOberstufenapp)** |
+| Datum | Artikel |
 | :--- | :--- |
+| 📅 23.11.2026 | ℹ️ [**Benutzer im Client anlegen**](/Tipp_der_Woche/SVWS-Hack_der_Woche/benutzerImClient) |
+| 📅 16.11.2026 | ℹ️ [**Modi des SVWS-Servers**](/Tipp_der_Woche/SVWS-Hack_der_Woche/SVWS-ServerModi) |
+| 📅 02.11.2026 | ℹ️ [**Neue Releases und Umzug der SchILD3-Doku**](/Tipp_der_Woche/SVWS-Hack_der_Woche/release15) |
+| 📅 12.10.2026 | ℹ️ [Bug in der Oberstufenapp](/Tipp_der_Woche/SVWS-Hack_der_Woche/bugInOberstufenapp) |
 | 📅 05.10.2026 | ℹ️ [**Fehlerhafte Kursarten DFG/DFK**](/Tipp_der_Woche/SVWS-Hack_der_Woche/fehlerhafteKursarteDFGundDFK) |
 | 📅 22.06.2026 | ℹ️ [**SVWS-Tools**](/Tipp_der_Woche/SVWS-Hack_der_Woche/tools) |
 | 📅 20.04.2026 | ℹ️ [**Modul zur Konferenzübersicht**](/Tipp_der_Woche/SVWS-Hack_der_Woche/konferenzmodul) |
