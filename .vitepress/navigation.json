@@ -27,17 +27,17 @@
       },
       {
         "text": "Übersicht",
-        "link": "/Datenbanken/",
+        "link": "/datenbanken/",
         "description": "Den passenden Datenbestand auswählen."
       },
       {
         "text": "Testdatenbanken",
-        "link": "/Datenbanken/testdaten/",
+        "link": "/datenbanken/testdaten/",
         "description": "Schulformen und besondere Testfälle."
       },
       {
         "text": "Schulungsdatenbanken",
-        "link": "/Datenbanken/schulungen/",
+        "link": "/datenbanken/schulungen/",
         "description": "Ausgangsstände nach Schulungsmodul."
       }
     ],
@@ -53,88 +53,88 @@
       },
       {
         "text": "Fortbildungsarchiv",
-        "link": "/Fachberatung_Fortbildungen/",
+        "link": "/workshops/fortbildungsarchiv/",
         "collapsed": true,
         "items": [
           {
             "text": "Umstieg auf SchILD-NRW 3",
-            "link": "/Fachberatung_Fortbildungen/UmstiegSchild3/"
+            "link": "/workshops/fortbildungsarchiv/umstieg-schild3/"
           },
           {
             "text": "Tipps für Supportanfragen",
-            "link": "/Fachberatung_Fortbildungen/Wissenswert/"
+            "link": "/workshops/fortbildungsarchiv/wissenswert/"
           },
           {
             "text": "Offene Fragerunde",
-            "link": "/Fachberatung_Fortbildungen/Fragerunde/"
+            "link": "/workshops/fortbildungsarchiv/fragerunde/"
           },
           {
             "text": "DBeaver",
-            "link": "/Fachberatung_Fortbildungen/DBeaver/"
+            "link": "/workshops/fortbildungsarchiv/dbeaver/"
           },
           {
             "text": "Migration & Datenbanksicherung",
-            "link": "/Fachberatung_Fortbildungen/MigrationSicherung/"
+            "link": "/workshops/fortbildungsarchiv/migration-sicherung/"
           },
           {
             "text": "MDB-Datenbanken reparieren",
-            "link": "/Fachberatung_Fortbildungen/ReparaturMDB/"
+            "link": "/workshops/fortbildungsarchiv/reparatur-mdb/"
           },
           {
             "text": "Fortbildung",
-            "link": "/Fachberatung_Fortbildungen/Installation/"
+            "link": "/workshops/fortbildungsarchiv/installation/"
           },
           {
             "text": "VirtualBox: Fortbildung",
-            "link": "/Fachberatung_Fortbildungen/Virtualbox/"
+            "link": "/workshops/fortbildungsarchiv/virtualbox/"
           },
           {
             "text": "Proxmox: Fortbildung",
-            "link": "/Fachberatung_Fortbildungen/Proxmox/"
+            "link": "/workshops/fortbildungsarchiv/proxmox/"
           },
           {
             "text": "Grundlagen der Oberstufe",
-            "link": "/Fachberatung_Fortbildungen/GymnasialeOberstufeBasics/"
+            "link": "/workshops/fortbildungsarchiv/gymnasiale-oberstufe-basics/"
           },
           {
             "text": "Oberstufenplanung",
-            "link": "/Fachberatung_Fortbildungen/Oberstufe/"
+            "link": "/workshops/fortbildungsarchiv/oberstufe/"
           },
           {
             "text": "EF blocken",
-            "link": "/Fachberatung_Fortbildungen/EFBlockung/"
+            "link": "/workshops/fortbildungsarchiv/efblockung/"
           },
           {
             "text": "Q-Phase blocken",
-            "link": "/Fachberatung_Fortbildungen/QBlockung/"
+            "link": "/workshops/fortbildungsarchiv/qblockung/"
           },
           {
             "text": "Stundenplan & Klausuren",
-            "link": "/Fachberatung_Fortbildungen/Stundenplan_Klausurblockung/"
+            "link": "/workshops/fortbildungsarchiv/stundenplan-klausurblockung/"
           },
           {
             "text": "Reports: Fortbildung",
-            "link": "/Fachberatung_Fortbildungen/Reports/"
+            "link": "/workshops/fortbildungsarchiv/reports/"
           },
           {
             "text": "Webnotenmodul",
-            "link": "/Fachberatung_Fortbildungen/Wenom/"
+            "link": "/workshops/fortbildungsarchiv/wenom/"
           },
           {
             "text": "Externe Module",
-            "link": "/Fachberatung_Fortbildungen/Externe_Module/"
+            "link": "/workshops/fortbildungsarchiv/externe-module/"
           },
           {
             "text": "Entwicklungsstand",
-            "link": "/Fachberatung_Fortbildungen/Aktuell/"
+            "link": "/workshops/fortbildungsarchiv/aktuell/"
           },
           {
             "text": "Austausch zu Schulungen",
-            "link": "/Fachberatung_Fortbildungen/Austausch_Schulungen/"
+            "link": "/workshops/fortbildungsarchiv/austausch-schulungen/"
           },
           {
             "text": "Schulungskonzepte",
-            "link": "/Fachberatung_Fortbildungen/Schulungskonzept/"
+            "link": "/workshops/fortbildungsarchiv/schulungskonzept/"
           }
         ]
       },
@@ -167,99 +167,99 @@
       },
       {
         "text": "SchILD-Tipps",
-        "link": "/tipps/schild-tipps",
+        "link": "/tipps/schild-tipps/",
         "collapsed": true,
         "items": [
           {
             "text": "Datenbankmigration",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/datenbankmigration"
+            "link": "/tipps/schild-tipps/datenbankmigration"
           },
           {
             "text": "Ehemalige",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/ehemalige"
+            "link": "/tipps/schild-tipps/ehemalige"
           },
           {
             "text": "Spalten im Lehrercontainer",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/lehrerspalten"
+            "link": "/tipps/schild-tipps/lehrerspalten"
           },
           {
             "text": "Leistungsübersichten",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/leistungsuebersicht"
+            "link": "/tipps/schild-tipps/leistungsuebersicht"
           },
           {
             "text": "Startwarnung: Abschnitte",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/StartwarnungSchuljahresabschnitt"
+            "link": "/tipps/schild-tipps/startwarnung-schuljahresabschnitt"
           },
           {
             "text": "Statistikprüfung: Stapelüberlauf",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/statistikfehlerStapelueberlauf"
+            "link": "/tipps/schild-tipps/statistikfehler-stapelueberlauf"
           },
           {
             "text": "Straßenkatalog",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/strassenkatalog"
+            "link": "/tipps/schild-tipps/strassenkatalog"
           },
           {
             "text": "Telli-Export",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/telliExport"
+            "link": "/tipps/schild-tipps/telli-export"
           },
           {
             "text": "Rechtsbelehrung auf Zeugnissen",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/zeugnisRechtsbelehrung"
+            "link": "/tipps/schild-tipps/zeugnis-rechtsbelehrung"
           },
           {
             "text": "Zeugnisreports",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/zeugnisreports"
+            "link": "/tipps/schild-tipps/zeugnisreports"
           },
           {
             "text": "ZP10-Export",
-            "link": "/Tipp_der_Woche/SchILD-Tipp_der_Woche/zp10Export"
+            "link": "/tipps/schild-tipps/zp10-export"
           }
         ]
       },
       {
         "text": "SVWS-Tipps",
-        "link": "/tipps/svws-tipps",
+        "link": "/tipps/svws-tipps/",
         "collapsed": true,
         "items": [
           {
             "text": "Benutzer im Client anlegen",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/benutzerImClient"
+            "link": "/tipps/svws-tipps/benutzer-im-client"
           },
           {
             "text": "Modi des SVWS-Servers",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/SVWS-ServerModi"
+            "link": "/tipps/svws-tipps/svws-server-modi"
           },
           {
             "text": "Neue Releases und Umzug der SchILD3-Doku",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/release15"
+            "link": "/tipps/svws-tipps/release15"
           },
           {
             "text": "Versionsbezogener Bugfix",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/bugfix122"
+            "link": "/tipps/svws-tipps/bugfix122"
           },
           {
             "text": "Fehler in der Oberstufen-App",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/bugInOberstufenapp"
+            "link": "/tipps/svws-tipps/bug-in-oberstufenapp"
           },
           {
             "text": "Datenbanksicherung mit DBeaver",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/dbeaver-dump"
+            "link": "/tipps/svws-tipps/dbeaver-dump"
           },
           {
             "text": "Fehlerhafte Kursarten DFG und DFK",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/fehlerhafteKursarteDFGundDFK"
+            "link": "/tipps/svws-tipps/fehlerhafte-kursarte-dfgund-dfk"
           },
           {
             "text": "Kataloge im SVWS-Client",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/kataloge"
+            "link": "/tipps/svws-tipps/kataloge"
           },
           {
             "text": "Konferenzübersicht",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/konferenzmodul"
+            "link": "/tipps/svws-tipps/konferenzmodul"
           },
           {
             "text": "SVWS-Tools",
-            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/tools"
+            "link": "/tipps/svws-tipps/tools"
           }
         ]
       },
@@ -270,11 +270,11 @@
         "items": [
           {
             "text": "Übersicht Thymeleaf-Attribute",
-            "link": "/tipps/svws-reports/Uebersicht/"
+            "link": "/tipps/svws-reports/uebersicht/"
           },
           {
             "text": "Beispielreport Schülerliste",
-            "link": "/tipps/svws-reports/BeispielreportSchuelerliste/"
+            "link": "/tipps/svws-reports/beispielreport-schuelerliste/"
           }
         ]
       }
@@ -296,17 +296,17 @@
         "items": [
           {
             "text": "Proxmox",
-            "link": "/spielwiese/virtualisierungsplattformen/Proxmox/",
+            "link": "/spielwiese/virtualisierungsplattformen/proxmox/",
             "description": "Proxmox auf Debian einrichten und LXC sowie virtuelle Netze konfigurieren."
           },
           {
             "text": "VirtualBox und Schulungsclients",
-            "link": "/spielwiese/virtualisierungsplattformen/VirtuaBox/",
+            "link": "/spielwiese/virtualisierungsplattformen/virtua-box/",
             "description": "Anforderungen an Schulungsclients und Grundlagen für ihre Einrichtung."
           },
           {
             "text": "VirtualBox und Debian installieren",
-            "link": "/spielwiese/virtualisierungsplattformen/VirtuaBox/Virtualbox_Installation/",
+            "link": "/spielwiese/virtualisierungsplattformen/virtua-box/virtualbox-installation/",
             "description": "VirtualBox unter Windows installieren, eine Debian-VM einrichten und Snapshots verwenden."
           }
         ]
@@ -318,47 +318,47 @@
         "items": [
           {
             "text": "Arbeitsplätze & lokale VMs",
-            "link": "/spielwiese/schulungsumgebungen/VirtuaBox_SchulungsClient/",
+            "link": "/spielwiese/schulungsumgebungen/virtua-box-schulungs-client/",
             "description": "Planung: vorhandene PCs oder mitgebrachte Laptops; Arbeitsplatz und Server-VM unterscheiden."
           },
           {
             "text": "VirtualBox und Debian-VM",
-            "link": "/spielwiese/schulungsumgebungen/VirtuaBox_SchulungsClient/Virtualbox_Installation/",
+            "link": "/spielwiese/schulungsumgebungen/virtua-box-schulungs-client/virtualbox-installation/",
             "description": "Lokaler Weg: Hypervisor auf Windows, Serverbetriebssystem in der VM; passende Netzmodi wählen."
           },
           {
             "text": "Windows-Testserver",
-            "link": "/spielwiese/schulungsumgebungen/Windows_Testserver/",
+            "link": "/spielwiese/schulungsumgebungen/windows-testserver/",
             "description": "Lokaler Weg: SVWS-Server und MariaDB direkt auf Windows, SchILD-NRW 3 zusätzlich einrichten."
           },
           {
             "text": "Docker-Schulungsserver",
-            "link": "/spielwiese/schulungsumgebungen/Docker_Schulungsserver/",
+            "link": "/spielwiese/schulungsumgebungen/docker-schulungsserver/",
             "description": "Zentral oder in einer VM: ein bewusst versioniertes Projekt aus SVWS-Server und MariaDB."
           },
           {
             "text": "Proxmox-Schulungsserver",
-            "link": "/spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/",
+            "link": "/spielwiese/schulungsumgebungen/proxmox-schulungsserver/",
             "description": "Raumserver: Gäste und Arbeitsplätze zuordnen; VM als Standard, LXC als eigene Alternative."
           },
           {
             "text": "Proxmox installieren",
-            "link": "/spielwiese/schulungsumgebungen/Proxmox_Schulungsserver/Proxmox_Installation/",
+            "link": "/spielwiese/schulungsumgebungen/proxmox-schulungsserver/proxmox-installation/",
             "description": "Nur Hostadministration: Hypervisor, Storage und Netz vorbereiten; keine SVWS-Installation auf dem Host."
           },
           {
             "text": "SVWS-Tools ergänzen",
-            "link": "/spielwiese/schulungsumgebungen/SVWS-Tools/",
+            "link": "/spielwiese/schulungsumgebungen/svws-tools/",
             "description": "Benötigte Anwendungen ergänzen; statische Apps und zusätzliche Serverdienste unterscheiden."
           },
           {
             "text": "Wartung & Rücksetzen",
-            "link": "/spielwiese/schulungsumgebungen/Moderatoren_Schulungsserver/Wartung",
+            "link": "/spielwiese/schulungsumgebungen/moderatoren-schulungsserver/wartung",
             "description": "Betrieb: einzelne Übungsstände wiederherstellen, Updates prüfen; historische Raumoberfläche einordnen."
           },
           {
             "text": "Skripte & Prüfstatus",
-            "link": "/spielwiese/schulungsumgebungen/Installationsskripte/",
+            "link": "/spielwiese/schulungsumgebungen/installationsskripte/",
             "description": "Gezielte Werkzeuge, Ausführungsorte, Parameter und belastbare Grenzen der Skriptprüfung."
           }
         ],
@@ -366,20 +366,20 @@
       },
       {
         "text": "Skriptpakete",
-        "link": "/spielwiese/#skriptpakete",
+        "link": "/spielwiese/skriptpakete/",
         "collapsed": true,
         "items": [
           {
             "text": "Docker-Skripte",
-            "link": "/spielwiese/skripte/docker/"
+            "link": "/spielwiese/skriptpakete/docker/"
           },
           {
             "text": "Proxmox-Skripte",
-            "link": "/spielwiese/skripte/proxmox/"
+            "link": "/spielwiese/skriptpakete/proxmox/"
           },
           {
             "text": "Testserver-Skripte",
-            "link": "/spielwiese/skripte/testserver/"
+            "link": "/spielwiese/skriptpakete/testserver/"
           }
         ]
       },
@@ -446,12 +446,10 @@
   },
   "routes": {
     "/neu-im-team/": "team",
-    "/Datenbanken/": "testdaten",
+    "/datenbanken/": "testdaten",
     "/workshops/": "workshops",
-    "/Fachberatung_Fortbildungen/": "workshops",
-    "/tipps/": "tipps",
-    "/Tipp_der_Woche/": "tipps",
-    "/technik/": "testdaten",
+    "/workshops/fortbildungsarchiv/": "workshops",
+    "/datenbanken/technik/": "testdaten",
     "/druck/neu-im-team": "team",
     "/druck/datenbanken-installation": "testdaten",
     "/druck/workshops": "workshops",
@@ -460,13 +458,14 @@
     "/druck/spielwiese": "spielwiese",
     "/hilfe/": "hilfe",
     "/bilder/": "hilfe",
-    "/druck/hilfe": "hilfe"
+    "/druck/hilfe": "hilfe",
+    "/tipps/": "tipps"
   },
   "nav": [
     {
       "text": "Tipps",
       "link": "/tipps/",
-      "activeMatch": "(?:^/(tipps/|Tipp_der_Woche/))|(?:^/druck/tipps(?:[.]html)?$)"
+      "activeMatch": "(?:^/(tipps/))|(?:^/druck/tipps(?:[.]html)?$)"
     },
     {
       "text": "Spielwiese",
@@ -475,13 +474,13 @@
     },
     {
       "text": "Datenbanken",
-      "link": "/Datenbanken/",
-      "activeMatch": "(?:^/(Datenbanken/|technik/))|(?:^/druck/datenbanken-installation(?:[.]html)?$)"
+      "link": "/datenbanken/",
+      "activeMatch": "(?:^/datenbanken/)|(?:^/druck/datenbanken-installation(?:[.]html)?$)"
     },
     {
       "text": "Workshops",
       "link": "/workshops/",
-      "activeMatch": "(?:^/(workshops/|Fachberatung_Fortbildungen/(?!Installation_Fachberatung_Moderation_offline/)))|(?:^/druck/workshops(?:[.]html)?$)"
+      "activeMatch": "(?:^/workshops/)|(?:^/druck/workshops(?:[.]html)?$)"
     },
     {
       "text": "Neu im Team",
@@ -503,24 +502,24 @@
     "hilfe": "Hilfe"
   },
   "aliases": {
-    "/Datenbanken/Grundschule/": "/Datenbanken/testdaten/#grundschule",
-    "/Datenbanken/testdaten/sekundarstufe-i": "/Datenbanken/testdaten/#sekundarstufe-i",
-    "/Datenbanken/GOSt-DB/": "/Datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
-    "/Datenbanken/GOSt-DB_2026/": "/Datenbanken/testdaten/#sekundarstufe-ii-ab-2026",
-    "/Datenbanken/Gesamtschule/": "/Datenbanken/testdaten/#gesamtschule",
-    "/Datenbanken/testdaten/berufskolleg": "/Datenbanken/testdaten/#berufskolleg",
-    "/Datenbanken/schulungen/basisschulung": "/Datenbanken/schulungen/#basisschulung",
-    "/Datenbanken/schulungen/grundschule-grundlagen": "/Datenbanken/schulungen/#grundschule-grundlagen",
-    "/Datenbanken/schulungen/grundschule-zeugnisse": "/Datenbanken/schulungen/#grundschule-zeugnisse",
-    "/Datenbanken/schulungen/sekundarstufe-i": "/Datenbanken/schulungen/#sekundarstufe-i",
-    "/Datenbanken/schulungen/oberstufe-ef": "/Datenbanken/schulungen/#oberstufe-ef",
-    "/Datenbanken/schulungen/oberstufe-qphase": "/Datenbanken/schulungen/#oberstufe-qphase",
-    "/Datenbanken/schulungen/klausurplanung": "/Datenbanken/schulungen/#klausurplanung",
-    "/Datenbanken/schulungen/laufbahndaten": "/Datenbanken/schulungen/#laufbahndaten",
-    "/Datenbanken/schulungen/berufskolleg": "/Datenbanken/schulungen/#berufskolleg",
-    "/Datenbanken/schulungen/reports": "/Datenbanken/schulungen/#reports",
-    "/Datenbanken/schulungen/schild2-zu-3": "/Datenbanken/schulungen/#schild2-zu-3",
-    "/Datenbanken/schulungen/umstieg-vergleich": "/Datenbanken/schulungen/#umstieg-vergleich",
-    "/technik/": "/Datenbanken/"
+    "/datenbanken/grundschule/": "/datenbanken/testdaten/#grundschule",
+    "/datenbanken/testdaten/sekundarstufe-i": "/datenbanken/testdaten/#sekundarstufe-i",
+    "/datenbanken/gost-db/": "/datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
+    "/datenbanken/gost-db-2026/": "/datenbanken/testdaten/#sekundarstufe-ii-ab-2026",
+    "/datenbanken/gesamtschule/": "/datenbanken/testdaten/#gesamtschule",
+    "/datenbanken/testdaten/berufskolleg": "/datenbanken/testdaten/#berufskolleg",
+    "/datenbanken/schulungen/basisschulung": "/datenbanken/schulungen/#basisschulung",
+    "/datenbanken/schulungen/grundschule-grundlagen": "/datenbanken/schulungen/#grundschule-grundlagen",
+    "/datenbanken/schulungen/grundschule-zeugnisse": "/datenbanken/schulungen/#grundschule-zeugnisse",
+    "/datenbanken/schulungen/sekundarstufe-i": "/datenbanken/schulungen/#sekundarstufe-i",
+    "/datenbanken/schulungen/oberstufe-ef": "/datenbanken/schulungen/#oberstufe-ef",
+    "/datenbanken/schulungen/oberstufe-qphase": "/datenbanken/schulungen/#oberstufe-qphase",
+    "/datenbanken/schulungen/klausurplanung": "/datenbanken/schulungen/#klausurplanung",
+    "/datenbanken/schulungen/laufbahndaten": "/datenbanken/schulungen/#laufbahndaten",
+    "/datenbanken/schulungen/berufskolleg": "/datenbanken/schulungen/#berufskolleg",
+    "/datenbanken/schulungen/reports": "/datenbanken/schulungen/#reports",
+    "/datenbanken/schulungen/schild2-zu-3": "/datenbanken/schulungen/#schild2-zu-3",
+    "/datenbanken/schulungen/umstieg-vergleich": "/datenbanken/schulungen/#umstieg-vergleich",
+    "/datenbanken/technik/": "/datenbanken/"
   }
 }

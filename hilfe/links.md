@@ -22,7 +22,7 @@
 | --- | --- |
 | [Nightly des SVWS-Servers](https://nightly.svws-nrw.de/) | Aktuelle Entwicklungsstände für die Arbeit mit Testumgebungen |
 | [SVWS-DevOps](https://svws-devops.de/) | Technische Informationen und Werkzeuge im SVWS-Umfeld |
-| [Datenbanken im Portal](/Datenbanken/) | Vorhandene Übungsstände nach Schulform und Aufgabe |
+| [Datenbanken im Portal](/datenbanken/) | Vorhandene Übungsstände nach Schulform und Aufgabe |
 
 | [Schulungsumgebung im Portal](/spielwiese/schulungsumgebungen/) | Raumaufbau, Arbeitsplatzzuordnung und Rücksetzen |
 | Fachberatercloud | Zugang und Passwort über die [Koordination oder das Team](/neu-im-team/kommunikation#fachberatercloud) |

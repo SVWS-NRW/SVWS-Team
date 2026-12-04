@@ -68,16 +68,16 @@ try{
    assert.equal((await sidebar.locator('.VPSidebarItem.level-0 > .item').innerText()).trim(),'Neu im Team')
    assert.deepEqual(entries,['Rubrik drucken','Erste Schritte','Kommunikation','Zusammenarbeit'])
   }
-  if(section.link==='/Datenbanken/'){
+  if(section.link==='/datenbanken/'){
    assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken'])
   }
  }
- for(const [route,section] of [['/spielwiese/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
+ for(const [route,section] of [['/public/downloads/skripte/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
   await view(route)
   assert.deepEqual((await page.locator('.VPNavBarMenu > a.active').allTextContents()).map(text=>text.trim()),[section],route)
  }
- await view('/technik/')
- await page.waitForURL('**/Datenbanken/')
+ await view('/datenbanken/technik/')
+ await page.waitForURL('**/datenbanken/')
  const article='/hilfe/redaktion/github-editor.html'
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:900})

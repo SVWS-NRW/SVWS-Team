@@ -2,12 +2,12 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { recentTips } from '../.vitepress/recent.mjs'
-const sources=[{product:'SchILD',source:readFileSync('tipps/schild-tipps.md','utf8')},{product:'SVWS',source:readFileSync('tipps/svws-tipps.md','utf8')}]
+const sources=[{product:'SchILD',source:readFileSync('tipps/schild-tipps/index.md','utf8')},{product:'SVWS',source:readFileSync('tipps/svws-tipps/index.md','utf8')}]
 test('recent notices derive from both existing tables without duplicate content',()=>{
  const all=recentTips(sources,100)
  const expectedCount=sources.flatMap(x=>x.source.split('\n')).filter(line=>/\b\d{2}\.\d{2}\.\d{4}\b/.test(line)&&/\]\(\//.test(line)).length
  assert.equal(all.length,expectedCount)
- const known=all.find(x=>x.link.endsWith('/bugInOberstufenapp'))
+ const known=all.find(x=>x.link.endsWith('/bug-in-oberstufenapp'))
  assert.equal(known.date,'12.10.2026')
  assert.equal(known.product,'SVWS')
  assert.equal(known.title,'Bug in der Oberstufenapp')

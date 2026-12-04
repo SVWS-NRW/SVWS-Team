@@ -1,3 +1,3 @@
 # SVWS-Reports
 
-Hier findest Du eine [Übersicht über Thymeleaf-Attribute](./Uebersicht/) und einen [Beispielreport für eine Schülerliste](./BeispielreportSchuelerliste/).
+Hier findest Du eine [Übersicht über Thymeleaf-Attribute](./uebersicht/) und einen [Beispielreport für eine Schülerliste](./beispielreport-schuelerliste/).

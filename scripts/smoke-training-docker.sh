@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 PROJECT=$(mktemp -d)/fbm-ci
-SCRIPT=spielwiese/schulungsumgebungen/Docker_Schulungsserver/docker_create_svws.sh
+SCRIPT=public/downloads/skripte/schulungsumgebungen/docker-schulungsserver/docker_create_svws.sh
 cleanup() {
   docker compose --project-directory "$PROJECT" -f "$PROJECT/docker-compose.yml" logs --no-color > test-results/training-docker.log 2>&1 || true
   tail -n 100 test-results/training-docker.log || true
@@ -22,19 +22,18 @@ curl --fail-with-body --silent --show-error --insecure --user root:Testpasswort_
   https://127.0.0.1:18443/api/schema/liste/svws > test-results/training-schemata.json
 jq -e 'type == "array"' test-results/training-schemata.json > /dev/null
 DATA="$PROJECT/probe.sqlite"
-curl --fail --silent --show-error --location --retry 2 \
- "https://media.githubusercontent.com/media/Raffenberg/SVWS-Team/fe844d74e46bc75a3e283fd6bd5bb05bd68f8857/Datenbanken/Grundschule/gs_2026_1.sqlite" -o "$DATA"
+cp public/downloads/datenbanken/grundschule/gs-2026-1.sqlite "$DATA"
 export SVWS_ROOT_PASSWORD=Testpasswort_123 SVWS_SCHEMA_PASSWORD=NurFuerCI_123
-bash spielwiese/schulungsumgebungen/Installationsskripte/create_svws_testdbs.sh \
+bash public/downloads/skripte/schulungsumgebungen/installationsskripte/create_svws_testdbs.sh \
  -f "$DATA" -n fbm_probe -u fbm_probe -s 127.0.0.1 -P 18443 --insecure > test-results/training-import.log
 curl --fail-with-body --silent --show-error --insecure --user root:Testpasswort_123 \
  https://127.0.0.1:18443/api/schema/liste/svws | jq -e 'any(.[]; .name == "fbm_probe")' > /dev/null
-bash spielwiese/schulungsumgebungen/Installationsskripte/delete_all_svws_dbs.sh \
+bash public/downloads/skripte/schulungsumgebungen/installationsskripte/delete_all_svws_dbs.sh \
  --schema fbm_probe -s 127.0.0.1 -P 18443 --execute --confirm-server 127.0.0.1 --insecure > test-results/training-delete.log
 curl --fail-with-body --silent --show-error --insecure --user root:Testpasswort_123 \
  https://127.0.0.1:18443/api/schema/liste/svws | jq -e 'all(.[]; .name != "fbm_probe")' > /dev/null
 # Derselbe Name und Benutzer müssen nach dem Entfernen wiederherstellbar sein.
-bash spielwiese/schulungsumgebungen/Installationsskripte/create_svws_testdbs.sh \
+bash public/downloads/skripte/schulungsumgebungen/installationsskripte/create_svws_testdbs.sh \
  -f "$DATA" -n fbm_probe -u fbm_probe -s 127.0.0.1 -P 18443 --insecure > test-results/training-reimport.log
 curl --fail-with-body --silent --show-error --insecure --user root:Testpasswort_123 \
  https://127.0.0.1:18443/api/schema/liste/svws | jq -e 'any(.[]; .name == "fbm_probe")' > /dev/null
