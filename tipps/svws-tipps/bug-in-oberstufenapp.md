@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche
+# Fehlender Schuljahresabschnitt in der Oberstufen-App
 
 Wusstest du schon, dass es unter Umständen Schüler in der Datenbank gibt, die keinen eingetragenen Schuljahresabschnitt haben und dadurch eine Fehlermeldung in der Oberstufen-App auslösen?
 

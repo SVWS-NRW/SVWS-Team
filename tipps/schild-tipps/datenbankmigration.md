@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Datenbankmigration ab SchILD-NRW 3.3.0
 
 
 Wusstest du schon, dass die **Datenbankmigration nicht mehr direkt über SchILD3** angestoßen werden kann?

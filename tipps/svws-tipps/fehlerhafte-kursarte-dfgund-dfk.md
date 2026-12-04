@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche...
+# Fehler in der Notenapp durch die Kursarten DFG und DFK
 
 
 Wusstest du schon, dass es die schülerspezifischen Kursarten DFG und DFK seit dem Schuljahresabschnitt 2026.1 nicht mehr gibt und dass es zu Problemen kommt, wenn sie dennoch verwendet werden?

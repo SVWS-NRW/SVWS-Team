@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Fehler beim ZP10-Export in SchILD-NRW 3.4.0
 
 
 Wusstest du schon, dass in der aktuellen SchILD3-Version 3.4.0 ein **Bug im ZP10-Export** enthalten ist?

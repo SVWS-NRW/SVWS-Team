@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche...
+# Freigegebene Kataloge im SVWS-Client
 
 
 Hier kommt dein SVWS-Hack der Woche:

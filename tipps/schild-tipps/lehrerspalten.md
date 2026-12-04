@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Zusätzliche Spalten im Lehrercontainer einblenden
 
 Wusstest du schon, dass man in SchILD3 seit dem letzten Update auch bei den Lehrkräften sichtbare Spalten hinzufügen kann?
 

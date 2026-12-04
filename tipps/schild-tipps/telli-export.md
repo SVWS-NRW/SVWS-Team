@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Lehrkräftedaten für telli aus SchILD exportieren
 Wusstest du schon, dass es eine KI gibt, für deren Nutzung ein **Export der Lehrerdaten aus SchILD** empfohlen wird?
 
 
