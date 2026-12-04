@@ -31,5 +31,5 @@ Die Einstellungen findet man in der Datenbank in der Tabelle client_konfiguratio
 
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

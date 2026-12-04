@@ -30,4 +30,4 @@ https://doku.svws-nrw.de/
 Die Tools wurden von Frank entwickelt. Über konstruktives Feedback freuen wir uns natürlich sehr. Bitte habt aber Verständnis dafür, dass aktuell nur begrenzt Kapazitäten für die Umsetzung weiterer Feature-Wünsche vorhanden sind. Fehlerkorrekturen, sowie notwendige Erweiterungen werden nach Möglichkeit umgesetzt, sobald die entsprechenden Zeitressourcen zur Verfügung stehen.
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   

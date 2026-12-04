@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 if [[ "${1:-}" == --help || "${1:-}" == -h ]]; then
-  echo "Nutzung: $0 [ZIELORDNER]; Download aus Raffenberg/SVWS_FBM dev; keine Paketinstallation."; exit 0
+  echo "Nutzung: $0 [ZIELORDNER]; Download aus Raffenberg/SVWS-Team dev; keine Paketinstallation."; exit 0
 fi
 (($# <= 1)) || exit 2
 command -v curl >/dev/null; command -v jq >/dev/null
 TARGET=${1:-Installationsskripte}
 [[ ! -e "$TARGET" && ! -L "$TARGET" ]] || { echo "Ziel existiert bereits." >&2; exit 1; }
 REF=${FBM_REF:-dev}
-URL="https://api.github.com/repos/Raffenberg/SVWS_FBM/contents/spielwiese/schulungsumgebungen/Installationsskripte?ref=$REF"
+URL="https://api.github.com/repos/Raffenberg/SVWS-Team/contents/spielwiese/schulungsumgebungen/Installationsskripte?ref=$REF"
 LIST=$(curl --fail --silent --show-error --location "$URL")
 jq -e 'type == "array"' <<< "$LIST" >/dev/null
 mkdir -- "$TARGET"

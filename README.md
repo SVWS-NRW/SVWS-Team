@@ -1,4 +1,4 @@
-# SVWS Team-Hub – Dokumentation
+# SVWS Team – Dokumentation
 
 Arbeitsunterlagen für Fachberatung und Moderation rund um SchILD-NRW und SVWS. Hier findest Du auch Testdaten, Hinweise zur Einrichtung und Fortbildungsmaterial.
 
@@ -67,4 +67,4 @@ Bei einem Merge nach `master` baut und prüft der [Veröffentlichungsworkflow](.
 - Neue öffentliche Bilder legst Du unter `public/bilder/` ab, neue Downloads unter `public/dateien/`. Bestehende Artikel verwenden zum Teil Medien in ihren eigenen Verzeichnissen.
 - Prüfe Paketupdates mit `npm audit`, Build, Linkprüfung und bei Änderungen an der Werkzeugkette auch im Browser. Lokale Ausgaben liegen unter `test-results/` und `.vitepress/`.
 
-Die Fachinhalte wurden aus [FBM](https://github.com/Raffenberg/SVWS_FBM/tree/4a8c4c16bb45805c9339e5bf497bb3412d10fe85) übernommen. Die technische Vorlage ist die [SchILD-NRW-3-Dokumentation](https://github.com/SVWS-NRW/SchILD-NRW-3-Dokumentation).
+Die technische Vorlage ist die [SchILD-NRW-3-Dokumentation](https://github.com/SVWS-NRW/SchILD-NRW-3-Dokumentation).

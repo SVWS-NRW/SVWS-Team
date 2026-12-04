@@ -47,4 +47,4 @@ Das ist besonders hilfreich, wenn ein Eintrag gelöscht werden soll, der an ande
 
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   

@@ -165,7 +165,7 @@ class ScriptChecks(unittest.TestCase):
         self.assertFalse((self.work/"svws-install-1.4.0/.env").exists())
     @unittest.skipUnless(shutil.which("jq"), "jq required for downloader test")
     def test_downloader_uses_current_repository_and_stops_on_http_error(self):
-        self.stub("curl", "import sys,os,json,pathlib\nif os.environ.get('FBM_STUB_EXIT'): raise SystemExit(int(os.environ['FBM_STUB_EXIT']))\nif '-o' in sys.argv: pathlib.Path(sys.argv[sys.argv.index('-o')+1]).write_text('#!/bin/bash\\n')\nelse: print(json.dumps([{'type':'file','name':'demo.sh','download_url':'https://raw.githubusercontent.com/Raffenberg/SVWS_FBM/dev/demo.sh'},{'type':'file','name':'index.md','download_url':'https://raw.githubusercontent.com/Raffenberg/SVWS_FBM/dev/index.md'}]))\n")
+        self.stub("curl", "import sys,os,json,pathlib\nif os.environ.get('FBM_STUB_EXIT'): raise SystemExit(int(os.environ['FBM_STUB_EXIT']))\nif '-o' in sys.argv: pathlib.Path(sys.argv[sys.argv.index('-o')+1]).write_text('#!/bin/bash\\n')\nelse: print(json.dumps([{'type':'file','name':'demo.sh','download_url':'https://raw.githubusercontent.com/Raffenberg/SVWS-Team/dev/demo.sh'},{'type':'file','name':'index.md','download_url':'https://raw.githubusercontent.com/Raffenberg/SVWS-Team/dev/index.md'}]))\n")
         result=self.run_script("Installationsskripte/download_all_scripts.sh","downloads")
         self.assertEqual(result.returncode,0,result.stderr)
         self.assertTrue((self.work/"downloads/demo.sh").exists())

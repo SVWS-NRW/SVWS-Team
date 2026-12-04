@@ -23,5 +23,5 @@ Die Migration konnte auch bisher schon über den Admin-Client durchgeführt werd
 |---------------|
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

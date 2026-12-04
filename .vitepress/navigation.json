@@ -222,6 +222,18 @@
         "collapsed": true,
         "items": [
           {
+            "text": "Benutzer im Client anlegen",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/benutzerImClient"
+          },
+          {
+            "text": "Modi des SVWS-Servers",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/SVWS-ServerModi"
+          },
+          {
+            "text": "Neue Releases und Umzug der SchILD3-Doku",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/release15"
+          },
+          {
             "text": "Versionsbezogener Bugfix",
             "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/bugfix122"
           },
@@ -491,7 +503,6 @@
     "hilfe": "Hilfe"
   },
   "aliases": {
-    "/Tipp_der_Woche/": "/tipps/",
     "/Datenbanken/Grundschule/": "/Datenbanken/testdaten/#grundschule",
     "/Datenbanken/testdaten/sekundarstufe-i": "/Datenbanken/testdaten/#sekundarstufe-i",
     "/Datenbanken/GOSt-DB/": "/Datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
@@ -510,7 +521,6 @@
     "/Datenbanken/schulungen/reports": "/Datenbanken/schulungen/#reports",
     "/Datenbanken/schulungen/schild2-zu-3": "/Datenbanken/schulungen/#schild2-zu-3",
     "/Datenbanken/schulungen/umstieg-vergleich": "/Datenbanken/schulungen/#umstieg-vergleich",
-    "/Datenbanken/steckbrief": "/Datenbanken/",
     "/technik/": "/Datenbanken/"
   }
 }

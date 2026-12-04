@@ -27,4 +27,4 @@ Der Anwender erhält in etwa eine solche Rückmeldung:
 Mit dem kommenden Release werden diese Fälle abgefangen, sodass der Bug dann nicht mehr auftritt. Wenn man das Release nicht abwarten möchte, kann die Schuljahresabschnitts_ID in der Datenbank nachtragen werden oder der Schüler kann nach Rücksprache aus der Datenbank gelöscht werden - sofern der Schüler nie an der Schule war.
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   

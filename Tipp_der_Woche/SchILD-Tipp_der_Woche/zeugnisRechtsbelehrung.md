@@ -16,5 +16,5 @@ Eines Vorweg: Die Halbjahreszeugnisse, die auf den offiziellen Vorlagen unserer 
 In Absprache mit der zuständigen Fachabteilung des MSB werden die Zeugnisse angepasst, sobald die Zeugnisanlagen in der BASS korrigiert sind. Bis dahin können die "alten" Zeugnisse verwendet werden. 
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 
