@@ -13,3 +13,8 @@ Wenn es einmal schnell gehen muss, kannst Du uns auch gerne telefonisch kontakti
 - **Bisherige Versuche:** Was hast Du bereits geprüft oder ausprobiert, und mit welchem Ergebnis?
 
 Entferne vor dem Versand personenbezogene Daten und Zugangsdaten aus Logs und Screenshots.
+
+## Hilfe bei der Fehlersuche
+
+- [Fehler eingrenzen: SchILD, SVWS-Client oder Server?](./fehler-eingrenzen.md)
+- [Logs finden und für den Support aufbereiten](./logs-fuer-den-support.md)
