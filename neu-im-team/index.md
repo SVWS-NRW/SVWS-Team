@@ -13,7 +13,7 @@ Schön, dass Du dabei bist! Hier findest Du Orientierung für Deine Arbeit als F
 
 - [ ] Die [Fortbildungsangebote](/workshops/) ansehen und einen Themenwunsch einbringen.
 
-- [ ] Eine [Schulungsumgebung](/spielwiese/schulungsumgebungen/) mit passenden [Übungsdaten](/Datenbanken/) aufbauen.
+- [ ] Eine [Schulungsumgebung](/spielwiese/schulungsumgebungen/) mit passenden [Übungsdaten](/datenbanken/) aufbauen.
 
 ## Wo findest Du was?
 
