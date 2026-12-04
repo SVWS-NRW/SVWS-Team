@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Warnung zu Schuljahresabschnitten beim Programmstart
 
 
 Wusstest du schon, dass einige Schulen nach dem Programmstart von SchILD3 einen Warnhinweis bekommen?

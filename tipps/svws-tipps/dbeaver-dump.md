@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche...
+# Datenbank mit DBeaver sichern
 
 ### Didacta: 10.04. - 14.04.2026
 Wusstest du schon, dass morgen die Didacta startet?    

@@ -1,4 +1,4 @@
-# Hier kommen die SVWS-News der Woche:
+# Fehlende Betriebszuordnungen nach der BK-Datenbankmigration
 
 
 Ist dir schon aufgefallen, dass nach der Migration einer BK-Datenbank die **Betriebe bei den Schülern fehlen**?

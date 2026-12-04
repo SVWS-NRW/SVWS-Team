@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche...
+# Werkzeuge rund um den SVWS-Server
 
 
 Wusstest du schon, dass es inzwischen **vier Tools rund um den SVWS-Server** gibt?

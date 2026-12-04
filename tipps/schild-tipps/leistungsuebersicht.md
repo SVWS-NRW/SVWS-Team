@@ -1,4 +1,4 @@
-# Hier kommt dein SchILDtipp der Woche...
+# Reports für Leistungsübersichten und Notenkonferenzen
 
 
 Wusstest du schon, dass es jetzt auch Übersichten für Leistungsdaten aller Jahrgangsstufen gibt?
