@@ -16,15 +16,9 @@ Die frühere Aussage „alle Skripte unter Debian 13 getestet“ war für diesen
 
 ## Skripte beziehen und prüfen
 
-Du benötigst Bash und die jeweils verwendeten Werkzeuge. Der Downloader setzt `curl` und `jq` voraus und installiert keine Pakete selbst:
+Lade die benötigten Bash-Skripte über die Links in diesem Artikel herunter. Prüfe vor dem Start den Ausführungsort und die Parameter.
 
-```bash
-FBM_REF=fe844d74e46b87caed87b4b561a553add2f61fc7 bash download_all_scripts.sh ./fbm-installationsskripte
-```
-
-Der [Downloader](/downloads/skripte/schulungsumgebungen/installationsskripte/download_all_scripts.sh) lädt Dateien dieser Sammlung aus `Raffenberg/SVWS-Team`, standardmäßig aus `dev`, in einen **neuen** Ordner. Für einen reproduzierbaren Stand kann `FBM_REF` auf einen zuvor geprüften Commit gesetzt werden. Die Downloadlinks führen zu den lokal bereitgestellten Skriptdateien. Ein Download ist keine Freigabe zum Ausführen jedes enthaltenen Skripts.
-
-Docker- und Proxmox-Werkzeuge liegen in eigenen Geschwisterordnern. Erhalte bei einem vollständigen Checkout die Verzeichnisstruktur; mehrere Wrapper benötigen die Datei aus `../Installationsskripte/`.
+Docker- und Proxmox-Werkzeuge benötigen je nach Aufgabe zusätzliche Skripte. Die zugehörigen Dateinamen findest Du in den Anleitungen.
 
 ## Linux-Installer {#linux-installer}
 
