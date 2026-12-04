@@ -9,8 +9,8 @@ Wusstest du schon, dass am Wochenende neue Releases veröffentlicht wurden?
 **Schild3-Release Version 3.6.0:**   
 <https://github.com/SVWS-NRW/Schild-NRW-3/releases/tag/v3.6.0>
 
-**SVWS-Server Release Version 1.5.1:**   
-<https://github.com/SVWS-NRW/SVWS-Server/releases/tag/v1.5.1>
+**SVWS-Server:**   
+[Release-Übersicht des SVWS-Servers](https://github.com/SVWS-NRW/SVWS-Server/releases)
 
 Unter Assets findest du die Installationsdateien.
 

@@ -19,7 +19,7 @@ Nach einem Klick auf die zip-Datei, findet ihr diese im Download-Ordner. Ein Acc
 
 **Hinweis zu den BK-Zeugnissen**    
 An dem vollständigen Schild3-Zeugnis-Release wird derzeit noch gearbeitet. Nutzt solange die Reports von dieser Seite für den Zeugnisdruck. Dort findet ihr auch bereits gesonderte Schild3-Zeugnisse für Anlage D.
-http://github.com/SVWS-NRW/Schild-NRW-BK-Zeugnisse/releases/tag/v1.0.75
+[Release-Übersicht für BK-Zeugnisreports](https://github.com/SVWS-NRW/Schild-NRW-BK-Zeugnisse/releases)
 
 
 :back: [Zurück zu den Tipps der Woche](/tipps/)   

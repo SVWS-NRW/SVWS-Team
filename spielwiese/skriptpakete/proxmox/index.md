@@ -139,7 +139,7 @@ STORAGE="local-lvm"
 | Skript | Was es macht |
 | --- | --- |
 | [pve_create_lxc.sh](/downloads/skripte/proxmox/pve_create_lxc.sh) | Erstellt und startet einen LXC-Container aus einem Template anhand der Angaben zu Storage, Netz, ID und Zugang. |
-| [pve_exec_svws_linuxinstaller.sh](/downloads/skripte/proxmox/pve_exec_svws_linuxinstaller.sh) | Lädt den SVWS-Linux-Installer in den angegebenen LXC-Container, schreibt die Installationsparameter und startet die Installation im Container. |
+| [pve_exec_svws_linuxinstaller.sh](/downloads/skripte/proxmox/pve_exec_svws_linuxinstaller.sh) | Kopiert das [SVWS-Installationsskript](/downloads/skripte/virtualbox/install_svws_testserver_linuxinstaller.sh) vom Proxmox-Host in den LXC-Container und startet es dort. Lege beide Dateien nebeneinander ab. |
 | [clone_lxc.sh](/downloads/skripte/proxmox/clone_lxc.sh) | Fährt den laufenden Quellcontainer gegebenenfalls herunter und klont ihn auf die vorgesehenen Container-IDs. |
 | [pve_delete_all_svws_dbs.sh](/downloads/skripte/proxmox/pve_delete_all_svws_dbs.sh) | Lädt in den angegebenen LXC-Containern ein Löschskript und führt es dort zum Löschen der SVWS-Datenbanken aus. |
 | [pve_shutdown_all_LXC.sh](/downloads/skripte/proxmox/pve_shutdown_all_LXC.sh) | Stoppt alle aufgelisteten LXC-Container mit pct stop und zeigt anschließend ihren Status an. |

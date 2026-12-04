@@ -116,7 +116,7 @@ Zum Beispiel einen Klon erstellen und hochfahren.
 
 dann hier dieses Skript herunterladen und ausführen.
 
-<https://github.com/SVWS-NRW/Schulungsunterlagen/raw/refs/heads/master/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/install_svws_testserver_linuxinstaller.sh>
+[SVWS-Installationsskript herunterladen](/downloads/skripte/virtualbox/install_svws_testserver_linuxinstaller.sh)
 
 ausführen mit
 
@@ -130,7 +130,7 @@ Quasi analoges Vorgehen
 
 dann hier dieses Skript herunterladen und ausführen.
 
-<https://github.com/SVWS-NRW/Schulungsunterlagen/raw/refs/heads/master/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/install_wenom_testserver.sh>
+[WeNoM-Installationsskript herunterladen](/downloads/skripte/virtualbox/install_wenom_testserver.sh)
 
 ausführen mit
 
