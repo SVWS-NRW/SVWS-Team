@@ -2,6 +2,8 @@
 
 Wenn Du als Fachberaterin oder Fachberater bei einem Problem mit SchILD-NRW oder dem SVWS-Server nicht weiterkommst, wende Dich an Anne, David und Jens aus der Landesfachberatung. Du erreichst uns unter [support@svws-nrw.de](mailto:support@svws-nrw.de).
 
+Wenn es einmal schnell gehen muss, kannst Du uns auch gerne telefonisch kontaktieren.
+
 ## Was uns bei der Fehlersuche hilft
 
 - **Programm und Version:** In welchem Programm und in welchem Modul tritt das Problem auf? Nenne die beteiligten Versionen, zum Beispiel die von SchILD-NRW 3 und dem SVWS-Server.
