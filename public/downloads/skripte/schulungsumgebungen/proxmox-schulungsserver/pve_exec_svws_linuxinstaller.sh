@@ -30,7 +30,7 @@ while (($#)); do
   esac
 done
 [[ "$ID" =~ ^[1-9][0-9]{2,8}$ && "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$PASSWORD" =~ ^[A-Za-z0-9_-]{12,}$ ]] || { usage >&2; exit 2; }
-SOURCE=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../Installationsskripte" && pwd)/install_svws_testserver_linuxinstaller.sh
+SOURCE=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../installationsskripte" && pwd)/install_svws_testserver_linuxinstaller.sh
 pct config "$ID" >/dev/null
 pct push "$ID" "$SOURCE" /root/fbm-install-svws.sh
 pct exec "$ID" -- bash /root/fbm-install-svws.sh -v "$VERSION" -p "$PASSWORD"

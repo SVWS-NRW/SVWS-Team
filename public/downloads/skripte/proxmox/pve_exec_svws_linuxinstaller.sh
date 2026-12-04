@@ -73,8 +73,13 @@ echo "Konfiguriere Container $CONTAINER_ID..."
 # Befehle im Proxmox Container ausführen
 # -----------------------------------------------------------
 
-# Download/Update des Skripts im LXC
-pct exec $CONTAINER_ID -- wget -N https://github.com/SVWS-NRW/Schulungsunterlagen/raw/refs/heads/master/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/install_svws_testserver_linuxinstaller.sh
+SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd) || exit 1
+INSTALLER="$SCRIPT_DIR/install_svws_testserver_linuxinstaller.sh"
+if [[ ! -f "$INSTALLER" ]]; then
+    echo "Lege install_svws_testserver_linuxinstaller.sh neben dieses Skript." >&2
+    exit 1
+fi
+pct push "$CONTAINER_ID" "$INSTALLER" "/root/install_svws_testserver_linuxinstaller.sh" || exit 1
 
 # .env im Container sauber neu erstellen (überschreiben mit '>')
 pct exec $CONTAINER_ID -- bash -c "echo 'PASSWORD=$ROOTPW' > .env"
@@ -82,6 +87,6 @@ pct exec $CONTAINER_ID -- bash -c "echo 'SVWSVERSION=$SVWSVERSION' >> .env"
 
 
 # Installer ausführen
-pct exec $CONTAINER_ID -- bash install_svws_testserver_linuxinstaller.sh -p "$ROOTPW" -v "$SVWSVERSION"
+pct exec "$CONTAINER_ID" -- bash /root/install_svws_testserver_linuxinstaller.sh -p "$ROOTPW" -v "$SVWSVERSION"
 
 echo "Installation abgeschlossen."
