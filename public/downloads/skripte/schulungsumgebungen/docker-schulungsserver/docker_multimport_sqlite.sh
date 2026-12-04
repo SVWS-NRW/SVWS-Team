@@ -40,4 +40,4 @@ PORT=${MAPPING##*:}
 [[ "$HOST" != 0.0.0.0 ]] || HOST=127.0.0.1
 [[ "$PORT" =~ ^[1-9][0-9]{0,4}$ ]] || { echo "Kein veröffentlichter IPv4-HTTPS-Port." >&2; exit 1; }
 BASE=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
-exec bash "$BASE/Installationsskripte/create_svws_testdbs.sh" -f "$FILE" -n "$SCHEMA" -u "$USERNAME" -s "$HOST" -P "$PORT" "${TLS[@]}"
+exec bash "$BASE/installationsskripte/create_svws_testdbs.sh" -f "$FILE" -n "$SCHEMA" -u "$USERNAME" -s "$HOST" -P "$PORT" "${TLS[@]}"

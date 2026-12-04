@@ -72,7 +72,7 @@ try{
    assert.deepEqual(entries,['Rubrik drucken','Übersicht','Testdatenbanken','Schulungsdatenbanken'])
   }
  }
- for(const [route,section] of [['/public/downloads/skripte/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
+ for(const [route,section] of [['/spielwiese/schulungsumgebungen/','Spielwiese'],['/tipps/svws-reports/','Tipps'],['/hilfe/links.html','Hilfe']]){
   await view(route)
   assert.deepEqual((await page.locator('.VPNavBarMenu > a.active').allTextContents()).map(text=>text.trim()),[section],route)
  }
