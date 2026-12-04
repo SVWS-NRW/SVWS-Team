@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Zeugnisreports für SchILD-NRW 3 herunterladen
 
 
 Wusstest du schon, dass die **Zeugnisreports für Schild3 im Github** bereitstehen?

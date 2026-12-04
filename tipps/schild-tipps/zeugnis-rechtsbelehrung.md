@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Rechtsbelehrung auf Zeugnissen anpassen
 
 Wusstest du schon, dass sich der Text für die **Rechtsbelehrung in den Zeugnissen** minimal ändern wird?
 

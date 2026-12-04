@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Straßenkatalog in SchILD-NRW laden
 
 Wusstest du schon, dass man in SchILD3 einen Straßenkatalog laden kann? 
 

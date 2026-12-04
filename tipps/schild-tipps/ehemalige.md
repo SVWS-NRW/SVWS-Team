@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Schülerstatus „Ehemalige“ nach der Migration
 
 
 Wusstest du schon, dass es einen **Status Ehemalige** bei den Schülern gibt? 
