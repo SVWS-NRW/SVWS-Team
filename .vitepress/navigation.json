@@ -222,6 +222,18 @@
         "collapsed": true,
         "items": [
           {
+            "text": "Benutzer im Client anlegen",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/benutzerImClient"
+          },
+          {
+            "text": "Modi des SVWS-Servers",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/SVWS-ServerModi"
+          },
+          {
+            "text": "Neue Releases und Umzug der SchILD3-Doku",
+            "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/release15"
+          },
+          {
             "text": "Versionsbezogener Bugfix",
             "link": "/Tipp_der_Woche/SVWS-Hack_der_Woche/bugfix122"
           },

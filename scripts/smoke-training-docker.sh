@@ -23,7 +23,7 @@ curl --fail-with-body --silent --show-error --insecure --user root:Testpasswort_
 jq -e 'type == "array"' test-results/training-schemata.json > /dev/null
 DATA="$PROJECT/probe.sqlite"
 curl --fail --silent --show-error --location --retry 2 \
- "https://media.githubusercontent.com/media/Raffenberg/SVWS_FBM/d77833732b64678227dc8d586cc0d9b42c5210b2/Datenbanken/Grundschule/gs_2026_1.sqlite" -o "$DATA"
+ "https://media.githubusercontent.com/media/Raffenberg/SVWS-Team/fe844d74e46bc75a3e283fd6bd5bb05bd68f8857/Datenbanken/Grundschule/gs_2026_1.sqlite" -o "$DATA"
 export SVWS_ROOT_PASSWORD=Testpasswort_123 SVWS_SCHEMA_PASSWORD=NurFuerCI_123
 bash spielwiese/schulungsumgebungen/Installationsskripte/create_svws_testdbs.sh \
  -f "$DATA" -n fbm_probe -u fbm_probe -s 127.0.0.1 -P 18443 --insecure > test-results/training-import.log
