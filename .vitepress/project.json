@@ -2,12 +2,9 @@
   "repo": "SVWS-NRW/SVWS-Team",
   "site": "SVWS Team",
   "articleRoots": [
-    "Datenbanken",
-    "Fachberatung_Fortbildungen",
-    "Tipp_der_Woche",
+    "datenbanken",
     "workshops",
     "neu-im-team",
-    "technik",
     "tipps",
     "bilder",
     "spielwiese",

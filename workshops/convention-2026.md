@@ -14,7 +14,7 @@ Die SVWS-Convention ist das Jahrestreffen für Fachberatung und Moderation in NR
 
 ## Rückmeldung zur Teilnahme
 
-Bitte melde Dich über das [Rückmeldeformular zur SVWS-Convention 2026](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Jvc4TFpuSUyUM7T8ohFkjwYALj-e5ttLmz43n-4obxdUOUk3MjI5Q000NVk2WjBRNzJDOE1XRzZONy4u) bis zum **6. November 2026** zurück – auch dann, wenn Du nicht teilnehmen kannst.
+Bitte melde Dich über das Rückmeldeformular zur SVWS-Convention 2026 bis zum **6. November 2026** zurück – auch dann, wenn Du nicht teilnehmen kannst. Den Link zum Rückmeldeformular findest Du in der Einladungs-E-Mail.
 
 ## Vorläufiges Programm
 
@@ -59,7 +59,6 @@ Die Regelungen zur Beurlaubung, zu einer möglichen Reisekostenerstattung und zu
 
 ## Anfahrt und Parken
 
-Eine Wegbeschreibung und Hinweise zur Anreise mit öffentlichen Verkehrsmitteln findest Du auf der [Anfahrtsseite des MSB](https://schulministerium.nrw/service/der-weg-zu-uns).
 
 Die Einladung empfiehlt die Anreise mit öffentlichen Verkehrsmitteln, da die Parkmöglichkeiten vor Ort begrenzt sind. Auf dem Gelände des MSB darfst Du nur mit einem gültigen Parkausweis parken. Hole ihn vor dem Parken an der Pforte ab. Die Parkberechtigung wird täglich durch die Firma Parkcontrol kontrolliert.
 

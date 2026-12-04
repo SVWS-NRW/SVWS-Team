@@ -10,7 +10,7 @@ import { recentTips } from './recent.mjs';
 import { footerFor } from './navigation.mjs';
 import { configureMarkdown, containerLabels } from './markdown.mjs';
 
-const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx', 'sh'].filter(Boolean).join(',');
+const extraExtensions = [process.env.VITE_EXTRA_EXTENSIONS, 'ods', 'xlsx', 'sh', 'sqlite', 'mdb', 'zip', 'pdf', '7z'].filter(Boolean).join(',');
 process.env.VITE_EXTRA_EXTENSIONS = extraExtensions;
 prepareImageCatalog();
 
@@ -26,8 +26,8 @@ export default defineConfig({
         transformPageData(pageData) {
             if (pageData.relativePath === 'index.md') {
                 pageData.frontmatter.latestTips = recentTips([
-                    { product: 'SchILD', source: readFileSync('tipps/schild-tipps.md', 'utf8') },
-                    { product: 'SVWS', source: readFileSync('tipps/svws-tipps.md', 'utf8') },
+                    { product: 'SchILD', source: readFileSync('tipps/schild-tipps/index.md', 'utf8') },
+                    { product: 'SVWS', source: readFileSync('tipps/svws-tipps/index.md', 'utf8') },
                 ], 5);
             }
             if (pageData.frontmatter.layout === 'home') pageData.frontmatter.pageClass = 'schild-home';
@@ -35,7 +35,7 @@ export default defineConfig({
                 Object.assign(pageData.frontmatter, footerFor(navigation, '/' + pageData.relativePath));
             }
         },
-        srcExclude: ['README.md', 'CONTRIBUTING.md', 'WORKFLOW.md', 'scripts/**', 'redaktion/README.md', 'redaktion/archiv/**', 'redaktion/beispiele/**', 'node_modules/**', 'tmp/**', 'test-results/**', 'PORTAL-REDAKTION.md', 'tests/**', '**/notes.md'],
+        srcExclude: ['README.md', 'CONTRIBUTING.md', 'WORKFLOW.md', 'scripts/**', 'node_modules/**', 'tmp/**', 'test-results/**', 'PORTAL-REDAKTION.md', 'tests/**', '**/notes.md'],
         markdown: {
             container: containerLabels,
             image: { lazyLoading: true },

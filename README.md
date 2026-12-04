@@ -3,7 +3,7 @@
 Arbeitsunterlagen für Fachberatung und Moderation rund um SchILD-NRW und SVWS. Hier findest Du auch Testdaten, Hinweise zur Einrichtung und Fortbildungsmaterial.
 
 - [Offizielles Repository](https://github.com/SVWS-NRW/SVWS-Team)
-- [Dokumentation](https://team.svws-nrw.de/)
+- [Dokumentation](./index.md)
 
 ## Lokal ansehen
 
@@ -59,7 +59,7 @@ npm run docs:preview
 
 Die statische Website liegt in `.vitepress/dist`. Standardbuild und Vorschau verwenden den Basispfad `/`. Für einen Unterpfad setzt Du `DOCS_BASE` vor dem Build, zum Beispiel auf `/SVWS-Team/`.
 
-Bei einem Merge nach `master` baut und prüft der [Veröffentlichungsworkflow](./.github/workflows/deploy.yml) die Doku für GitHub Pages. In den Pages-Einstellungen muss dafür **GitHub Actions** als Quelle gewählt sein. Der Workflow erzeugt auch das Artefakt `svws-team-domain` für Hosting direkt am Domainstamm. Nach der Veröffentlichung prüfst Du Startseite, Artikellinks, Suche, Bilder und Mobilmenü auf der Zieladresse. Die Lizenz steht in [LICENSE.md](./LICENSE.md).
+Bei einem Merge nach `master` baut und prüft der [Veröffentlichungsworkflow](.github/workflows/deploy.yml) die Doku für GitHub Pages. In den Pages-Einstellungen muss dafür **GitHub Actions** als Quelle gewählt sein. Der Workflow erzeugt auch das Artefakt `svws-team-domain` für Hosting direkt am Domainstamm. Nach der Veröffentlichung prüfst Du Startseite, Artikellinks, Suche, Bilder und Mobilmenü auf der Zieladresse. Die Lizenz steht in [LICENSE.md](./LICENSE.md).
 
 ## Wartung
 
