@@ -56,4 +56,4 @@ Mit dem kommenden SVWS-Release Ende April kann die SVWS-Konferenzansicht auch in
 Es sind nur Leistungsdaten des aktuellen Abschnittes sichtbar.
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   

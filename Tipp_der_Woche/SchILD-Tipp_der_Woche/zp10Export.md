@@ -26,5 +26,5 @@ Vorgehen:
 ![Exportdatei](./graphics/schildtipp_zp10Export4.png) 
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

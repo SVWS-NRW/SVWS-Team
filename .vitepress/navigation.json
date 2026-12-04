@@ -491,7 +491,6 @@
     "hilfe": "Hilfe"
   },
   "aliases": {
-    "/Tipp_der_Woche/": "/tipps/",
     "/Datenbanken/Grundschule/": "/Datenbanken/testdaten/#grundschule",
     "/Datenbanken/testdaten/sekundarstufe-i": "/Datenbanken/testdaten/#sekundarstufe-i",
     "/Datenbanken/GOSt-DB/": "/Datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
@@ -510,7 +509,6 @@
     "/Datenbanken/schulungen/reports": "/Datenbanken/schulungen/#reports",
     "/Datenbanken/schulungen/schild2-zu-3": "/Datenbanken/schulungen/#schild2-zu-3",
     "/Datenbanken/schulungen/umstieg-vergleich": "/Datenbanken/schulungen/#umstieg-vergleich",
-    "/Datenbanken/steckbrief": "/Datenbanken/",
     "/technik/": "/Datenbanken/"
   }
 }

@@ -44,5 +44,5 @@ Die Zeilen werden dann erstmal rot. Nach dem Speichern sind sie weg.
 
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 
