@@ -1,8 +1,5 @@
 # SchILD-Tipps
 
-| SchILD-NRW 2 - Tipp der Woche: |
-| --- |
-
 Hier findest Du die veröffentlichten SchILD-Tipps nach Datum.
 
 **Programmstand beachten**
