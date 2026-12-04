@@ -24,5 +24,5 @@ Die Auswahl der sichtbaren Spalten im Schülercontainer ist übrigens in SchILD3
 | ![Anpassen der Spaltenansicht bei Schülern](./graphics/schildtipp_Lehrerspalten2.png)  |
 |---------------|
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

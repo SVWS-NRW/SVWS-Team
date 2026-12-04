@@ -32,5 +32,5 @@ Beim Prüfen der Löschfristen gibt es die Option, die Basisdaten für die Ehema
 |---------------|
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

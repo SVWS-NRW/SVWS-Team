@@ -4,6 +4,9 @@ Hier findest Du die SchILD- und SVWS-Tipps nach Veröffentlichungsdatum. Prüfe 
 
 | Datum, Programm und Artikel | Kurzüberblick |
 | --- | --- |
+| 23.11.2026 · SVWS<br>[**Benutzer im Client anlegen**](/Tipp_der_Woche/SVWS-Hack_der_Woche/benutzerImClient) | Warum neue Benutzer in Version 1.5.1 als „Allgemein“ angelegt werden und wie Du Lehrkräfte in SchILD-NRW 3 zuordnest. |
+| 16.11.2026 · SVWS<br>[**Modi des SVWS-Servers**](/Tipp_der_Woche/SVWS-Hack_der_Woche/SVWS-ServerModi) | Welche Funktionen die Servermodi sichtbar machen und wie Du den Modus einer getrennten Testumgebung änderst. |
+| 02.11.2026 · SVWS<br>[**Neue Releases und Umzug der SchILD3-Doku**](/Tipp_der_Woche/SVWS-Hack_der_Woche/release15) | Hinweise zu SVWS-Server 1.5.1, SchILD-NRW 3.6.0 und zur neuen Adresse der Dokumentation. |
 | 12.10.2026 · SVWS<br>[**Bug in der Oberstufenapp**](/Tipp_der_Woche/SVWS-Hack_der_Woche/bugInOberstufenapp) | Einen fehlenden Schuljahresabschnitt als Ursache eines Fehlers in der Oberstufen-App erkennen. |
 | 05.10.2026 · SVWS<br>[**Fehlerhafte Kursarten DFG/DFK**](/Tipp_der_Woche/SVWS-Hack_der_Woche/fehlerhafteKursarteDFGundDFK) | Prüfen, ob die früheren Kursarten DFG und DFK einen Fehler beim Öffnen der Notenapp auslösen. |
 | 14.09.2026 · SchILD<br>[**Statistikprüfung - Stapelüberlauf**](/Tipp_der_Woche/SchILD-Tipp_der_Woche/statistikfehlerStapelueberlauf) | Einen Stapelüberlauf bei der Gesamtprüfung für die Schulstatistik eingrenzen. |

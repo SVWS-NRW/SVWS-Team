@@ -46,5 +46,5 @@ Der Export kann in SchILD3 auch über den Excel-Export generiert werden:
 | ![Excel-Export](./graphics/schildtipp_telli2.png)  |
 |---------------|
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

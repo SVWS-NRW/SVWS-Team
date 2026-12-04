@@ -49,4 +49,4 @@ Die Kursart im Schülerkatalog anpassen und die Änderung für die Schüler-Leis
 |---------------|
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   

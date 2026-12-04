@@ -23,5 +23,5 @@ Für die erstmalige Statistikprüfung mit Schild3 müssen die .dll-Dateien neu r
 https://schulverwaltungsinfos.nrw.de/svws/forum/viewtopic.php?f=26&t=17
 
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
 

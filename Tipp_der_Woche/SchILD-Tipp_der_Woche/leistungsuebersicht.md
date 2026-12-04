@@ -23,4 +23,4 @@ https://schild3.svws-nrw.de/reporting/basisreports/basisreports-downloads-themen
 ### Auch für die Sek-I und für die Grundschule gibt es Übersichten:
 ![Leistungsübersicht SekI](./graphics/schildtipp_Leistungsuebersicht3.png)  
 
-:back: [Zurück zu den Tipps der Woche](./../index.md)   
+:back: [Zurück zu den Tipps der Woche](/tipps/)   
