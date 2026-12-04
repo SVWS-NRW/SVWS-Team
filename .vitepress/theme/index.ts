@@ -5,7 +5,6 @@ import { updateArticleIndexSelection } from './article-index-state';
 import { installPrintLayout } from './print.mjs';
 import SectionCards from './components/SectionCards.vue';
 import NavigationOverview from './components/NavigationOverview.vue';
-import DatabaseRedirect from './components/DatabaseRedirect.vue';
 import LatestTips from './components/LatestTips.vue';
 import type { Theme } from 'vitepress';
 import './print.css';
@@ -23,7 +22,6 @@ export default {
     app.component('SectionCards', SectionCards)
     app.component('NavigationOverview', NavigationOverview)
     app.component('LatestTips', LatestTips)
-    app.component('DatabaseRedirect', DatabaseRedirect)
     if (typeof window === 'undefined') return
     const disposePrintLayout = installPrintLayout()
     import.meta.hot?.dispose(disposePrintLayout)

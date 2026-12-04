@@ -29,7 +29,7 @@ features:
     linkText: Einstieg öffnen
   - title: "Datenbanken"
     details: "Testdaten und Schulungsdaten finden sowie Problemdaten geschützt austauschen."
-    link: /Datenbanken/
+    link: /datenbanken/
     linkText: Einstieg öffnen
   - title: "Workshops"
     details: "Workshopmaterialien und Unterlagen zur SVWS-Convention finden."
