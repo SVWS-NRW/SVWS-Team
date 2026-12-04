@@ -1,4 +1,4 @@
-# Hier kommt dein SchILD-Tipp der Woche...
+# Stapelüberlauf bei der Statistikprüfung
 
 
 Wusstest du schon, dass beim Anstoßen der Statistikprüfung in Schild3 oft die Fehlermeldung **"Rekursion zu tief, Stapelüberlauf"** erscheint?

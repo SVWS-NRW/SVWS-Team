@@ -1,4 +1,4 @@
-# Hier kommt dein SVWS-Hack der Woche...
+# SVWS-Konferenzübersicht für Notenkonferenzen
 
 
 

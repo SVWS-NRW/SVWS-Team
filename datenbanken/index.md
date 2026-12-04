@@ -10,7 +10,3 @@ Wähle den Bestand nach Deiner Aufgabe. **Testdaten dienen dem Ausprobieren, Sch
 2. Lies Dateiformat, Ausgangszustand und Hinweise zur Version. Ein Schuljahr im Dateinamen ist kein Nachweis der Softwarekompatibilität.
 3. Importiere den Bestand in ein eigenes Schema Deiner [Schulungsumgebung](/spielwiese/schulungsumgebungen/).
 4. Prüfe Schulform, Abschnitt, Anmeldung und die Aufgabe, die Du bearbeiten möchtest.
-5. Dokumentiere den geprüften Datenstand und die verwendeten Versionen.
-
-Dateien werden einmal in ihrer Sammlung gepflegt. Die Modulübersichten verweisen auf diese Dateien; es gibt keine zweite Kopie mit unklarem Aktualisierungsstand.
-

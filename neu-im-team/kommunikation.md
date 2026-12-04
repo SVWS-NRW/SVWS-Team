@@ -18,10 +18,6 @@ Für die Aufnahme in den Verteiler schreibst Du an [support@svws-nrw.de](mailto:
 
 Ohne alternative Adresse wird die Fachberater-E-Mail-Adresse verwendet. Der Newsletter informiert unter anderem über Neuigkeiten und Netzwerktreffen.
 
-## Fachberatercloud
-
-Die Fachberatercloud stellt Schulungsdatenbanken, Skripte, Werkzeuge, Beta-Versionen und Installationsunterlagen bereit. Den Link und das Fachberater-Passwort erhältst Du über die Koordinatorinnen und Koordinatoren oder die zentrale Supportadresse.
-
 ## Forum & geschützter Austausch
 
 Im [SVWS-Forum](https://schulverwaltungsinfos.nrw.de/svws/forum/index.php) findest Du Fragen und Lösungen aus der Praxis. Suche zunächst nach bestehenden Beiträgen. Du kannst selbst einen Account anlegen; kläre bei Bedarf die Berechtigung für den geschützten Fachberaterbereich über die Koordination oder die zentrale Supportadresse.

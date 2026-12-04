@@ -400,6 +400,18 @@
         "link": "/hilfe/"
       },
       {
+        "text": "Support",
+        "link": "/hilfe/support"
+      },
+      {
+        "text": "Fehler eingrenzen",
+        "link": "/hilfe/fehler-eingrenzen"
+      },
+      {
+        "text": "Logs für den Support",
+        "link": "/hilfe/logs-fuer-den-support"
+      },
+      {
         "text": "Wichtige Links",
         "link": "/hilfe/links"
       },
