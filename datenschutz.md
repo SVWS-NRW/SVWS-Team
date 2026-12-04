@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Diese Hinweise beziehen sich auf SVWS Team-Hub unter [team.svws-nrw.de](https://team.svws-nrw.de/).
+Diese Hinweise beziehen sich auf SVWS Team unter [der Startseite](/index.md).
 
 ## Verantwortliche Stelle und Kontakt
 

@@ -47,10 +47,10 @@ Bei instabilem Netz ist die **vorbereitete lokale VM** die sinnvollere Ausweichl
 ## Zuständigkeiten und Abnahme
 
 1. **Stützpunktleitung:** Entscheidet Aufbau und Netz, richtet Server bzw. VM ein, verwaltet Zugänge und Sicherungen.
-2. **Moderation:** Wählt [Übungsdatenbanken](/Datenbanken/) und Aufgaben, ordnet jedem Arbeitsplatz sein Schema zu und prüft die benötigten Zusatzanwendungen.
+2. **Moderation:** Wählt [Übungsdatenbanken](/datenbanken/) und Aufgaben, ordnet jedem Arbeitsplatz sein Schema zu und prüft die benötigten Zusatzanwendungen.
 3. **Gemeinsame Probe:** Anmeldung am SVWS-Client, bei Bedarf Start von SchILD-NRW 3, eine Änderung im eigenen Schema und ein vollständiger Rücksetzversuch.
 4. **Übergabe:** Serveradresse und Ports, Programmversionen, Schema-/Platzzuordnung, Zuständigkeit und Rücksetzweg schriftlich festhalten. Zugangsdaten getrennt übergeben.
 
 Für jede neue Schulungsreihe einen gepflegten Ausgangsstand sichern. Ein Snapshot ist ein Rücksprungpunkt und ersetzt keine unabhängige Sicherung. Updates zuerst an einer Kopie prüfen und den Ausgangsstand anschließend neu abnehmen.
 
-Technischer Prüfstand und Grenzen sind im [Prüfbericht zu den Skripten](./Installationsskripte/#pruefbericht) dokumentiert.
+Technischer Prüfstand und Grenzen sind im [Prüfbericht zu den Skripten](./installationsskripte/#pruefbericht) dokumentiert.

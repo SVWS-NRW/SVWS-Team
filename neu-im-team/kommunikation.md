@@ -1,6 +1,6 @@
 # Kommunikation & Zugänge
 
-Das SVWS Team-Hub ist eine öffentlich erreichbare Wissensdatenbank. Es bündelt vorhandene Materialien und Lösungswissen für Fachberatung und Moderation aus allen Bezirksregierungen. Der Austausch erfolgt im Forum, über die Koordinatorinnen und Koordinatoren und auf der jährlichen Convention in Düsseldorf.
+Die Wissensdatenbank des SVWS Teams ist öffentlich erreichbar. Sie bündelt vorhandene Materialien und Lösungswissen für Fachberatung und Moderation aus allen Bezirksregierungen. Der Austausch erfolgt im Forum, über die Koordinatorinnen und Koordinatoren und auf der jährlichen Convention in Düsseldorf.
 
 ## Informationen über die Bezirksregierungen
 
@@ -34,6 +34,6 @@ Wenn Du mit einem Beratungsfall nicht weiterkommst, erreichst Du die Landesfachb
 
 ## An Dokumentation & Entwicklung mitarbeiten
 
-Wenn Du in der SchILD3-Dokumentation mitarbeiten möchtest, beginne mit [Mitarbeiten](https://schild3.svws-nrw.de/hilfe/mitarbeiten.html). Die Anleitungen [Artikel schreiben](https://schild3.svws-nrw.de/hilfe/artikel-schreiben.html) und [Markdown und Gestaltung](https://schild3.svws-nrw.de/hilfe/markdown-und-gestaltung.html) helfen Dir beim Einstieg.
+Wenn Du an der Dokumentation des SVWS Teams mitarbeiten möchtest, beginne mit [Mitarbeiten](../hilfe/redaktion/mitarbeiten.md). Die Anleitungen [Artikel schreiben](../hilfe/redaktion/artikel-schreiben.md) und [Markdown und Gestaltung](../hilfe/redaktion/markdown-und-gestaltung.md) helfen Dir beim Einstieg.
 
 Auf [GitHub](https://github.com/SVWS-NRW) werden Quelltexte, Reports und Entwicklungsstände verwaltet. Für eigene Issues brauchst Du einen GitHub-Account. Suche vorher nach vorhandenen Meldungen. Du kannst Dein Anliegen auch zunächst im Fachberaterforum besprechen.
