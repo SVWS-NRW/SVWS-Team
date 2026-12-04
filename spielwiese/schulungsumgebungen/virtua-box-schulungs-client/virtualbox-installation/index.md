@@ -8,7 +8,7 @@ Du installierst VirtualBox **auf dem Windows-Laptop oder Windows-Raum-PC** und d
 
 Prüfe Host-Unterstützung, CPU-Architektur, aktivierte Hardwarevirtualisierung und ausreichende Ressourcen. Für die Server-VM kannst Du zunächst 2 vCPUs, 8 GB RAM und 40 GB virtuelle Platte einplanen und den Bedarf dann praktisch prüfen. Ohne ausreichende Reserven ist der zentrale Server die bessere Wahl.
 
-Beziehe VirtualBox über die [offizielle Downloadseite](https://www.virtualbox.org/wiki/Downloads). Wähle den passenden Host-Installer und beachte dessen aktuelle Voraussetzungen. Eine zusätzlich benötigte Microsoft-Runtime beziehst Du aus der [Microsoft-Quelle](https://aka.ms/vc14/vc_redist.x64.exe).
+Beziehe VirtualBox über die [offizielle Downloadseite](https://www.virtualbox.org/wiki/Downloads). Wähle den passenden Host-Installer und beachte dessen aktuelle Voraussetzungen. Eine zusätzlich benötigte Microsoft-Runtime beziehst Du aus der [Microsoft-Downloadübersicht für Visual C++ (x64)](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist?view=msvc-170).
 
 Die unten erhaltenen Bilder zeigen eine konkrete Beispielinstallation aus dem bisherigen Artikel. Versionsnummern und Dialoge können abweichen; feste Patchversionen in einer Anleitung sind keine dauerhaften Downloadadressen.
 
