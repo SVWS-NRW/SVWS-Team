@@ -6,7 +6,6 @@
 | --- | --- |
 | [SVWS-Internetauftritt](https://www.svws.nrw.de/) | Software, Updates, Reports und Serviceangebote |
 | [SVWS-Dokumentation](https://doku.svws-nrw.de/) | Anleitungen und technische Dokumentation zum SVWS-Server und seinen Anwendungen |
-| Neue SchILD-NRW-3-Dokumentation: **schild3.svws-nrw.de** | Vorgesehene neue Adresse; der anklickbare Link folgt nach der Freischaltung |
 | [SchILD3-Doku](https://schild3.svws-nrw.de/) | Bedienungsanleitungen und Fallbeispiele |
 | [SchILD2-Doku](https://schild2.svws-nrw.de/) | Nachschlagen zu SchILD-NRW 2, auch beim Vergleich von Arbeitsabläufen |
 | [SVWS-Forum](https://schulverwaltungsinfos.nrw.de/svws/forum/index.php) | Erfahrungen und Lösungen suchen; geschützter Fachberaterbereich nach Freischaltung |
@@ -34,7 +33,7 @@
 | [GitHub-Organisation SVWS-NRW](https://github.com/SVWS-NRW) | Quellcode und Projekte im SVWS-Umfeld finden |
 | [SVWS-Server: Releases](https://github.com/SVWS-NRW/SVWS-Server/releases) | Veröffentlichte Serverversionen und Änderungshinweise ansehen |
 | [SVWS-Server: Issues](https://github.com/SVWS-NRW/SVWS-Server/issues) | Bestehende Fehlermeldungen suchen und nachvollziehbare Fehler melden |
-| [SchILD-NRW 3: Releases](https://github.com/SVWS-NRW/Schild3-BetaTest/releases) | Veröffentlichte Testversionen und Änderungshinweise ansehen |
-| [SchILD-NRW 3: Issues](https://github.com/SVWS-NRW/Schild3-BetaTest/issues) | Bestehende SchILD-NRW-3-Fehler prüfen und neue Fehler melden |
+| [SchILD-NRW 3: Releases](https://github.com/SVWS-NRW/Schild-NRW-3/releases) | Veröffentlichte Versionen und Änderungshinweise ansehen |
+| [SchILD-NRW 3: Issues](https://github.com/SVWS-NRW/Schild-NRW-3/issues) | Bestehende SchILD-NRW-3-Fehler prüfen und neue Fehler melden |
 
 Suche vor einer Fehlermeldung nach bestehenden Beiträgen.

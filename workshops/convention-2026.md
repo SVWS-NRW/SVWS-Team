@@ -59,7 +59,6 @@ Die Regelungen zur Beurlaubung, zu einer möglichen Reisekostenerstattung und zu
 
 ## Anfahrt und Parken
 
-Eine Wegbeschreibung und Hinweise zur Anreise mit öffentlichen Verkehrsmitteln findest Du auf der [Anfahrtsseite des MSB](https://schulministerium.nrw/service/der-weg-zu-uns).
 
 Die Einladung empfiehlt die Anreise mit öffentlichen Verkehrsmitteln, da die Parkmöglichkeiten vor Ort begrenzt sind. Auf dem Gelände des MSB darfst Du nur mit einem gültigen Parkausweis parken. Hole ihn vor dem Parken an der Pforte ab. Die Parkberechtigung wird täglich durch die Firma Parkcontrol kontrolliert.
 

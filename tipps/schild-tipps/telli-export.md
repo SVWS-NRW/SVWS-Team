@@ -6,8 +6,7 @@ Die KI, von der hier die Rede ist, heißt telli. Telli ist ein für den Bildungs
 
 
 ### Export über die SchILD-Logineo-Schnittstelle
-Die Entwickler von Telli haben eine Anleitung für den Schild-Export bereitgestellt. Für SchILD3 lässt sich die Anleitung 1:1 übertragen:
-+ https://nrw.telli.schule/Hinweise-zur-Vorbereitung-der-Importdateien.pdf
+Die [telli-Einrichtungsanleitung zum SchILD-Import](https://www.lernen-digital.nrw/system/files/media/document/file/telli-anleitung_v2.0.cleaned.pdf#page=7) erläutert die Vorbereitung und den Import der XML-Datei.
 
 
 ## Welche Probleme können in SchILD auftreten?
@@ -15,8 +14,7 @@ Die folgenden Lösungsvorschläge basieren auf dem Austausch mit anderen Schulen
 
 
 ### - Fehlende IdentNr - 
-Möchte eine Schule die Lehrerdaten über SchILD exportieren, so muss die IdentNr in Schild vorliegen. Auch hierzu gibt es eine detaillierte Anleitung, was zu tun ist, wenn die IdentNr nicht eingetragen und vermeintlich unbekannt ist:
-+ https://nrw.telli.schule/Fehlende-Lehrer-Identnummern-in-SchILD.pdf
+Für den XML-Import muss in SchILD für jede Lehrkraft die Lehrer-Identnummer hinterlegt sein. Die [telli-Einrichtungsanleitung zu den Lehrer-Identnummern](https://www.lernen-digital.nrw/system/files/media/document/file/telli-anleitung_v2.0.cleaned.pdf#page=8) beschreibt, welche Angaben benötigt werden.
 
 
 ### - Beim Export wird die private Mailadresse der Lehrkräfte exportiert - 

@@ -24,7 +24,7 @@ Im Anschluss können Fragen gestellt werden und/oder die gezeigten Inhalte selbs
 
 ### Hilfreiche Links
 + Download **SVWS-Server**: https://github.com/SVWS-NRW/SVWS-Server/releases
-+ Download **SchILD3-Version**: https://github.com/SVWS-NRW/Schild3-BetaTest/releases
++ Download **SchILD3-Version**: https://github.com/SVWS-NRW/Schild-NRW-3/releases
 + Anleitung zum **Migrieren und Sichern über den Web-Client**:
     + [Admin-Client](https://doku.svws-nrw.de/adminclient/apps/schemata/)
 

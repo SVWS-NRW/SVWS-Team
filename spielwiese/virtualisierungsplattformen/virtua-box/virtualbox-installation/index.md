@@ -12,7 +12,7 @@ Download von Virtualbox bei Oracle - siehe auch:  <https://www.virtualbox.org/wi
 
 Zur Installation ist Visual C++ ggf zusätzlich benötigt.
 
--> Donwload [VC_redist.x64.exe](https://aka.ms/vc14/vc_redist.x64.exe)
+Das x64-Paket findest Du in der [Microsoft-Downloadübersicht für Visual C++ Redistributable](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist?view=msvc-170).
 
 ### Installieren  von Visual C++
 
