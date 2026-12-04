@@ -1,4 +1,4 @@
-# SVWS Team-Hub – Dokumentation
+# SVWS Team – Dokumentation
 
 Arbeitsunterlagen für Fachberatung und Moderation rund um SchILD-NRW und SVWS. Hier findest Du auch Testdaten, Hinweise zur Einrichtung und Fortbildungsmaterial.
 

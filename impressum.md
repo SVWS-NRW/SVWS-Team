@@ -1,6 +1,6 @@
 # Impressum
 
-Diese Angaben beziehen sich auf SVWS Team-Hub.
+Diese Angaben beziehen sich auf SVWS Team.
 
 ## Anbieter
 
