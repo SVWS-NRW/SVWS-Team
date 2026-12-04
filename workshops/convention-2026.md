@@ -14,7 +14,7 @@ Die SVWS-Convention ist das Jahrestreffen für Fachberatung und Moderation in NR
 
 ## Rückmeldung zur Teilnahme
 
-Bitte melde Dich über das [Rückmeldeformular zur SVWS-Convention 2026](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Jvc4TFpuSUyUM7T8ohFkjwYALj-e5ttLmz43n-4obxdUOUk3MjI5Q000NVk2WjBRNzJDOE1XRzZONy4u) bis zum **6. November 2026** zurück – auch dann, wenn Du nicht teilnehmen kannst.
+Bitte melde Dich über das Rückmeldeformular zur SVWS-Convention 2026 bis zum **6. November 2026** zurück – auch dann, wenn Du nicht teilnehmen kannst. Den Link zum Rückmeldeformular findest Du in der Einladungs-E-Mail.
 
 ## Vorläufiges Programm
 
