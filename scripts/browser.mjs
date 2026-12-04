@@ -76,8 +76,6 @@ try{
   await view(route)
   assert.deepEqual((await page.locator('.VPNavBarMenu > a.active').allTextContents()).map(text=>text.trim()),[section],route)
  }
- await view('/datenbanken/technik/')
- await page.waitForURL('**/datenbanken/')
  const article='/hilfe/redaktion/github-editor.html'
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:900})

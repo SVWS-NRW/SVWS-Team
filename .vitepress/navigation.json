@@ -449,7 +449,6 @@
     "/datenbanken/": "testdaten",
     "/workshops/": "workshops",
     "/workshops/fortbildungsarchiv/": "workshops",
-    "/datenbanken/technik/": "testdaten",
     "/druck/neu-im-team": "team",
     "/druck/datenbanken-installation": "testdaten",
     "/druck/workshops": "workshops",
@@ -501,25 +500,5 @@
     "spielwiese": "Spielwiese",
     "hilfe": "Hilfe"
   },
-  "aliases": {
-    "/datenbanken/grundschule/": "/datenbanken/testdaten/#grundschule",
-    "/datenbanken/testdaten/sekundarstufe-i": "/datenbanken/testdaten/#sekundarstufe-i",
-    "/datenbanken/gost-db/": "/datenbanken/testdaten/#sekundarstufe-ii-bis-2026",
-    "/datenbanken/gost-db-2026/": "/datenbanken/testdaten/#sekundarstufe-ii-ab-2026",
-    "/datenbanken/gesamtschule/": "/datenbanken/testdaten/#gesamtschule",
-    "/datenbanken/testdaten/berufskolleg": "/datenbanken/testdaten/#berufskolleg",
-    "/datenbanken/schulungen/basisschulung": "/datenbanken/schulungen/#basisschulung",
-    "/datenbanken/schulungen/grundschule-grundlagen": "/datenbanken/schulungen/#grundschule-grundlagen",
-    "/datenbanken/schulungen/grundschule-zeugnisse": "/datenbanken/schulungen/#grundschule-zeugnisse",
-    "/datenbanken/schulungen/sekundarstufe-i": "/datenbanken/schulungen/#sekundarstufe-i",
-    "/datenbanken/schulungen/oberstufe-ef": "/datenbanken/schulungen/#oberstufe-ef",
-    "/datenbanken/schulungen/oberstufe-qphase": "/datenbanken/schulungen/#oberstufe-qphase",
-    "/datenbanken/schulungen/klausurplanung": "/datenbanken/schulungen/#klausurplanung",
-    "/datenbanken/schulungen/laufbahndaten": "/datenbanken/schulungen/#laufbahndaten",
-    "/datenbanken/schulungen/berufskolleg": "/datenbanken/schulungen/#berufskolleg",
-    "/datenbanken/schulungen/reports": "/datenbanken/schulungen/#reports",
-    "/datenbanken/schulungen/schild2-zu-3": "/datenbanken/schulungen/#schild2-zu-3",
-    "/datenbanken/schulungen/umstieg-vergleich": "/datenbanken/schulungen/#umstieg-vergleich",
-    "/datenbanken/technik/": "/datenbanken/"
-  }
+  "aliases": {}
 }
