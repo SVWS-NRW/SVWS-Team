@@ -20,7 +20,7 @@ export default defineConfig({
         vite: { define: { 'import.meta.env.VITE_EXTRA_EXTENSIONS': JSON.stringify(extraExtensions) } },
         transformHtml: compactSiteData,
         buildEnd: verifyBuiltHtml,
-        title: 'SVWS Team-Hub',
+        title: 'SVWS Team',
         description: 'Wissen, Schulungsmaterial und Austausch für Fachberatung und Moderation rund um SchILD-NRW und den SVWS-Server.',
         lastUpdated: true,
         transformPageData(pageData) {
@@ -28,7 +28,7 @@ export default defineConfig({
                 pageData.frontmatter.latestTips = recentTips([
                     { product: 'SchILD', source: readFileSync('tipps/schild-tipps.md', 'utf8') },
                     { product: 'SVWS', source: readFileSync('tipps/svws-tipps.md', 'utf8') },
-                ]);
+                ], 5);
             }
             if (pageData.frontmatter.layout === 'home') pageData.frontmatter.pageClass = 'schild-home';
             if (pageData.frontmatter.layout !== 'home' && !pageData.relativePath.startsWith('druck/')) {
