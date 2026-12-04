@@ -38,7 +38,7 @@ folgende Warungen einfach ignorieren:
 
 Download eines Debain .iso Images von der offiziellen Seite: <https://www.debian.org/distrib/>
 
-Download -> [Debian 13.5.0](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.5.0-amd64-netinst.iso)
+Download -> [Debian-Netzwerkinstallation für amd64](https://www.debian.org/distrib/netinst)
 
 ![alt text](./image-7.png)
 
