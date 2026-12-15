@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2135" width="1600" height="2135" style="font-family:'Segoe UI',Arial,Helvetica,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="m-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="m-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="m-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="m-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="m-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker>
+<marker id="m-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker>
+</defs>
+<rect width="1600" height="2135" fill="#ffffff"/>
+<text x="40" y="42" font-size="26" font-weight="700" fill="#0f172a">Datenflüsse in der Schulverwaltung (SchILD-NRW 2)</text>
+<g transform="translate(0,130)">
+<rect x="640" y="90" width="320" height="100" rx="12" fill="#e0e7ff" stroke="#3730a3" stroke-width="2.5"/>
+<text x="800.0" y="135" font-size="24" font-weight="700" fill="#3730a3" text-anchor="middle">SchILD-NRW 2</text>
+<text x="800.0" y="162" font-size="14" fill="#3730a3" text-anchor="middle">Schüler-, Leistungsdaten, Zeugnisse, Abitur</text>
+<rect x="110" y="300" width="320" height="100" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="2.5"/>
+<text x="270.0" y="345" font-size="24" font-weight="700" fill="#166534" text-anchor="middle">LuPO</text>
+<text x="270.0" y="372" font-size="14" fill="#166534" text-anchor="middle">Laufbahnplanung, Fachwahlen EF bis Q2</text>
+<rect x="640" y="410" width="320" height="100" rx="12" fill="#ffedd5" stroke="#9a3412" stroke-width="2.5"/>
+<text x="800.0" y="455" font-size="24" font-weight="700" fill="#9a3412" text-anchor="middle">Oberstufenverwaltung</text>
+<text x="800.0" y="482" font-size="14" fill="#9a3412" text-anchor="middle">Kurswahl, Blockung, Kurslisten</text>
+<rect x="1170" y="300" width="320" height="100" rx="12" fill="#ccfbf1" stroke="#115e59" stroke-width="2.5"/>
+<text x="1330.0" y="345" font-size="24" font-weight="700" fill="#115e59" text-anchor="middle">Stundenplanverwaltung</text>
+<text x="1330.0" y="372" font-size="14" fill="#115e59" text-anchor="middle">Stundenplan, Vertretungsplan</text>
+<path d="M640,115 H290 V296" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m-blue)"/>
+<text x="470" y="107" font-size="13" font-weight="400" fill="#2563eb" text-anchor="middle">Schüler-/Stammdaten, Klassen, Fächer</text>
+<circle cx="612" cy="115" r="10" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="612" y="119" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<path d="M640,165 H370 V296" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<text x="500" y="186" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">Noten / Leistungsdaten</text>
+<text x="500" y="202" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">(Hochrechnung, Abiturberechnung)</text>
+<circle cx="612" cy="165" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="612" y="169" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<path d="M750,190 V406" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m-blue)"/>
+<text x="738" y="262" font-size="13" font-weight="400" fill="#2563eb" text-anchor="end">Schülerdaten,</text>
+<text x="738" y="278" font-size="13" font-weight="400" fill="#2563eb" text-anchor="end">Klassen</text>
+<text x="738" y="294" font-size="13" font-weight="400" fill="#2563eb" text-anchor="end">(Import Schild-NRW)</text>
+<circle cx="750" cy="330" r="10" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="750" y="334" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<path d="M850,410 V194" fill="none" stroke="#ea580c" stroke-width="2.6" marker-end="url(#m-orange)"/>
+<text x="862" y="262" font-size="13" font-weight="400" fill="#ea580c" text-anchor="start">Blockung:</text>
+<text x="862" y="278" font-size="13" font-weight="400" fill="#ea580c" text-anchor="start">Kurse, Kurszuordnungen</text>
+<text x="862" y="294" font-size="13" font-weight="400" fill="#ea580c" text-anchor="start">(Export Schild-NRW)</text>
+<circle cx="850" cy="330" r="10" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="850" y="334" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<path d="M150,400 V462 H260 V404" fill="none" stroke="#16a34a" stroke-width="2.6" marker-end="url(#m-green)"/>
+<path d="M144,428 L150,440 L156,428 z" fill="#16a34a"/>
+<text x="205" y="484" font-size="13" font-weight="700" fill="#16a34a" text-anchor="middle">LuPO-Schülerwahlen</text>
+<circle cx="205" cy="462" r="10" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="205" y="466" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">16</text>
+<path d="M430,345 H590 V450 H636" fill="none" stroke="#16a34a" stroke-width="2.6" marker-end="url(#m-green)"/>
+<text x="510" y="337" font-size="13" font-weight="400" fill="#16a34a" text-anchor="middle">Fachwahlen</text>
+<text x="510" y="365" font-size="13" font-weight="400" fill="#16a34a" text-anchor="middle">(Import-LuPO)</text>
+<circle cx="455" cy="345" r="10" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="455" y="349" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<path d="M636,490 H330 V404" fill="none" stroke="#16a34a" stroke-width="2.6" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<text x="480" y="512" font-size="13" font-weight="400" fill="#16a34a" text-anchor="middle">Wahlen abgleichen (Export/Import .dat)</text>
+<circle cx="600" cy="490" r="10" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="600" y="494" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<path d="M964,170 H1110 V350 H1166" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-blue)"/>
+<text x="1122" y="250" font-size="13" font-weight="400" fill="#2563eb" text-anchor="start">Lehrer, Fächer,</text>
+<text x="1122" y="266" font-size="13" font-weight="400" fill="#2563eb" text-anchor="start">Klassen</text>
+<circle cx="1110" cy="215" r="10" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="1110" y="219" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<rect x="1170" y="80" width="320" height="100" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<text x="1330" y="125" font-size="24" font-weight="700" fill="#0369a1" text-anchor="middle">Lernplattformen</text>
+<text x="1330" y="152" font-size="15" font-weight="700" fill="#0369a1" text-anchor="middle">externer Vertretungsplan</text>
+<path d="M964,118 H1166" fill="none" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-sky)"/>
+<text x="1095" y="108" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">Schülerdaten, E-Mails,</text>
+<text x="1065" y="136" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">Stundenplan, Klassen-</text>
+<text x="1065" y="152" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">und Kursbelegungen</text>
+<circle cx="985" cy="118" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="985" y="122" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">14</text>
+<path d="M1330,300 V184" fill="none" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-sky)"/>
+<text x="1342" y="236" font-size="13" font-weight="400" fill="#0284c7" text-anchor="start">Stundenplan,</text>
+<text x="1342" y="252" font-size="13" font-weight="400" fill="#0284c7" text-anchor="start">Vertretungsplan</text>
+<circle cx="1330" cy="270" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="1330" y="274" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">15</text>
+<path d="M1400,404 V470 H964" fill="none" stroke="#0d9488" stroke-width="2.6" marker-end="url(#m-teal)"/>
+<text x="1180" y="462" font-size="13" font-weight="400" fill="#0d9488" text-anchor="middle">Unterricht/Stundenplan</text>
+<text x="1180" y="492" font-size="13" font-weight="400" fill="#0d9488" text-anchor="middle">(GPU001–GPU015, nur Import)</text>
+<circle cx="1300" cy="470" r="10" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1300" y="474" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<rect x="640" y="560" width="320" height="76" rx="12" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2.5"/>
+<text x="800" y="590" font-size="20" font-weight="700" fill="#6b21a8" text-anchor="middle">Notenmodul</text>
+<text x="800" y="616" font-size="13" font-weight="400" fill="#6b21a8" text-anchor="middle">der Oberstufenverwaltung (Notenaustausch)</text>
+<path d="M760,510 V556" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<path d="M840,560 V514" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<text x="748" y="526" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="end">Kursdaten, Zeugnistexte</text>
+<text x="748" y="542" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="end">(Export)</text>
+<circle cx="760" cy="533" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="760" y="537" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text x="852" y="526" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="start">Noten zurück</text>
+<text x="852" y="542" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="start">(Import)</text>
+<circle cx="840" cy="537" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="840" y="541" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+</g>
+<rect x="110" y="88" width="320" height="76" rx="12" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2.5"/>
+<text x="270" y="119" font-size="20" font-weight="700" fill="#6b21a8" text-anchor="middle">Externes Notenmodul</text>
+<text x="270" y="145" font-size="13" font-weight="400" fill="#6b21a8" text-anchor="middle">Noteneingabe der Lehrkräfte (SchILD-NRW 2)</text>
+<path d="M680,220 V112 H434" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<path d="M430,148 H655 V216" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<text x="515" y="104" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">Notendateien erstellen</text>
+<circle cx="610" cy="112" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="610" y="116" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="515" y="166" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">Noten importieren</text>
+<circle cx="610" cy="148" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="610" y="152" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<rect x="1230" y="88" width="260" height="76" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="1360" y="120" font-size="22" font-weight="700" fill="#334155" text-anchor="middle">ASDPC32</text>
+<text x="1360" y="146" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">Amtliche Schulstatistik</text>
+<path d="M964,232 H1005 V126 H1226" fill="none" stroke="#475569" stroke-width="2.6" marker-end="url(#m-slate)"/>
+<path d="M1490,480 H1545 V146 H1494" fill="none" stroke="#475569" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-slate)"/>
+<defs><linearGradient id="fadeOut" gradientUnits="userSpaceOnUse" x1="1490" y1="0" x2="1592" y2="0"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#475569" stop-opacity="0"/></linearGradient></defs>
+<line x1="1490" y1="108" x2="1580" y2="108" stroke="url(#fadeOut)" stroke-width="4"/>
+<path d="M1578,101 L1592,108 L1578,115 z" fill="#475569" fill-opacity="0.08"/>
+<text x="1540" y="98" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">Lieferung extern</text>
+<text x="1563" y="300" font-size="13" fill="#475569" text-anchor="middle" transform="rotate(-90 1563 300)">Unterrichtsverteilung (Statistik)</text>
+<circle cx="1545" cy="440" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="1545" y="444" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">17</text>
+<text x="1085" y="108" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">Statistikdateien</text>
+<text x="1085" y="144" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">Stichtag 15.10.</text>
+<circle cx="1005" cy="190" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="1005" y="194" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<rect x="690" y="56" width="220" height="70" rx="22" fill="#fce7f3" stroke="#be185d" stroke-width="2.5"/>
+<text x="800" y="81" font-size="18" font-weight="700" fill="#be185d" text-anchor="middle">Anmeldedaten</text>
+<text x="800" y="100" font-size="12" font-weight="400" fill="#be185d" text-anchor="middle">Einwohnermeldeamtsdaten,</text>
+<text x="800" y="115" font-size="12" font-weight="400" fill="#be185d" text-anchor="middle">Fahrkostenerstattung</text>
+<path d="M740,126 V216" fill="none" stroke="#db2777" stroke-width="2.6" marker-end="url(#m-pink)"/>
+<circle cx="740" cy="150" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="740" y="154" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<text x="754" y="180" font-size="12" font-weight="700" fill="#be185d" text-anchor="start">Hauptanmeldung</text>
+<text x="754" y="195" font-size="12" font-weight="700" fill="#be185d" text-anchor="start">im März</text>
+<path d="M880,220 V130" fill="none" stroke="#db2777" stroke-width="2.6" marker-end="url(#m-pink)"/>
+<circle cx="880" cy="196" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="880" y="200" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">18</text>
+<text x="892" y="160" font-size="12" font-weight="700" fill="#be185d" text-anchor="start">Meldung</text>
+<text x="892" y="175" font-size="12" font-weight="700" fill="#be185d" text-anchor="start">Fahrschüler</text>
+<line x1="40" y1="800" x2="80" y2="800" stroke="#2563eb" stroke-width="3"/>
+<text x="90" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Schüler-/Stammdaten</text>
+<line x1="251.0" y1="800" x2="291.0" y2="800" stroke="#16a34a" stroke-width="3"/>
+<text x="301.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Fachwahlen</text>
+<line x1="399.0" y1="800" x2="439.0" y2="800" stroke="#ea580c" stroke-width="3"/>
+<text x="449.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Blockung / Kurse</text>
+<line x1="589.0" y1="800" x2="629.0" y2="800" stroke="#7c3aed" stroke-width="3"/>
+<text x="639.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Leistungsdaten / Noten</text>
+<line x1="821.0" y1="800" x2="861.0" y2="800" stroke="#0d9488" stroke-width="3"/>
+<text x="871.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Stundenplan</text>
+<line x1="976.0" y1="800" x2="1016.0" y2="800" stroke="#475569" stroke-width="3"/>
+<text x="1026.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Statistik</text>
+<line x1="1117.0" y1="800" x2="1157.0" y2="800" stroke="#db2777" stroke-width="3"/>
+<text x="1167.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Anmeldung</text>
+<line x1="1258.0" y1="800" x2="1298.0" y2="800" stroke="#64748b" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="1308.0" y="805" font-size="13" font-weight="400" fill="#334155" text-anchor="start">gestrichelt: in keinem Handbuch (Praxis)</text>
+<line x1="40" y1="825" x2="1560" y2="825" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40" y="857" font-size="16" font-weight="600" fill="#334155">Zeitlicher Ablauf: Fachwahl in Jg. 10 bis Abitur (G9)</text>
+<rect x="210" y="872" width="1355" height="60" fill="#f8fafc"/>
+<rect x="40" y="880" width="160" height="44" rx="22.0" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="120" y="908.0" font-size="15" font-weight="700" fill="#be185d" text-anchor="middle">Anmeldedaten</text>
+<rect x="210" y="932" width="1355" height="72" fill="#ffffff"/>
+<rect x="40" y="940" width="160" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="120" y="974.0" font-size="17" font-weight="700" fill="#334155" text-anchor="middle">ASDPC32</text>
+<line x1="210" y1="968.0" x2="1565" y2="968.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1004" width="1355" height="72" fill="#f8fafc"/>
+<rect x="40" y="1012" width="160" height="56" rx="10" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2"/>
+<text x="120" y="1038.0" font-size="14" font-weight="700" fill="#6b21a8" text-anchor="middle">Ext. Notenmodul</text>
+<text x="120" y="1055.0" font-size="12" font-weight="400" fill="#6b21a8" text-anchor="middle">(SchILD-NRW 2)</text>
+<line x1="210" y1="1040.0" x2="1565" y2="1040.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1076" width="1355" height="90" fill="#ffffff"/>
+<rect x="40" y="1084" width="160" height="74" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+<text x="120" y="1127.0" font-size="17" font-weight="700" fill="#3730a3" text-anchor="middle">SchILD-NRW 2</text>
+<line x1="210" y1="1121.0" x2="1565" y2="1121.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1166" width="1355" height="90" fill="#f8fafc"/>
+<rect x="40" y="1174" width="160" height="74" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="120" y="1217.0" font-size="17" font-weight="700" fill="#166534" text-anchor="middle">LuPO</text>
+<line x1="210" y1="1211.0" x2="1565" y2="1211.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1256" width="1355" height="90" fill="#ffffff"/>
+<rect x="40" y="1264" width="160" height="74" rx="10" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/>
+<text x="120" y="1298.0" font-size="16" font-weight="700" fill="#9a3412" text-anchor="middle">Oberstufen-</text>
+<text x="120" y="1317.0" font-size="16" font-weight="700" fill="#9a3412" text-anchor="middle">verwaltung</text>
+<line x1="210" y1="1301.0" x2="1565" y2="1301.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1346" width="1355" height="72" fill="#f8fafc"/>
+<rect x="40" y="1354" width="160" height="56" rx="10" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2"/>
+<text x="120" y="1380.0" font-size="14" font-weight="700" fill="#6b21a8" text-anchor="middle">Notenmodul</text>
+<text x="120" y="1397.0" font-size="12" font-weight="400" fill="#6b21a8" text-anchor="middle">(Oberstufenverw.)</text>
+<line x1="210" y1="1382.0" x2="1565" y2="1382.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="210" y="1418" width="1355" height="90" fill="#ffffff"/>
+<rect x="40" y="1426" width="160" height="74" rx="10" fill="#ccfbf1" stroke="#115e59" stroke-width="2"/>
+<text x="120" y="1460.0" font-size="16" font-weight="700" fill="#115e59" text-anchor="middle">Stundenplan-</text>
+<text x="120" y="1479.0" font-size="16" font-weight="700" fill="#115e59" text-anchor="middle">verwaltung</text>
+<line x1="210" y1="1463.0" x2="1565" y2="1463.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="222" y="893.0" width="1334" height="18" rx="9" fill="#fce7f3" stroke="#f9a8d4" stroke-dasharray="5 4"/>
+<text x="890" y="907.0" font-size="12" font-weight="400" fill="#be185d" text-anchor="middle">Anmeldungen laufend möglich (Neuaufnahmen, Seiteneinsteiger, Wechsel)</text>
+<line x1="220" y1="872" x2="220" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="370.0" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Jg. 10.2</text>
+<text x="370.0" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="520" y1="872" x2="520" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="606.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">EF.1</text>
+<text x="606.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="693" y1="872" x2="693" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="779.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">EF.2</text>
+<text x="779.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="866" y1="872" x2="866" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="952.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q1.1</text>
+<text x="952.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="1039" y1="872" x2="1039" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1125.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q1.2</text>
+<text x="1125.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="1212" y1="872" x2="1212" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1298.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q2.1</text>
+<text x="1298.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="1385" y1="872" x2="1385" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1471.5" y="1557" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q2.2</text>
+<text x="1471.5" y="1575" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jun</text>
+<line x1="1558" y1="872" x2="1558" y2="1539" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<line x1="215" y1="1533" x2="1575" y2="1533" stroke="#0f172a" stroke-width="2.5" marker-end="url(#m-gray)"/>
+<line x1="220" y1="1525" x2="220" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="520" y1="1525" x2="520" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="693" y1="1525" x2="693" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="866" y1="1525" x2="866" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="1039" y1="1525" x2="1039" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="1212" y1="1525" x2="1212" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="1385" y1="1525" x2="1385" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<line x1="1558" y1="1525" x2="1558" y2="1541" stroke="#0f172a" stroke-width="2"/>
+<path d="M226,1587 V1593 H514 V1587" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="370.0" y="1611" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Jahrgang 10</text>
+<path d="M526,1587 V1593 H860 V1587" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="693.0" y="1611" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">EF (Jg. 11)</text>
+<path d="M872,1587 V1593 H1206 V1587" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1039.0" y="1611" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Q1 (Jg. 12)</text>
+<path d="M1218,1587 V1593 H1552 V1587" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1385.0" y="1611" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Q2 (Jg. 13)</text>
+<line x1="1530" y1="1533" x2="1530" y2="1509" stroke="#dc2626" stroke-width="2"/><path d="M1530,1509 L1552,1515 L1530,1521 z" fill="#dc2626"/>
+<text x="1525" y="1519" font-size="13" font-weight="700" fill="#dc2626" text-anchor="end">Abitur</text>
+<line x1="250" y1="1131.0" x2="250" y2="1208.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<circle cx="250" cy="1121.0" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="250" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<line x1="300" y1="912.0" x2="300" y2="1118.0" stroke="#db2777" stroke-width="2.4" marker-end="url(#m-pink)"/>
+<circle cx="300" cy="902.0" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="300" y="906.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<line x1="340" y1="1131.0" x2="340" y2="1298.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<circle cx="340" cy="1121.0" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="340" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="370" y1="1221.0" x2="370" y2="1298.0" stroke="#16a34a" stroke-width="2.4" marker-end="url(#m-green)"/>
+<circle cx="370" cy="1211.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="370" y="1215.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="480" y1="1453.0" x2="480" y2="1304.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="480" cy="1463.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="480" y="1467.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<line x1="535" y1="1131.0" x2="535" y2="1460.0" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#m-blue)"/>
+<circle cx="535" cy="1121.0" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="535" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<line x1="565" y1="1291.0" x2="565" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="565" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="565" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="592" y1="1111.0" x2="592" y2="971.0" stroke="#475569" stroke-width="2.4" marker-end="url(#m-slate)"/>
+<circle cx="592" cy="1121.0" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="592" y="1125.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<line x1="625" y1="1297.0" x2="625" y2="1215.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="625" cy="1256.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="625" y="1260.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<line x1="725" y1="1221.0" x2="725" y2="1298.0" stroke="#16a34a" stroke-width="2.4" marker-end="url(#m-green)"/>
+<circle cx="725" cy="1211.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="725" y="1215.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="748" y1="1291.0" x2="748" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="748" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="748" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="805" y1="1221.0" x2="805" y2="1298.0" stroke="#16a34a" stroke-width="2.4" marker-end="url(#m-green)"/>
+<circle cx="805" cy="1211.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="805" y="1215.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="848" y1="1453.0" x2="848" y2="1304.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="848" cy="1463.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="848" y="1467.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<line x1="880" y1="1131.0" x2="880" y2="1460.0" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#m-blue)"/>
+<circle cx="880" cy="1121.0" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="880" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<line x1="905" y1="1291.0" x2="905" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="905" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="905" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="935" y1="1111.0" x2="935" y2="971.0" stroke="#475569" stroke-width="2.4" marker-end="url(#m-slate)"/>
+<circle cx="935" cy="1121.0" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="935" y="1125.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<line x1="1028" y1="1131.0" x2="1028" y2="1208.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m-purple)"/>
+<circle cx="1028" cy="1121.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1028" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="1076" y1="1291.0" x2="1076" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="1076" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="1076" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="1120" y1="1297.0" x2="1120" y2="1215.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="1120" cy="1256.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="1120" y="1260.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<line x1="1203" y1="1131.0" x2="1203" y2="1208.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m-purple)"/>
+<circle cx="1203" cy="1121.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1203" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="1226" y1="1131.0" x2="1226" y2="1460.0" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#m-blue)"/>
+<circle cx="1226" cy="1121.0" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="1226" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<line x1="1274" y1="1453.0" x2="1274" y2="1304.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="1274" cy="1463.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1274" y="1467.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<line x1="1300" y1="1291.0" x2="1300" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="1300" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="1300" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="1324" y1="1111.0" x2="1324" y2="971.0" stroke="#475569" stroke-width="2.4" marker-end="url(#m-slate)"/>
+<circle cx="1324" cy="1121.0" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="1324" y="1125.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<line x1="1376" y1="1131.0" x2="1376" y2="1208.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m-purple)"/>
+<circle cx="1376" cy="1121.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1376" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="1422" y1="1291.0" x2="1422" y2="1124.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#m-orange)"/>
+<circle cx="1422" cy="1301.0" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="1422" y="1305.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="1480" y1="1131.0" x2="1480" y2="1208.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m-purple)"/>
+<circle cx="1480" cy="1121.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1480" y="1125.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="390" y1="1107.0" x2="390" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="390" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="390" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="470" y1="1107.0" x2="470" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="470" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="470" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="628" y1="1107.0" x2="628" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="628" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="628" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="664" y1="1107.0" x2="664" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="664" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="664" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="628" y1="1315.0" x2="628" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="628" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="628" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="664" y1="1315.0" x2="664" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="664" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="664" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="770" y1="1107.0" x2="770" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="770" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="770" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="830" y1="1107.0" x2="830" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="830" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="830" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="770" y1="1315.0" x2="770" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="770" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="770" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="830" y1="1315.0" x2="830" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="830" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="830" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="958" y1="1107.0" x2="958" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="958" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="958" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="988" y1="1107.0" x2="988" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="988" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="988" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="958" y1="1315.0" x2="958" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="958" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="958" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="988" y1="1315.0" x2="988" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="988" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="988" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="1110" y1="1107.0" x2="1110" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1110" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1110" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="1160" y1="1107.0" x2="1160" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1160" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1160" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="1110" y1="1315.0" x2="1110" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1110" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1110" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="1160" y1="1315.0" x2="1160" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1160" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1160" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="1295" y1="1107.0" x2="1295" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1295" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1295" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="1345" y1="1107.0" x2="1345" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1345" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1345" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="1295" y1="1315.0" x2="1295" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1295" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1295" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="1345" y1="1315.0" x2="1345" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1345" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1345" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<line x1="1440" y1="1107.0" x2="1440" y2="1044.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1440" cy="1075.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1440" y="1079.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<line x1="1440" y1="1315.0" x2="1440" y2="1378.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1440" cy="1346.5" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1440" y="1350.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text x="600" y="960.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">Okt.</text>
+<text x="943" y="960.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">Okt.</text>
+<text x="1332" y="960.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">Okt.</text>
+<text x="310" y="888.0" font-size="11" font-weight="700" fill="#db2777" text-anchor="start">Hauptanmeldung März</text>
+<rect x="282" y="1203.0" width="16" height="16" transform="rotate(45 290 1211.0)" fill="#fff" stroke="#166534" stroke-width="2"/>
+<text x="290" y="1215.0" font-size="11" font-weight="700" fill="#166534" text-anchor="middle">A</text>
+<rect x="432" y="1293.0" width="16" height="16" transform="rotate(45 440 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="440" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">B</text>
+<rect x="667" y="1113.0" width="16" height="16" transform="rotate(45 675 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="675" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="697" y="1293.0" width="16" height="16" transform="rotate(45 705 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="705" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">E</text>
+<rect x="767" y="1203.0" width="16" height="16" transform="rotate(45 775 1211.0)" fill="#fff" stroke="#166534" stroke-width="2"/>
+<text x="775" y="1215.0" font-size="11" font-weight="700" fill="#166534" text-anchor="middle">D</text>
+<rect x="814" y="1293.0" width="16" height="16" transform="rotate(45 822 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="822" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">B</text>
+<rect x="852" y="1113.0" width="16" height="16" transform="rotate(45 860 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="860" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="997" y="1113.0" width="16" height="16" transform="rotate(45 1005 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1005" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1044" y="1293.0" width="16" height="16" transform="rotate(45 1052 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="1052" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">E</text>
+<rect x="1172" y="1113.0" width="16" height="16" transform="rotate(45 1180 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1180" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1242" y="1293.0" width="16" height="16" transform="rotate(45 1250 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="1250" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">E</text>
+<rect x="1344" y="1113.0" width="16" height="16" transform="rotate(45 1352 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1352" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1390" y="1293.0" width="16" height="16" transform="rotate(45 1398 1301.0)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="1398" y="1305.0" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">E</text>
+<rect x="1447" y="1113.0" width="16" height="16" transform="rotate(45 1455 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1455" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">F</text>
+<rect x="1522" y="1113.0" width="16" height="16" transform="rotate(45 1530 1121.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1530" y="1125.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">G</text>
+<text x="40" y="1653" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Datenflüsse</text>
+<circle cx="52" cy="1675" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="52" y="1679" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="70" y="1679" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → LuPO: Schüler-/Stammdaten, Klassen, mögliche Fächer (Initial-Export in die LuPO-Datei)</text>
+<circle cx="52" cy="1697" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="52" y="1701" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="70" y="1701" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → Oberstufenverwaltung: Schülerdaten je Klasse (Sonstiges / Import/Export / Import Schild-NRW)</text>
+<circle cx="52" cy="1719" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="52" y="1723" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="70" y="1723" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">LuPO → Oberstufenverwaltung: Fachwahlen (Import-LuPO, SchuelerLeistungsdaten.dat)</text>
+<circle cx="52" cy="1741" r="9" fill="#ea580c" stroke="#fff" stroke-width="1.5"/><text x="52" y="1745" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="70" y="1745" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Oberstufenverwaltung → SchILD-NRW 2: Kurse/Kurszuordnung (Export Schild-NRW), vor der Statistik und nach Änderungen</text>
+<circle cx="52" cy="1763" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="52" y="1767" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="70" y="1767" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Oberstufenverwaltung ↔ LuPO: Um-/Abwahlen abgleichen (Export Fächer/Schüler/Leistungsdaten .dat, Import der Wahlen)</text>
+<circle cx="52" cy="1785" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="52" y="1789" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="70" y="1789" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → LuPO: Noten/Leistungsdaten für Hochrechnung, Laufbahnprüfung, Abiturberechnung</text>
+<circle cx="52" cy="1807" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="52" y="1811" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="70" y="1811" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Stundenplanverwaltung → Oberstufenverwaltung: Unterrichts-/Stundenplandaten als DIF-Export GPU001–GPU015 (Import UNTIS)</text>
+<circle cx="52" cy="1829" r="9" fill="#fff" stroke="#94a3b8" stroke-dasharray="3 2"/>
+<text x="52" y="1833" font-size="11" font-weight="700" fill="#94a3b8" text-anchor="middle">8</text>
+<text x="70" y="1833" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="start">entfällt: Oberstufenverwaltung hat laut Handbuch keinen Export nach Stundenplanverwaltung (nur Import)</text>
+<circle cx="52" cy="1851" r="9" fill="#2563eb" stroke="#fff" stroke-width="1.5"/><text x="52" y="1855" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="70" y="1855" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → Stundenplanverwaltung: Lehrer, Fächer, Klassen zu Schuljahresbeginn (Praxis, nicht im Handbuch)</text>
+<circle cx="52" cy="1873" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="52" y="1877" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="70" y="1877" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → ASDPC32: Statistikdateien SIM, LEHRER, UVD (+ ABI), Stichtag 15. Oktober; ASDPC32 liefert weiter an externe Stellen</text>
+<circle cx="52" cy="1895" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="52" y="1899" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<text x="70" y="1899" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Anmeldedaten, Einwohnermeldeamtsdaten, Fahrkostenerstattung → SchILD-NRW 2: laufend; Termin Hauptanmeldung im März</text>
+<circle cx="52" cy="1917" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="52" y="1921" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="70" y="1921" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 ↔ Ext. Notenmodul: Notendateien erstellen → Noten eintragen → in SchILD-NRW 2 importieren (4× im Jahr, je Quartal)</text>
+<circle cx="52" cy="1939" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="52" y="1943" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text x="70" y="1943" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Oberstufenverwaltung ↔ Notenmodul Oberstufenverwaltung: Noten > Notenaustausch (Kursdaten, Zeugnistexte) → Noten zurück importieren (4× im Jahr)</text>
+<circle cx="52" cy="1961" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="52" y="1965" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">14</text>
+<text x="70" y="1965" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → Lernplattformen/externer Vertretungsplan: Schülerdaten, E-Mails, Stundenplan, Klassen- und Kursbelegungen (laufender Push, Praxis)</text>
+<circle cx="52" cy="1983" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="52" y="1987" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">15</text>
+<text x="70" y="1987" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Stundenplanverwaltung → Lernplattformen/externer Vertretungsplan: Stundenplan und Vertretungsplan (laufender Push, Praxis)</text>
+<circle cx="52" cy="2005" r="10" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="52" y="2009" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">16</text>
+<text x="70" y="2009" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">LuPO → LuPO: Schülerwahlen (LuPO-Dateien raus an die Schüler, ausgefüllte Wahlen wieder rein)</text>
+<circle cx="52" cy="2027" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="52" y="2031" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">17</text>
+<text x="70" y="2031" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Stundenplanverwaltung → ASDPC32: Unterrichtsverteilung für die Schulstatistik im Oktober (Praxis)</text>
+<circle cx="52" cy="2049" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="52" y="2053" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">18</text>
+<text x="70" y="2053" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2 → Anmeldedaten/Fahrkostenerstattung: Meldung Fahrschüler (Rückmeldung)</text>
+<text x="980" y="1653" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Arbeitsschritte innerhalb eines Programms</text>
+<rect x="984" y="1667" width="16" height="16" transform="rotate(45 992 1675)" fill="#fff" stroke="#166534" stroke-width="2"/>
+<text x="992" y="1679" font-size="11" font-weight="700" fill="#166534" text-anchor="middle">A</text>
+<text x="1010" y="1679" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">LuPO: Beratung, Wahlbögen, Fachwahlen EF planen und prüfen</text>
+<rect x="984" y="1689" width="16" height="16" transform="rotate(45 992 1697)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="992" y="1701" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">B</text>
+<text x="1010" y="1701" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Oberstufenverwaltung: Kursangebot, Block-Einrichtung, Blockung, Kurslisten</text>
+<rect x="984" y="1711" width="16" height="16" transform="rotate(45 992 1719)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1723" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<text x="1010" y="1723" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2: Noten, Zeugnisse, Wechsel ins neue Halbjahr</text>
+<rect x="984" y="1733" width="16" height="16" transform="rotate(45 992 1741)" fill="#fff" stroke="#166534" stroke-width="2"/>
+<text x="992" y="1745" font-size="11" font-weight="700" fill="#166534" text-anchor="middle">D</text>
+<text x="1010" y="1745" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">LuPO: Wahl der Leistungs- und Grundkurse für Q1</text>
+<rect x="984" y="1755" width="16" height="16" transform="rotate(45 992 1763)" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+<text x="992" y="1767" font-size="11" font-weight="700" fill="#9a3412" text-anchor="middle">E</text>
+<text x="1010" y="1767" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Oberstufenverwaltung: Halbjahreswechsel (Daten ins neue Halbjahr übernehmen)</text>
+<rect x="984" y="1777" width="16" height="16" transform="rotate(45 992 1785)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1789" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">F</text>
+<text x="1010" y="1789" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2: Zulassung zur Abiturprüfung (ZAA1), Laufbahnbescheinigungen</text>
+<rect x="984" y="1799" width="16" height="16" transform="rotate(45 992 1807)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1811" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">G</text>
+<text x="1010" y="1811" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SchILD-NRW 2: Abiturprüfung, ZAA2, Abiturzeugnis</text>
+<line x1="40" y1="2087" x2="1560" y2="2087" stroke="#e2e8f0"/>
+<text x="40" y="2109" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Grundlage: Prozesse nach W. Ley, Handbuch SchILD-NRW – LuPO – Kurs42 (19. Aufl. 2018), auf G9 übertragen; Schnittstellen nach Haneke, Handbuch GOMSTH-Windows, Kap. 13.8 (Notenaustausch) und 26 (Import/Export).</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZTc1ODRkMi0zMmI1LTRjZmYtYTY2MS1lZWVjMjAzMDM0NmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPyTLlwCBIuRMZdYEOdCdq0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZmU0YjFmMC03NWFkLTQwYzUtOWExNi1mODk2MzhiYTUxMWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6NW677H7npuQRusVTsGjXAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggikDvvqpGOKGRJvtGdoS23xJe//rtqNCGNOZg+yySwrmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEo/CEoJ382/tJsuz9ytGEMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIONALRPBHBBAYC1PWxQXY/isNtp3WVP9HDxLqRAoCZ0yZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdhZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRlNzU4NGQyLTMyYjUtNGNmZi1hNjYxLWVlZWMyMDMwMzQ2Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZkZmI1YWU5LTMwNWQtNDVlMi04ZTBlLTg0ZTEyMDQ5OWQ2YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCKQO++qkY4oZEm+0Z2hLbfEl7/+u2o0IY05mD7LJLCuaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmRi7h8AICswbiG5J6bayPVbFn/04Criy5Hmi0OlQPMqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1MjI0TQ5VcobMy13JMTKdw0l5qqn7kAJtzanjZoacl90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQI5gG4ZjYLe1kBt70szoNDnZ9/B3nEGXHzEyT94YxRZAZPIPPgVLUIZ7cjHZ6sKyjBG4PYX3MaRQ6Z7zyQvlr1E=</c2pa:manifest></metadata></svg>

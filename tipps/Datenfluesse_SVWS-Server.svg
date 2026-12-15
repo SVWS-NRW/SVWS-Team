@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1600" width="1600" height="1600" style="font-family:'Segoe UI',Arial,Helvetica,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="m-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="m-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="m-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="m-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="m-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker>
+<marker id="m-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker>
+<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#475569" stop-opacity="0.15"/></linearGradient>
+<linearGradient id="fadeV" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#475569" stop-opacity="0.15"/></linearGradient>
+</defs>
+<rect width="1600" height="1600" fill="#ffffff"/>
+<text x="40" y="42" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start">Oberstufenverwaltung NRW mit SVWS-Server: Datenflüsse</text>
+<text x="40" y="78" font-size="16" font-weight="600" fill="#334155" text-anchor="start">Programme und Datenflüsse</text>
+<rect x="520" y="180" width="560" height="250" rx="16" fill="#eef2ff" stroke="#3730a3" stroke-width="3"/>
+<text x="800" y="214" font-size="28" font-weight="700" fill="#3730a3" text-anchor="middle">SVWS-Server</text>
+<text x="800" y="236" font-size="13" font-weight="400" fill="#3730a3" text-anchor="middle">SVWS-Client (Schild3) · eine gemeinsame Datenbank</text>
+<rect x="540" y="250" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="667.5" y="272" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Schülerverwaltung</text>
+<text x="667.5" y="290" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. SchILD-NRW</text>
+<rect x="805" y="250" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="932.5" y="272" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Laufbahnplanung</text>
+<text x="932.5" y="290" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. LuPO</text>
+<rect x="540" y="308" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="667.5" y="330" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Kursplanung, Blockung</text>
+<text x="667.5" y="348" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. GOMSTH / Kurs42</text>
+<rect x="805" y="308" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="932.5" y="330" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Noten, Zeugnisse, Abitur</text>
+<text x="932.5" y="348" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. GOMSTH / SchILD</text>
+<rect x="540" y="366" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="667.5" y="388" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Amtliche Statistik</text>
+<text x="667.5" y="406" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. ASDPC32</text>
+<rect x="805" y="366" width="255" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+<text x="932.5" y="388" font-size="14" font-weight="700" fill="#312e81" text-anchor="middle">Hochrechnung, Abiturberechnung</text>
+<text x="932.5" y="406" font-size="11" font-weight="400" fill="#6366f1" text-anchor="middle">ehem. LuPO</text>
+<rect x="690" y="92" width="220" height="46" rx="23" fill="#fce7f3" stroke="#be185d" stroke-width="2.5"/>
+<text x="800" y="121" font-size="18" font-weight="700" fill="#be185d" text-anchor="middle">Anmeldedaten</text>
+<path d="M800,138 V176" fill="none" stroke="#db2777" stroke-width="2.6" marker-end="url(#m-pink)"/>
+<circle cx="780" cy="157" r="10" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="780" y="161" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="925" y="110" font-size="13" font-weight="400" fill="#be185d" text-anchor="start">laufend, ohne feste Frist</text>
+<text x="925" y="127" font-size="13" font-weight="700" fill="#be185d" text-anchor="start">Termin: Hauptanmeldung im März</text>
+<path d="M520,275 H380 V355 H516" fill="none" stroke="#16a34a" stroke-width="2.6" marker-end="url(#m-green)"/>
+<path d="M452,269 L440,275 L452,281 z" fill="#16a34a"/>
+<text x="366" y="300" font-size="18" font-weight="700" fill="#166534" text-anchor="end">WebLuPO</text>
+<text x="366" y="320" font-size="14" font-weight="600" fill="#16a34a" text-anchor="end">Schülerwahlen</text>
+<text x="366" y="338" font-size="12" font-weight="400" fill="#16a34a" text-anchor="end">(Datei raus, Wahlen rein)</text>
+<circle cx="380" cy="315" r="10" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="380" y="319" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="450" y="267" font-size="11" font-weight="400" fill="#16a34a" text-anchor="middle">raus</text>
+<text x="450" y="372" font-size="11" font-weight="400" fill="#16a34a" text-anchor="middle">rein</text>
+<rect x="100" y="500" width="320" height="90" rx="12" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2.5"/>
+<text x="260.0" y="541.0" font-size="20" font-weight="700" fill="#6b21a8" text-anchor="middle">Web-Notenmanager</text>
+<text x="260.0" y="565.0" font-size="13" font-weight="400" fill="#6b21a8" text-anchor="middle">WeNoM · Noteneingabe der Lehrkräfte</text>
+<path d="M600,430 V545 H424" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<path d="M420,570 H640 V434" fill="none" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m-purple)"/>
+<text x="510" y="537" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">Kurse, Schüler, Lehrkräfte</text>
+<circle cx="600" cy="480" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="600" y="484" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="530" y="588" font-size="13" font-weight="400" fill="#7c3aed" text-anchor="middle">Noten (je Quartal)</text>
+<circle cx="640" cy="500" r="10" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="640" y="504" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="1180" y="500" width="320" height="90" rx="12" fill="#ccfbf1" stroke="#115e59" stroke-width="2.5"/>
+<text x="1340.0" y="541.0" font-size="20" font-weight="700" fill="#115e59" text-anchor="middle">Untis</text>
+<text x="1340.0" y="565.0" font-size="13" font-weight="400" fill="#115e59" text-anchor="middle">Stundenplan, Vertretungsplan</text>
+<path d="M1000,430 V545 H1176" fill="none" stroke="#0d9488" stroke-width="2.6" marker-end="url(#m-teal)"/>
+<text x="1012" y="470" font-size="13" font-weight="400" fill="#0d9488" text-anchor="start">Lehrer, Fächer, Klassen,</text>
+<text x="1012" y="486" font-size="13" font-weight="400" fill="#0d9488" text-anchor="start">Kurse, Blockung (Export)</text>
+<circle cx="1000" cy="512" r="10" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1000" y="516" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="1240" y="180" width="260" height="90" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<text x="1370.0" y="221.0" font-size="19" font-weight="700" fill="#0369a1" text-anchor="middle">Lernplattformen</text>
+<text x="1370.0" y="245.0" font-size="13" font-weight="400" fill="#0369a1" text-anchor="middle">WebUntis</text>
+<path d="M1080,225 H1236" fill="none" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-sky)"/>
+<text x="1158" y="246" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">Schülerdaten, E-Mails,</text>
+<text x="1158" y="262" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">Stundenplan, Klassen-</text>
+<text x="1158" y="278" font-size="13" font-weight="400" fill="#0284c7" text-anchor="middle">und Kursbelegungen</text>
+<circle cx="1100" cy="225" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="1100" y="229" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<path d="M1370,500 V274" fill="none" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-sky)"/>
+<text x="1382" y="378" font-size="13" font-weight="400" fill="#0284c7" text-anchor="start">Stundenplan,</text>
+<text x="1382" y="394" font-size="13" font-weight="400" fill="#0284c7" text-anchor="start">Vertretungsplan</text>
+<circle cx="1370" cy="430" r="10" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="1370" y="434" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<line x1="1080" y1="395" x2="1180" y2="395" stroke="#475569" stroke-width="3" stroke-opacity="1"/>
+<line x1="1180" y1="395" x2="1210" y2="395" stroke="#475569" stroke-width="3" stroke-opacity="0.6"/>
+<line x1="1210" y1="395" x2="1235" y2="395" stroke="#475569" stroke-width="3" stroke-opacity="0.35"/>
+<line x1="1235" y1="395" x2="1252" y2="395" stroke="#475569" stroke-width="3" stroke-opacity="0.18"/>
+<path d="M1250,388 L1264,395 L1250,402 z" fill="#475569" fill-opacity="0.15"/>
+<text x="1165" y="386" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">Statistiklieferung</text>
+<text x="1165" y="414" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">Stichtag 15.10.</text>
+<circle cx="1100" cy="395" r="10" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="1100" y="399" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="40" y1="640" x2="80" y2="640" stroke="#2563eb" stroke-width="3"/>
+<text x="90" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Schülerdaten</text>
+<line x1="208.0" y1="640" x2="248.0" y2="640" stroke="#16a34a" stroke-width="3"/>
+<text x="258.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Fachwahlen</text>
+<line x1="362.0" y1="640" x2="402.0" y2="640" stroke="#7c3aed" stroke-width="3"/>
+<text x="412.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Noten</text>
+<line x1="481.0" y1="640" x2="521.0" y2="640" stroke="#0d9488" stroke-width="3"/>
+<text x="531.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Stundenplan / Kurse</text>
+<line x1="698.0" y1="640" x2="738.0" y2="640" stroke="#475569" stroke-width="3"/>
+<text x="748.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Statistik</text>
+<line x1="845.0" y1="640" x2="885.0" y2="640" stroke="#db2777" stroke-width="3"/>
+<text x="895.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Anmeldung</text>
+<line x1="992.0" y1="640" x2="1032.0" y2="640" stroke="#0284c7" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="1042.0" y="645" font-size="13" font-weight="400" fill="#334155" text-anchor="start">gestrichelt: laufender Push an Lernplattformen</text>
+<line x1="40" y1="665" x2="1560" y2="665" stroke="#cbd5e1"/>
+<text x="40" y="697" font-size="16" font-weight="600" fill="#334155" text-anchor="start">Zeitlicher Ablauf: Fachwahl in Jg. 10 bis Abitur (G9)</text>
+<rect x="210" y="712" width="1355" height="58" fill="#f8fafc"/>
+<rect x="40" y="720" width="160" height="42" rx="21.0" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="120" y="747.0" font-size="14" font-weight="700" fill="#be185d" text-anchor="middle">Anmeldedaten</text>
+<rect x="210" y="770" width="1355" height="58" fill="#ffffff"/>
+<rect x="40" y="778" width="160" height="42" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="120" y="805.0" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">Statistik</text>
+<line x1="210" y1="799.0" x2="1565" y2="799.0" stroke="#e2e8f0"/>
+<rect x="210" y="828" width="1355" height="100" fill="#f8fafc"/>
+<rect x="40" y="836" width="160" height="84" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+<text x="120" y="884.0" font-size="17" font-weight="700" fill="#3730a3" text-anchor="middle">SVWS-Server</text>
+<line x1="210" y1="878.0" x2="1565" y2="878.0" stroke="#e2e8f0"/>
+<rect x="210" y="928" width="1355" height="76" fill="#ffffff"/>
+<rect x="40" y="936" width="160" height="60" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="120" y="972.0" font-size="17" font-weight="700" fill="#166534" text-anchor="middle">WebLuPO</text>
+<line x1="210" y1="966.0" x2="1565" y2="966.0" stroke="#e2e8f0"/>
+<rect x="210" y="1004" width="1355" height="76" fill="#f8fafc"/>
+<rect x="40" y="1012" width="160" height="60" rx="10" fill="#f3e8ff" stroke="#6b21a8" stroke-width="2"/>
+<text x="120" y="1048.0" font-size="17" font-weight="700" fill="#6b21a8" text-anchor="middle">WeNoM</text>
+<line x1="210" y1="1042.0" x2="1565" y2="1042.0" stroke="#e2e8f0"/>
+<rect x="210" y="1080" width="1355" height="76" fill="#ffffff"/>
+<rect x="40" y="1088" width="160" height="60" rx="10" fill="#ccfbf1" stroke="#115e59" stroke-width="2"/>
+<text x="120" y="1124.0" font-size="17" font-weight="700" fill="#115e59" text-anchor="middle">Untis</text>
+<line x1="210" y1="1118.0" x2="1565" y2="1118.0" stroke="#e2e8f0"/>
+<rect x="210" y="1156" width="1355" height="58" fill="#f8fafc"/>
+<rect x="40" y="1164" width="160" height="42" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="120" y="1191.0" font-size="14" font-weight="700" fill="#0369a1" text-anchor="middle">Lernplattf. / WebUntis</text>
+<rect x="222" y="732.0" width="1334" height="18" rx="9" fill="#fce7f3" stroke="#f9a8d4" stroke-dasharray="5 4"/>
+<text x="890" y="746.0" font-size="12" font-weight="400" fill="#be185d" text-anchor="middle">Anmeldungen laufend möglich (Neuaufnahmen, Seiteneinsteiger, Wechsel)</text>
+<rect x="222" y="1176.0" width="1334" height="18" rx="9" fill="#e0f2fe" stroke="#7dd3fc" stroke-dasharray="5 4"/>
+<text x="890" y="1190.0" font-size="12" font-weight="400" fill="#0369a1" text-anchor="middle">laufender Push: Schülerdaten/Belegungen aus SVWS ⑤, Stunden-/Vertretungsplan aus Untis ④</text>
+<line x1="220" y1="712" x2="220" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="370.0" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Jg. 10.2</text>
+<text x="370.0" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="520" y1="712" x2="520" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="606.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">EF.1</text>
+<text x="606.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="693" y1="712" x2="693" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="779.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">EF.2</text>
+<text x="779.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="866" y1="712" x2="866" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="952.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q1.1</text>
+<text x="952.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="1039" y1="712" x2="1039" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1125.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q1.2</text>
+<text x="1125.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jul</text>
+<line x1="1212" y1="712" x2="1212" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1298.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q2.1</text>
+<text x="1298.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Aug–Jan</text>
+<line x1="1385" y1="712" x2="1385" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="1471.5" y="1263" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Q2.2</text>
+<text x="1471.5" y="1281" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">Feb–Jun</text>
+<line x1="1558" y1="712" x2="1558" y2="1245" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<line x1="215" y1="1239" x2="1575" y2="1239" stroke="#0f172a" stroke-width="2.5" marker-end="url(#m-gray)"/>
+<line x1="220" y1="1231" x2="220" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="520" y1="1231" x2="520" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="693" y1="1231" x2="693" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="866" y1="1231" x2="866" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="1039" y1="1231" x2="1039" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="1212" y1="1231" x2="1212" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="1385" y1="1231" x2="1385" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<line x1="1558" y1="1231" x2="1558" y2="1247" stroke="#0f172a" stroke-width="2"/>
+<path d="M226,1293 V1299 H514 V1293" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="370.0" y="1317" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Jahrgang 10</text>
+<path d="M526,1293 V1299 H860 V1293" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="693.0" y="1317" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">EF (Jg. 11)</text>
+<path d="M872,1293 V1299 H1206 V1293" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1039.0" y="1317" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Q1 (Jg. 12)</text>
+<path d="M1218,1293 V1299 H1552 V1293" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1385.0" y="1317" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Q2 (Jg. 13)</text>
+<line x1="1530" y1="1239" x2="1530" y2="1215" stroke="#dc2626" stroke-width="2"/><path d="M1530,1215 L1552,1221 L1530,1227 z" fill="#dc2626"/>
+<text x="1525" y="1225" font-size="13" font-weight="700" fill="#dc2626" text-anchor="end">Abitur</text>
+<line x1="315" y1="892.0" x2="315" y2="962.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="315" cy="927.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="315" y="931.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<line x1="605" y1="892.0" x2="605" y2="962.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="605" cy="927.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="605" y="931.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<line x1="755" y1="892.0" x2="755" y2="962.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="755" cy="927.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="755" y="931.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<line x1="1090" y1="892.0" x2="1090" y2="962.0" stroke="#16a34a" stroke-width="2.4" marker-start="url(#m-green)" marker-end="url(#m-green)"/>
+<circle cx="1090" cy="927.0" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="1090" y="931.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<line x1="390" y1="892.0" x2="390" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="390" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="390" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="455" y1="892.0" x2="455" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="455" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="455" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="628" y1="892.0" x2="628" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="628" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="628" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="664" y1="892.0" x2="664" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="664" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="664" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="780" y1="892.0" x2="780" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="780" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="780" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="830" y1="892.0" x2="830" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="830" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="830" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="958" y1="892.0" x2="958" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="958" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="958" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="988" y1="892.0" x2="988" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="988" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="988" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="1110" y1="892.0" x2="1110" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1110" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1110" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="1160" y1="892.0" x2="1160" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1160" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1160" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="1305" y1="892.0" x2="1305" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1305" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1305" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="1345" y1="892.0" x2="1345" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1345" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1345" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="1440" y1="892.0" x2="1440" y2="1038.0" stroke="#7c3aed" stroke-width="2.4" marker-start="url(#m-purple)" marker-end="url(#m-purple)"/>
+<circle cx="1440" cy="1010.0" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="1440" y="1014.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<line x1="490" y1="888.0" x2="490" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="490" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="490" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="722" y1="888.0" x2="722" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="722" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="722" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="846" y1="888.0" x2="846" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="846" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="846" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="1068" y1="888.0" x2="1068" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="1068" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1068" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="1260" y1="888.0" x2="1260" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="1260" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1260" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="1415" y1="888.0" x2="1415" y2="1115.0" stroke="#0d9488" stroke-width="2.4" marker-end="url(#m-teal)"/>
+<circle cx="1415" cy="878.0" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="1415" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<line x1="592" y1="868.0" x2="592" y2="823.45" stroke="#475569" stroke-width="2.6" stroke-opacity="1"/>
+<line x1="592" y1="823.45" x2="592" y2="807.25" stroke="#475569" stroke-width="2.6" stroke-opacity="0.6"/>
+<line x1="592" y1="807.25" x2="592" y2="795.1" stroke="#475569" stroke-width="2.6" stroke-opacity="0.35"/>
+<line x1="592" y1="795.1" x2="592" y2="787.0" stroke="#475569" stroke-width="2.6" stroke-opacity="0.18"/>
+<path d="M586,787.0 L592,775.0 L598,787.0 z" fill="#475569" fill-opacity="0.15"/>
+<circle cx="592" cy="878.0" r="9" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="592" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="601" y="801.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">15.10.</text>
+<line x1="935" y1="868.0" x2="935" y2="823.45" stroke="#475569" stroke-width="2.6" stroke-opacity="1"/>
+<line x1="935" y1="823.45" x2="935" y2="807.25" stroke="#475569" stroke-width="2.6" stroke-opacity="0.6"/>
+<line x1="935" y1="807.25" x2="935" y2="795.1" stroke="#475569" stroke-width="2.6" stroke-opacity="0.35"/>
+<line x1="935" y1="795.1" x2="935" y2="787.0" stroke="#475569" stroke-width="2.6" stroke-opacity="0.18"/>
+<path d="M929,787.0 L935,775.0 L941,787.0 z" fill="#475569" fill-opacity="0.15"/>
+<circle cx="935" cy="878.0" r="9" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="935" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="944" y="801.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">15.10.</text>
+<line x1="1284" y1="868.0" x2="1284" y2="823.45" stroke="#475569" stroke-width="2.6" stroke-opacity="1"/>
+<line x1="1284" y1="823.45" x2="1284" y2="807.25" stroke="#475569" stroke-width="2.6" stroke-opacity="0.6"/>
+<line x1="1284" y1="807.25" x2="1284" y2="795.1" stroke="#475569" stroke-width="2.6" stroke-opacity="0.35"/>
+<line x1="1284" y1="795.1" x2="1284" y2="787.0" stroke="#475569" stroke-width="2.6" stroke-opacity="0.18"/>
+<path d="M1278,787.0 L1284,775.0 L1290,787.0 z" fill="#475569" fill-opacity="0.15"/>
+<circle cx="1284" cy="878.0" r="9" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="1284" y="882.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1293" y="801.0" font-size="11" font-weight="700" fill="#475569" text-anchor="start">15.10.</text>
+<line x1="270" y1="751.0" x2="270" y2="875.0" stroke="#db2777" stroke-width="2.4" marker-end="url(#m-pink)"/>
+<circle cx="270" cy="741.0" r="9" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="270" y="745.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="282" y="727.0" font-size="11" font-weight="700" fill="#db2777" text-anchor="start">Hauptanmeldung März</text>
+<rect x="284" y="870.0" width="16" height="16" transform="rotate(45 292 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="292" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">A</text>
+<rect x="422" y="870.0" width="16" height="16" transform="rotate(45 430 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="430" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">B</text>
+<rect x="672" y="870.0" width="16" height="16" transform="rotate(45 680 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="680" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="692" y="870.0" width="16" height="16" transform="rotate(45 700 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="700" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">E</text>
+<rect x="804" y="870.0" width="16" height="16" transform="rotate(45 812 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="812" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">B</text>
+<rect x="864" y="870.0" width="16" height="16" transform="rotate(45 872 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="872" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1002" y="870.0" width="16" height="16" transform="rotate(45 1010 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1010" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1038" y="870.0" width="16" height="16" transform="rotate(45 1046 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1046" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">E</text>
+<rect x="1177" y="870.0" width="16" height="16" transform="rotate(45 1185 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1185" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1228" y="870.0" width="16" height="16" transform="rotate(45 1236 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1236" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">E</text>
+<rect x="1352" y="870.0" width="16" height="16" transform="rotate(45 1360 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1360" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<rect x="1384" y="870.0" width="16" height="16" transform="rotate(45 1392 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1392" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">E</text>
+<rect x="1452" y="870.0" width="16" height="16" transform="rotate(45 1460 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1460" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">F</text>
+<rect x="1522" y="870.0" width="16" height="16" transform="rotate(45 1530 878.0)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="1530" y="882.0" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">G</text>
+<text x="40" y="1359" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Datenflüsse</text>
+<circle cx="52" cy="1381" r="9" fill="#16a34a" stroke="#fff" stroke-width="1.5"/><text x="52" y="1385" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="70" y="1385" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SVWS-Server ↔ WebLuPO: Wahldatei raus, Schülerwahlen zurück (Wahl EF, EF.2, Q1, Umwahlen)</text>
+<circle cx="52" cy="1403" r="9" fill="#7c3aed" stroke="#fff" stroke-width="1.5"/><text x="52" y="1407" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="70" y="1407" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SVWS-Server ↔ WeNoM: Kurse/Schüler/Lehrkräfte hin, Noten zurück (4× im Jahr, je Quartal)</text>
+<circle cx="52" cy="1425" r="9" fill="#0d9488" stroke="#fff" stroke-width="1.5"/><text x="52" y="1429" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="70" y="1429" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SVWS-Server → Untis: Lehrer, Fächer, Klassen, Kurse/Blockung (Export, je Halbjahr)</text>
+<circle cx="52" cy="1447" r="9" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="52" y="1451" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="70" y="1451" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Untis → Lernplattformen/WebUntis: Stundenplan und Vertretungsplan (laufender Push)</text>
+<circle cx="52" cy="1469" r="9" fill="#0284c7" stroke="#fff" stroke-width="1.5"/><text x="52" y="1473" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="70" y="1473" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">SVWS-Server → Lernplattformen/WebUntis: Schülerdaten, E-Mails, Stundenplan, Klassen-/Kursbelegungen (laufend)</text>
+<circle cx="52" cy="1491" r="9" fill="#475569" stroke="#fff" stroke-width="1.5"/><text x="52" y="1495" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="70" y="1495" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Statistiklieferung zum Stichtag 15.10. (Statistik ist im SVWS-Server integriert)</text>
+<circle cx="52" cy="1513" r="9" fill="#db2777" stroke="#fff" stroke-width="1.5"/><text x="52" y="1517" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="70" y="1517" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Anmeldedaten → SVWS-Server: laufend; Termin Hauptanmeldung im März</text>
+<text x="980" y="1359" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Arbeitsschritte im SVWS-Server</text>
+<rect x="984" y="1373" width="16" height="16" transform="rotate(45 992 1381)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1385" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">A</text>
+<text x="1010" y="1385" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Laufbahnplanung: Beratung, Wahlangebot für WebLuPO erstellen</text>
+<rect x="984" y="1395" width="16" height="16" transform="rotate(45 992 1403)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1407" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">B</text>
+<text x="1010" y="1407" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Kursplanung: Blockung erstellen, Kurslisten</text>
+<rect x="984" y="1417" width="16" height="16" transform="rotate(45 992 1425)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1429" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">C</text>
+<text x="1010" y="1429" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Noten, Zeugnisse, Hochrechnung, Wechsel ins neue Halbjahr</text>
+<rect x="984" y="1439" width="16" height="16" transform="rotate(45 992 1447)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1451" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">E</text>
+<text x="1010" y="1451" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Blockung ins neue Halbjahr übernehmen</text>
+<rect x="984" y="1461" width="16" height="16" transform="rotate(45 992 1469)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1473" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">F</text>
+<text x="1010" y="1473" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Zulassung zur Abiturprüfung (ZAA1), Laufbahnbescheinigungen</text>
+<rect x="984" y="1483" width="16" height="16" transform="rotate(45 992 1491)" fill="#fff" stroke="#3730a3" stroke-width="2"/>
+<text x="992" y="1495" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">G</text>
+<text x="1010" y="1495" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Abiturprüfung, ZAA2, Abiturzeugnis, Abiturstatistik</text>
+<text x="980" y="1527" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Entfallen gegenüber SchILD/LuPO/GOMSTH: alle Synchronisationen zwischen</text>
+<text x="980" y="1543" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Schülerverwaltung, LuPO, Blockung und Statistik sowie das GOMSTH-Notenmodul.</text>
+<line x1="40" y1="1555" x2="1560" y2="1555" stroke="#e2e8f0"/>
+<text x="40" y="1577" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Grundlage: Prozesse nach W. Ley, Handbuch SchILD-NRW – LuPO – Kurs42 (19. Aufl. 2018), auf G9 übertragen; SVWS-Server siehe doku.svws-nrw.de.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3YWRkY2MxYS0wZjc3LTQxMjgtODliZS0wNzE5MjY4YWE3MmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIp6h23M6ZVjawA6K6I2EKwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5N2IxODRlZC03OWRlLTRlNWMtYmU5MS05ZTJkZDU0OGUxZDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoOvSb2plQ+jEuZGrktczHGgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXXA2ypi+PqaRfMYP7dCGFJk1OAV0vCDgGdkrEct8UBCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFIhz+7N5bd8+7eF/aQ++DQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIsZnyE4+opT28luglA2Xeq423L5RJ2hU28w9G5eBkW1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZcWZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdhZGRjYzFhLTBmNzctNDEyOC04OWJlLTA3MTkyNjhhYTcyYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFmMWI5ODYwLTNmOTMtNGM4ZC1hMzYwLTllNzE4OTE2NDQ3YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBdcDbKmL4+ppF8xg/t0IYUmTU4BXS8IOAZ2SsRy3xQEKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSrnaABYq+wZPR7dZ3GlfE9uJfjGFhdpjJuVnN2Uu1r6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWPI84ntmH2L8uGW4ev11thvgxbGT3ei64p6Khzp0AvN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHtpV3AL72Tp2VCox/OCJuqwdXq3e7aXQ23YTe5a++9e6Y/+CBKPOH22tI4rllwNDLVMx2yCLeraZpW9k23ES3I=</c2pa:manifest></metadata></svg>
