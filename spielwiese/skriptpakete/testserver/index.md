@@ -24,7 +24,7 @@ Diese Sammlung enthält Bash-Skripte, mit denen sich Test- und Schulungsserver r
 Um einen All-in-one-Schulungsserver im aktuellen Release zu erstellen, bitte folgende Befehle als root auf einem frisch installierten Debian ausführen:
 
 ```bash
-wget https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh
+wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
 bash download_all_scripts.sh
 cd Testserverskripte
 bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
@@ -68,7 +68,7 @@ bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 
 ### download_all_scripts.sh
 
-Das Skript liegt im Hauptverzeichnis des Repositorys. Es lädt über die GitHub-API (Branch `main`) die Ordner des Repositorys **vollständig** in gleichnamige Unterordner des aktuellen Verzeichnisses herunter:
+Das Skript liegt im Repository [SVWS-NRW/SVWS-Team](https://github.com/SVWS-NRW/SVWS-Team) unter `public/downloads/skripte/`. Es lädt über die GitHub-API (Branch `master`) die Skriptordner **vollständig** in gleichnamige Unterordner des aktuellen Verzeichnisses herunter:
 
 | Ordner | Inhalt |
 |-|-|
@@ -81,14 +81,14 @@ Unterordner werden mitgeladen, vorhandene Dateien überschrieben und alle `.sh`-
 **Beispiel:**
 
 ```bash
-wget https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh
+wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
 bash download_all_scripts.sh
 cd Testserverskripte
 ```
 
 > **Tipp:** Die All-in-one-Skripte erwarten die übrigen Skripte im selben Ordner. Am einfachsten lädt man daher immer die ganze Sammlung herunter.
 
-**Download** -> [download_all_scripts.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh)
+**Download** -> [download_all_scripts.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh)
 
 ---
 
@@ -213,7 +213,7 @@ bash install_all_in_one.sh -v 1.5.1 -sm -p Schulung2026 -sv 3.6.1
 
 Am Ende zeigt das Skript eine Zusammenfassung aller Adressen und Zugangsdaten an.
 
-**Download** -> [install_all_in_one.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_all_in_one.sh)
+**Download** -> [install_all_in_one.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_all_in_one.sh)
 
 ### update_all_in_one.sh
 
@@ -244,7 +244,7 @@ bash update_all_in_one.sh -v 1.5.2          # Testserver
 bash update_all_in_one.sh -v 1.5.2 -sm      # Schulungsserver
 ```
 
-**Download** -> [update_all_in_one.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_all_in_one.sh)
+**Download** -> [update_all_in_one.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_all_in_one.sh)
 
 ### install_all_in_one_fromScratch.sh
 
@@ -275,7 +275,7 @@ bash install_all_in_one_fromScratch.sh -p svwsadmin
 bash install_all_in_one_fromScratch.sh -b dev -m dev -d testserver.meineschule.de -a Testzugang
 ```
 
-**Download** -> [install_all_in_one_fromScratch.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_all_in_one_fromScratch.sh)
+**Download** -> [install_all_in_one_fromScratch.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_all_in_one_fromScratch.sh)
 
 ### update_all_in_one_fromScratch.sh
 
@@ -309,7 +309,7 @@ bash update_all_in_one_fromScratch.sh
 
 Das Skript ist dafür vorbereitet: Es setzt einen vollständigen `PATH` (cron kennt nur `/usr/bin:/bin`), lässt `apt`/`dpkg` ohne Rückfragen laufen und behält dabei geänderte Konfigurationsdateien, und es startet nicht, solange ein anderer Lauf noch aktiv ist. `>/dev/null 2>&1` verhindert die tägliche Mail von cron; das Protokoll steht ohnehin im Ordner `log/`. Dasselbe gilt für `update_all_in_one.sh`.
 
-**Download** -> [update_all_in_one_fromScratch.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_all_in_one_fromScratch.sh)
+**Download** -> [update_all_in_one_fromScratch.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_all_in_one_fromScratch.sh)
 
 ### update_index_IPs.sh
 
@@ -338,7 +338,7 @@ bash update_index_IPs.sh -i 192.168.11.70
 
 > **Hinweis:** Das WeNoM-Zertifikat enthält die alte IP-Adresse. Das Skript zeigt am Ende den passenden Aufruf von `generate_new_wenom_cert.sh -d <neue IP>` an.
 
-**Download** -> [update_index_IPs.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_index_IPs.sh)
+**Download** -> [update_index_IPs.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_index_IPs.sh)
 
 ---
 
@@ -372,7 +372,7 @@ bash install_svws_testserver.sh -v 1.5.1 -p svwsadmin
 
 Der SVWS-Server ist danach unter `https://<Server-IP>:8443` erreichbar.
 
-**Download** -> [install_svws_testserver.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_svws_testserver.sh)
+**Download** -> [install_svws_testserver.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_svws_testserver.sh)
 
 ### install_svws_testserver_fromScratch.sh
 
@@ -406,7 +406,7 @@ bash install_svws_testserver_fromScratch.sh -m stable -b master -p svwsadmin -t 
 
 Der Dienst lässt sich mit `systemctl status svws` prüfen.
 
-**Download** -> [install_svws_testserver_fromScratch.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_svws_testserver_fromScratch.sh)
+**Download** -> [install_svws_testserver_fromScratch.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_svws_testserver_fromScratch.sh)
 
 ### update_testserver_fromScratch.sh
 
@@ -420,7 +420,7 @@ Das Skript hat außer `-h` keine Parameter und eignet sich z. B. für einen näc
 bash update_testserver_fromScratch.sh
 ```
 
-**Download** -> [update_testserver_fromScratch.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_testserver_fromScratch.sh)
+**Download** -> [update_testserver_fromScratch.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_testserver_fromScratch.sh)
 
 ### install_tools.sh
 
@@ -444,7 +444,7 @@ bash install_tools.sh -v 1.5.1
 
 Die SVWS-Tools sind danach unter `https://<Server-IP>:8443/app/start` erreichbar.
 
-**Download** -> [install_tools.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_tools.sh)
+**Download** -> [install_tools.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_tools.sh)
 
 ---
 
@@ -473,7 +473,7 @@ Installiert Apache2 mit PHP 8.4 und richtet den WeNoM unter `/var/www/html/wenom
 bash install_wenom_testserver.sh -v 1.5.1 -d wenom.meineschule.de
 ```
 
-**Download** -> [install_wenom_testserver.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_wenom_testserver.sh)
+**Download** -> [install_wenom_testserver.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_wenom_testserver.sh)
 
 ### update_wenom_testserver.sh
 
@@ -500,7 +500,7 @@ bash update_wenom_testserver.sh -v 1.5.1 -y -c -d wenom.meineschule.de
 bash update_wenom_testserver.sh -c -d wenom.meineschule.de   # nur Zertifikat, WeNoM-Daten bleiben erhalten
 ```
 
-**Download** -> [update_wenom_testserver.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_wenom_testserver.sh)
+**Download** -> [update_wenom_testserver.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_wenom_testserver.sh)
 
 ### generate_new_wenom_cert.sh
 
@@ -532,7 +532,7 @@ bash generate_new_wenom_cert.sh -d wenom.meineschule.de
 
 > **Hinweis:** Dasselbe erledigt `update_wenom_testserver.sh -c -d <Domain>`. `generate_new_wenom_cert.sh` ist die eigenständige Variante mit Prüfung der Apache-Konfiguration und Rückfall auf das alte Zertifikat.
 
-**Download** -> [generate_new_wenom_cert.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/generate_new_wenom_cert.sh)
+**Download** -> [generate_new_wenom_cert.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/generate_new_wenom_cert.sh)
 
 ### wenom_to_multiwenom.sh
 
@@ -563,7 +563,7 @@ bash wenom_to_multiwenom.sh -n 15 -url meineschule.de
 
 Erzeugt `wenom1.meineschule.de` bis `wenom15.meineschule.de`.
 
-**Download** -> [wenom_to_multiwenom.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/wenom_to_multiwenom.sh)
+**Download** -> [wenom_to_multiwenom.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/wenom_to_multiwenom.sh)
 
 ### install_weblupo_testserver.sh
 
@@ -583,7 +583,7 @@ Ist Port 80 bereits durch einen anderen Dienst belegt, bricht das Skript mit ein
 bash install_weblupo_testserver.sh -v 1.5.1
 ```
 
-**Download** -> [install_weblupo_testserver.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/install_weblupo_testserver.sh)
+**Download** -> [install_weblupo_testserver.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_weblupo_testserver.sh)
 
 ### update_weblupo_testserver.sh
 
@@ -603,7 +603,7 @@ Die alte Installation wird erst nach einem erfolgreichen Download ersetzt. Schl�
 bash update_weblupo_testserver.sh -v 1.5.1
 ```
 
-**Download** -> [update_weblupo_testserver.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/update_weblupo_testserver.sh)
+**Download** -> [update_weblupo_testserver.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/update_weblupo_testserver.sh)
 
 ---
 
@@ -637,10 +637,10 @@ Vor dem Import prüft das Skript, ob es den Schema-Benutzer in MariaDB schon gib
 bash create_svws_testdbs.sh -u svwsadmin -p geheim
 
 # eine einzelne Datenbank importieren
-bash create_svws_testdbs.sh -d https://github.com/SVWS-NRW/SVWS-TestMDBs/raw/refs/heads/main/Testserverskripte/Grundschule/Grundschule_JB-2025.sqlite
+bash create_svws_testdbs.sh -d https://github.com/SVWS-NRW/SVWS-TestMDBs/raw/refs/heads/main/Grundschule/Grundschule_JB-2025.sqlite
 ```
 
-**Download** -> [create_svws_testdbs.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/create_svws_testdbs.sh)
+**Download** -> [create_svws_testdbs.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/create_svws_testdbs.sh)
 
 ### clone_db.sh
 
@@ -673,7 +673,7 @@ Voraussetzungen:
 bash clone_db.sh -d svwsdb -n 15 -p svwsadmin
 ```
 
-**Download** -> [clone_db.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/clone_db.sh)
+**Download** -> [clone_db.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/clone_db.sh)
 
 ### delete_all_svws_dbs.sh
 
@@ -695,7 +695,7 @@ Liegt neben dem Skript eine `.env`-Datei, werden die Werte daraus übernommen (z
 bash delete_all_svws_dbs.sh -p svwsadmin
 ```
 
-**Download** -> [delete_all_svws_dbs.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/delete_all_svws_dbs.sh)
+**Download** -> [delete_all_svws_dbs.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/delete_all_svws_dbs.sh)
 
 ### delete_mariadb_user.sh
 
@@ -722,7 +722,7 @@ bash delete_mariadb_user.sh
 bash delete_mariadb_user.sh -u svwsadmin -p geheim -Y
 ```
 
-**Download** -> [delete_mariadb_user.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/delete_mariadb_user.sh)
+**Download** -> [delete_mariadb_user.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/delete_mariadb_user.sh)
 
 ### generate_svws_userpasswords.sh
 
@@ -763,7 +763,7 @@ bash generate_svws_userpasswords.sh -a -o Kennwoerter                # alle Date
 bash generate_svws_userpasswords.sh -a -ap AdminKennwort -up Schulung2026   # alle Benutzer aller Datenbanken gleich
 ```
 
-**Download** -> [generate_svws_userpasswords.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/Testserverskripte/generate_svws_userpasswords.sh)
+**Download** -> [generate_svws_userpasswords.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/generate_svws_userpasswords.sh)
 
 ---
 
@@ -789,7 +789,7 @@ Die Datei steht in der `.gitignore` und darf nicht weitergegeben werden.
 **Testserver mit allem in einem Schritt**
 
 ```bash
-wget https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh
+wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
 bash download_all_scripts.sh
 cd Testserverskripte
 bash install_all_in_one.sh -v 1.5.1 -d testserver.meineschule.de -a Testzugang -sv 3.6.1

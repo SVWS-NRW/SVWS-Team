@@ -9,11 +9,11 @@ Diese Sammlung enthält Anleitungen und Skripte, mit denen sich Test- und Schulu
 Auf einem Debian-Server lädt `download_all_scripts.sh` die Ordner `Testserverskripte`, `Proxmoxskripte` und `Dockerskripte` vollständig in gleichnamige Unterordner herunter:
 
 ```bash
-wget https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh
+wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
 bash download_all_scripts.sh
 ```
 
-**Download** -> [download_all_scripts.sh](https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh)
+**Download** -> [download_all_scripts.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh)
 
 ## Übersicht
 
@@ -35,7 +35,7 @@ Für ein Testsystem auf einem einzelnen Windows-Rechner. Der Ordner enthält kei
 + Installation von SchILD-NRW 3
 + Installation der SVWS-Tools
 
--> [Windows_Testserver](Windows_Testserver/index.md)
+-> [Windows_Testserver](../windowstestserver/)
 
 ## Testserverskripte
 
@@ -50,22 +50,22 @@ Der Kern der Sammlung: Bash-Skripte, die auf einem frisch installierten **Debian
 Schnellstart für einen Schulungsserver:
 
 ```bash
-wget https://github.com/kleind-svws-nrw/SVWS-Testserver/raw/refs/heads/main/download_all_scripts.sh
+wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
 bash download_all_scripts.sh
 cd Testserverskripte
 bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 ```
 
--> [Testserverskripte](Testserverskripte/index.md)
+-> [Testserverskripte](./testserver/)
 
 ## Virtualisierungsplattformen
 
 Schritt-für-Schritt-Anleitungen mit Screenshots, um die Grundlage für Test- und Schulungsserver zu schaffen:
 
 + **Proxmox:** Proxmox VE auf einem Debian 13 installieren (feste IP, ifupdown2 statt NetworkManager), interne Netzwerkbrücke, LX-Container, Klonen und Snapshots; für Fortgeschrittene Software Defined Network (SDN), Portforwarding und Proxmox in Proxmox
-  -> [Proxmox](Virtualisierungsplattformen/Proxmox/index.md)
+  -> [Proxmox](../virtualisierungsplattformen/proxmox/)
 + **VirtualBox:** VirtualBox unter Windows 11 installieren und darin eine Debian-13-VM aufsetzen
-  -> [VirtualBox-Installation](Virtualisierungsplattformen/VirtualBox/index.md)
+  -> [VirtualBox-Installation](../virtualisierungsplattformen/virtualbox/)
 
 
 ## Proxmoxskripte
@@ -74,7 +74,7 @@ Für Schulungen mit vielen Teilnehmenden: Auf einem Proxmox-Server wird für jed
 
 Die Skripte legen LXC-Container an, installieren darin den SVWS-Server, klonen Container, setzen Datenbanken zurück und richten einen nginx-Reverse-Proxy mit Zertifikat ein.
 
--> [Proxmoxskripte](Proxmoxskripte/index.md)
+-> [Proxmoxskripte](./proxmox/)
 
 ## Dockerskripte
 
@@ -82,7 +82,7 @@ Für viele, schnell zurücksetzbare Schulungsserver auf einem einzigen Host: Jed
 
 Die Skripte installieren Docker, legen SVWS-Container an, importieren und klonen Datenbanken und räumen Container wieder ab.
 
--> [Dockerskripte](Dockerskripte/index.md)
+-> [Dockerskripte](./docker/)
 
 ---
 

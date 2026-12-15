@@ -300,69 +300,16 @@
             "description": "Proxmox auf Debian einrichten und LXC sowie virtuelle Netze konfigurieren."
           },
           {
-            "text": "VirtualBox und Schulungsclients",
-            "link": "/spielwiese/virtualisierungsplattformen/virtua-box/",
-            "description": "Anforderungen an Schulungsclients und Grundlagen für ihre Einrichtung."
-          },
-          {
             "text": "VirtualBox und Debian installieren",
-            "link": "/spielwiese/virtualisierungsplattformen/virtua-box/virtualbox-installation/",
-            "description": "VirtualBox unter Windows installieren, eine Debian-VM einrichten und Snapshots verwenden."
+            "link": "/spielwiese/virtualisierungsplattformen/virtualbox/",
+            "description": "VirtualBox unter Windows installieren und eine Debian-VM einrichten."
           }
         ]
       },
       {
-        "text": "Schulungsumgebungen",
-        "link": "/spielwiese/schulungsumgebungen/",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "Arbeitsplätze & lokale VMs",
-            "link": "/spielwiese/schulungsumgebungen/virtua-box-schulungs-client/",
-            "description": "Planung: vorhandene PCs oder mitgebrachte Laptops; Arbeitsplatz und Server-VM unterscheiden."
-          },
-          {
-            "text": "VirtualBox und Debian-VM",
-            "link": "/spielwiese/schulungsumgebungen/virtua-box-schulungs-client/virtualbox-installation/",
-            "description": "Lokaler Weg: Hypervisor auf Windows, Serverbetriebssystem in der VM; passende Netzmodi wählen."
-          },
-          {
-            "text": "Windows-Testserver",
-            "link": "/spielwiese/schulungsumgebungen/windows-testserver/",
-            "description": "Lokaler Weg: SVWS-Server und MariaDB direkt auf Windows, SchILD-NRW 3 zusätzlich einrichten."
-          },
-          {
-            "text": "Docker-Schulungsserver",
-            "link": "/spielwiese/schulungsumgebungen/docker-schulungsserver/",
-            "description": "Zentral oder in einer VM: ein bewusst versioniertes Projekt aus SVWS-Server und MariaDB."
-          },
-          {
-            "text": "Proxmox-Schulungsserver",
-            "link": "/spielwiese/schulungsumgebungen/proxmox-schulungsserver/",
-            "description": "Raumserver: Gäste und Arbeitsplätze zuordnen; VM als Standard, LXC als eigene Alternative."
-          },
-          {
-            "text": "Proxmox installieren",
-            "link": "/spielwiese/schulungsumgebungen/proxmox-schulungsserver/proxmox-installation/",
-            "description": "Nur Hostadministration: Hypervisor, Storage und Netz vorbereiten; keine SVWS-Installation auf dem Host."
-          },
-          {
-            "text": "SVWS-Tools ergänzen",
-            "link": "/spielwiese/schulungsumgebungen/svws-tools/",
-            "description": "Benötigte Anwendungen ergänzen; statische Apps und zusätzliche Serverdienste unterscheiden."
-          },
-          {
-            "text": "Wartung & Rücksetzen",
-            "link": "/spielwiese/schulungsumgebungen/moderatoren-schulungsserver/wartung",
-            "description": "Betrieb: einzelne Übungsstände wiederherstellen, Updates prüfen; historische Raumoberfläche einordnen."
-          },
-          {
-            "text": "Skripte & Prüfstatus",
-            "link": "/spielwiese/schulungsumgebungen/installationsskripte/",
-            "description": "Gezielte Werkzeuge, Ausführungsorte, Parameter und belastbare Grenzen der Skriptprüfung."
-          }
-        ],
-        "description": "Räume mit vorhandenen PCs oder mitgebrachten Laptops vorbereiten und betreuen."
+        "text": "Windows-Testserver",
+        "link": "/spielwiese/windowstestserver/",
+        "description": "SVWS-Server, SchILD-NRW 3 und SVWS-Tools direkt auf einem Windows-Rechner einrichten."
       },
       {
         "text": "Skriptpakete",
@@ -384,9 +331,16 @@
         ]
       },
       {
-        "text": "LP-Multiwahl",
-        "link": "/spielwiese/lp-multiwahl",
-        "description": "Laufbahnplanungen für einen Testjahrgang mit zufälligen Fachwahlen füllen."
+        "text": "Tools",
+        "link": "/spielwiese/tools/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "LP-Multiwahl",
+            "link": "/spielwiese/tools/lp-multiwahl",
+            "description": "Laufbahnplanungen für einen Testjahrgang mit zufälligen Fachwahlen füllen."
+          }
+        ]
       }
     ],
     "hilfe": [

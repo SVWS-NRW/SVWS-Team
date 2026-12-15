@@ -28,8 +28,15 @@
 # SOFTWARE.
 ##############################################################################
 
-# Ordner im Repository, die vollständig heruntergeladen werden
+# Lokale Zielordner, die vollständig heruntergeladen werden
 FOLDERS=(Dockerskripte Proxmoxskripte Testserverskripte)
+
+# Zugehörige Ordner im Repository
+declare -A REPO_PATHS=(
+    [Dockerskripte]="public/downloads/skripte/docker"
+    [Proxmoxskripte]="public/downloads/skripte/proxmox"
+    [Testserverskripte]="public/downloads/skripte/testserver"
+)
 
 # --- Hilfe ---
 usage() {
@@ -37,8 +44,8 @@ usage() {
 Verwendung: bash $(basename "$0")
 
 Lädt die Ordner ${FOLDERS[*]}
-aus github.com/kleind-svws-nrw/SVWS-Testserver (Branch main) vollständig
-in gleichnamige Unterordner des aktuellen Verzeichnisses herunter:
+aus github.com/SVWS-NRW/SVWS-Team (Branch master, Ordner
+public/downloads/skripte) vollständig in folgende Unterordner des aktuellen Verzeichnisses herunter:
 
   ./Dockerskripte/      Skripte für SVWS-Server in Docker-Containern
   ./Proxmoxskripte/     Skripte für Proxmox (LXC-Container)
@@ -66,9 +73,9 @@ done
 
 set -e
 
-OWNER="kleind-svws-nrw"
-REPO="SVWS-Testserver"
-BRANCH="main"          # nur stabile Stände
+OWNER="SVWS-NRW"
+REPO="SVWS-Team"
+BRANCH="master"          # nur stabile Stände
 API_BASE="https://api.github.com/repos/${OWNER}/${REPO}/contents"
 
 apt update && apt upgrade -y && apt autoremove -y
@@ -109,7 +116,7 @@ download_dir() {
 
 for folder in "${FOLDERS[@]}"; do
     echo "=== ${folder} ==="
-    download_dir "$folder" "${BASE_DIR}/${folder}"
+    download_dir "${REPO_PATHS[$folder]}" "${BASE_DIR}/${folder}"
     # Skripte ausführbar machen
     find "${BASE_DIR}/${folder}" -name '*.sh' -exec chmod +x {} +
 done

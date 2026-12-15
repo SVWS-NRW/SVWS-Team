@@ -16,9 +16,9 @@ Proxmox VE ist eine Virtualisierungsplattform für Server. Die Anleitung beschre
 + das Anlegen, Klonen und Sichern (Snapshots) von LX-Containern
 + für Fortgeschrittene: Software Defined Network (SDN), Portforwarding und Proxmox in Proxmox
 
-Für Schulungen mit vielen Teilnehmenden gibt es passende Skripte in den [Proxmoxskripten](../Proxmoxskripte/index.md).
+Für Schulungen mit vielen Teilnehmenden gibt es passende Skripte in den [Proxmoxskripten](../skriptpakete/proxmox/).
 
--> [Anleitung Proxmox](Proxmox/index.md)
+-> [Anleitung Proxmox](./proxmox/)
 
 ## VirtualBox
 
@@ -28,9 +28,9 @@ VirtualBox eignet sich für eine einzelne Test-VM auf dem eigenen Rechner. Die A
 + das Anlegen einer virtuellen Maschine
 + die Installation von Debian 13 in dieser VM, im Text- oder im grafischen Installer
 
-Auf der fertigen Debian-VM lässt sich anschließend mit den [Testserverskripten](../Testserverskripte/index.md) ein kompletter Test- oder Schulungsserver einrichten.
+Auf der fertigen Debian-VM lässt sich anschließend mit den [Testserverskripten](../skriptpakete/testserver/) ein kompletter Test- oder Schulungsserver einrichten.
 
--> [Anleitung VirtualBox](VirtualBox/index.md)
+-> [Anleitung VirtualBox](./virtualbox/)
 
 ---
 

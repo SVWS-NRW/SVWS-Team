@@ -1,16 +1,16 @@
 # Spielwiese
 
-Hier findest Du Anleitungen und Werkzeuge, um SVWS und SchILD-NRW 3 auszuprobieren oder eine Schulung vorzubereiten. Wenn Du den Aufbau noch planst, beginne mit der [Übersicht der Schulungsumgebungen](./schulungsumgebungen/). Dort findest Du auch die Möglichkeiten für vorhandene PCs und mitgebrachte Laptops.
+Hier findest Du Anleitungen und Werkzeuge, um SVWS und SchILD-NRW 3 auszuprobieren oder eine Schulung vorzubereiten. Wenn Du den Aufbau noch planst, beginne mit der [Übersicht der Schulungsumgebungen](./skriptpakete/). Dort findest Du auch die Möglichkeiten für vorhandene PCs und mitgebrachte Laptops.
 
 ## Testumgebung einrichten
 
 | Was möchtest Du tun? | Passende Anleitung |
 | --- | --- |
-| SVWS und MariaDB direkt auf einem Windows-Testrechner einrichten | [Windows-Testserver](./schulungsumgebungen/windows-testserver/) |
-| Auf einem Windows-Rechner eine Debian-VM anlegen | [VirtualBox und Debian installieren](./virtualisierungsplattformen/virtua-box/virtualbox-installation/) |
-| Virtuelle Arbeitsplätze für Teilnehmende vorbereiten | [VirtualBox und Schulungsclients](./virtualisierungsplattformen/virtua-box/) |
+| SVWS und MariaDB direkt auf einem Windows-Testrechner einrichten | [Windows-Testserver](./windowstestserver/) |
+| Auf einem Windows-Rechner eine Debian-VM anlegen | [VirtualBox und Debian installieren](./virtualisierungsplattformen/virtualbox/) |
+| Virtuelle Arbeitsplätze für Teilnehmende vorbereiten | [VirtualBox und Schulungsclients](./virtualisierungsplattformen/) |
 | Einen Proxmox-Host vorbereiten und virtuelle Netze konfigurieren | [Proxmox](./virtualisierungsplattformen/proxmox/) |
-| Einen gemeinsamen SVWS-Server für eine Schulung bereitstellen | [Docker-Schulungsserver](./schulungsumgebungen/docker-schulungsserver/) oder [Proxmox-Schulungsserver](./schulungsumgebungen/proxmox-schulungsserver/) |
+| Einen gemeinsamen SVWS-Server für eine Schulung bereitstellen | [Docker-Schulungsserver](./skriptpakete/docker/) oder [Proxmox-Schulungsserver](./skriptpakete/proxmox/) |
 
 ## Skriptpakete
 
@@ -25,4 +25,4 @@ In den Anleitungen stehen die einzelnen Skriptdateien zum Download. Prüfe vor d
 ## Mit Testdaten arbeiten
 
 - [Test- und Schulungsdatenbanken](../datenbanken/) für die gewünschte Schulform auswählen.
-- Mit [LP-Multiwahl](./lp-multiwahl.md) exportierte Laufbahnplanungen eines Testjahrgangs ab Abitur 2030 mit Fachwahlen füllen.
+- Mit [LP-Multiwahl](./tools/lp-multiwahl.md) exportierte Laufbahnplanungen eines Testjahrgangs ab Abitur 2030 mit Fachwahlen füllen.

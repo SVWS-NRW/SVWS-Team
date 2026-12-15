@@ -6,13 +6,13 @@ Die Skripte werden als root **auf dem Proxmox-Host** ausgeführt (sie nutzen `pc
 
 | Skript | Zweck | Aufruf |
 |-|-|-|
-| `pve_create_lxc.sh` | Legt einen LXC-Container mit Debian 13 an (Brücke `vmbr1`, Gateway `10.0.0.1`). Ohne `-p` wird ein Passwort erzeugt; Hostname, Passwort und MAC stehen danach in der Beschreibung des Containers. | `bash pve_create_lxc.sh -nr <ID> [-p <Passwort>] [-ip <IP>] [-dn <FQDN>] [-mac <MAC>]` |
-| `pve_exec_svws_linuxinstaller.sh` | Lädt im Container das Installationsskript und richtet den SVWS-Server inkl. MariaDB mit dem Linux-Installer ein. | `bash pve_exec_svws_linuxinstaller.sh -nr <ID> [-p <Passwort>] [-v <Version>]` |
-| `clone_lxc.sh` | Klont einen vorhandenen Container n-mal, z. B. einen fertig eingerichteten Schulungsserver für alle Teilnehmenden. | `bash clone_lxc.sh -i <ID> -n <Anzahl>` |
-| `pve_delete_all_svws_dbs.sh` | Löscht im Container alle Datenbanken des SVWS-Servers, z. B. um nach einer Schulung zurückzusetzen. | `bash pve_delete_all_svws_dbs.sh -nr <ID> [-p <MariaDB-Root-Passwort>]` |
-| `pve_shutdown_all_LXC.sh` | Fährt alle LXC-Container der Node herunter und zeigt danach die Liste an. | `bash pve_shutdown_all_LXC.sh` |
-| `generate_nginx_reverseproxyentry.sh` | Legt für eine Domain einen nginx-Reverse-Proxy auf eine interne Adresse an (mit Sicherheits-Headern und Weiterleitung der Client-Daten) und holt per `certbot` ein Zertifikat. | `bash generate_nginx_reverseproxyentry.sh -dn <FQDN> -url <Ziel-URL>` |
-| `install_cert.sh` | Wie `generate_nginx_reverseproxyentry.sh`, aber mit einem einfachen Proxy-Eintrag ohne zusätzliche Header. | `bash install_cert.sh -dn <FQDN> -url <Ziel-URL>` |
+| [`pve_create_lxc.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/pve_create_lxc.sh) | Legt einen LXC-Container mit Debian 13 an (Brücke `vmbr1`, Gateway `10.0.0.1`). Ohne `-p` wird ein Passwort erzeugt; Hostname, Passwort und MAC stehen danach in der Beschreibung des Containers. | `bash pve_create_lxc.sh -nr <ID> [-p <Passwort>] [-ip <IP>] [-dn <FQDN>] [-mac <MAC>]` |
+| [`pve_exec_svws_linuxinstaller.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/pve_exec_svws_linuxinstaller.sh) | Lädt im Container das Installationsskript und richtet den SVWS-Server inkl. MariaDB mit dem Linux-Installer ein. | `bash pve_exec_svws_linuxinstaller.sh -nr <ID> [-p <Passwort>] [-v <Version>]` |
+| [`clone_lxc.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/clone_lxc.sh) | Klont einen vorhandenen Container n-mal, z. B. einen fertig eingerichteten Schulungsserver für alle Teilnehmenden. | `bash clone_lxc.sh -i <ID> -n <Anzahl>` |
+| [`pve_delete_all_svws_dbs.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/pve_delete_all_svws_dbs.sh) | Löscht im Container alle Datenbanken des SVWS-Servers, z. B. um nach einer Schulung zurückzusetzen. | `bash pve_delete_all_svws_dbs.sh -nr <ID> [-p <MariaDB-Root-Passwort>]` |
+| [`pve_shutdown_all_LXC.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/pve_shutdown_all_LXC.sh) | Fährt alle LXC-Container der Node herunter und zeigt danach die Liste an. | `bash pve_shutdown_all_LXC.sh` |
+| [`generate_nginx_reverseproxyentry.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/generate_nginx_reverseproxyentry.sh) | Legt für eine Domain einen nginx-Reverse-Proxy auf eine interne Adresse an (mit Sicherheits-Headern und Weiterleitung der Client-Daten) und holt per `certbot` ein Zertifikat. | `bash generate_nginx_reverseproxyentry.sh -dn <FQDN> -url <Ziel-URL>` |
+| [`install_cert.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/install_cert.sh) | Wie `generate_nginx_reverseproxyentry.sh`, aber mit einem einfachen Proxy-Eintrag ohne zusätzliche Header. | `bash install_cert.sh -dn <FQDN> -url <Ziel-URL>` |
 
 Typischer Ablauf für eine Schulung:
 
@@ -138,7 +138,7 @@ Als Grundlage für die SVWS-Server Installation wird hier ein Debian Linux 13 ve
 
 Hier ein Skript zum erstellen dieses Template-Containers mit 4 GB Ram, 2 CPU und 8GB Storage. Das Skript muss auf dem Terminal des Proxmoxservers ausgefürt werden:
 
-pve_create_lxc.sh
+[pve_create_lxc.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/proxmox/pve_create_lxc.sh)
 
 Die nötigen, serverspezifischen Variablen können in eine `.env`-Datei ausgelagert werden:
 

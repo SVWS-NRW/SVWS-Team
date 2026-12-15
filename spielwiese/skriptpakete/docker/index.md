@@ -9,12 +9,12 @@ Die Skripte werden als root auf dem Docker-Host (Debian 13) ausgeführt. Jeder S
 
 | Skript | Zweck | Aufruf |
 |-|-|-|
-| `install_docker.sh` | Installiert Docker (inkl. Compose-Plugin) und nützliche Werkzeuge. | `bash install_docker.sh` |
-| `install_svws_testserver_docker.sh` | Installiert bzw. aktualisiert Docker, legt einen SVWS-Server unter `/docker/<Ordner>` an, startet ihn und importiert eine Testdatenbank. Ohne `-p` wird ein Passwort erzeugt. | `bash install_svws_testserver_docker.sh -o <Ordner> -v <Version> [-p <Passwort>] [-dn <FQDN>] [-pt <Port>]` |
-| `docker_create_svws.sh` | Legt einen weiteren SVWS-Server im Ordner `<Ordner>` (relativ zum aktuellen Verzeichnis) an und startet ihn. Der Port (Standard `8443`) muss frei sein. | `bash docker_create_svws.sh -o <Ordner> -v <Version> [-p <Passwort>] [-dn <FQDN>] [-pt <Port>]` |
-| `docker_multimport_sqlite.sh` | Importiert alle in `sqlite_db_sources.list` (neben dem Skript) aufgeführten SQLite-Datenbanken in einen laufenden SVWS-Container. | `bash docker_multimport_sqlite.sh -nr <Container> [-p <MariaDB-Root-Passwort>]` |
-| `clone_db_in_docker_container.sh` | Klont eine Datenbank eines SVWS-Servers unter `/docker/<Basisname>` n-mal, trägt die Klone in die `svwsconfig.json` ein und startet den Container neu. | `bash clone_db_in_docker_container.sh -c <Basisname> -d <Datenbank> -n <Anzahl> [-p <Passwort>]` |
-| `docker_rm_all_container.sh`, `delete_all_docker_container.sh` | Stoppen und löschen nach Rückfrage **alle** Docker-Container des Hosts (beide Skripte sind gleich). Die Daten unter `volume/` bleiben erhalten. | `bash docker_rm_all_container.sh` |
+| [`install_docker.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/install_docker.sh) | Installiert Docker (inkl. Compose-Plugin) und nützliche Werkzeuge. | `bash install_docker.sh` |
+| [`install_svws_testserver_docker.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/install_svws_testserver_docker.sh) | Installiert bzw. aktualisiert Docker, legt einen SVWS-Server unter `/docker/<Ordner>` an, startet ihn und importiert eine Testdatenbank. Ohne `-p` wird ein Passwort erzeugt. | `bash install_svws_testserver_docker.sh -o <Ordner> -v <Version> [-p <Passwort>] [-dn <FQDN>] [-pt <Port>]` |
+| [`docker_create_svws.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/docker_create_svws.sh) | Legt einen weiteren SVWS-Server im Ordner `<Ordner>` (relativ zum aktuellen Verzeichnis) an und startet ihn. Der Port (Standard `8443`) muss frei sein. | `bash docker_create_svws.sh -o <Ordner> -v <Version> [-p <Passwort>] [-dn <FQDN>] [-pt <Port>]` |
+| [`docker_multimport_sqlite.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/docker_multimport_sqlite.sh) | Importiert alle in `sqlite_db_sources.list` (neben dem Skript) aufgeführten SQLite-Datenbanken in einen laufenden SVWS-Container. | `bash docker_multimport_sqlite.sh -nr <Container> [-p <MariaDB-Root-Passwort>]` |
+| [`clone_db_in_docker_container.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/clone_db_in_docker_container.sh) | Klont eine Datenbank eines SVWS-Servers unter `/docker/<Basisname>` n-mal, trägt die Klone in die `svwsconfig.json` ein und startet den Container neu. | `bash clone_db_in_docker_container.sh -c <Basisname> -d <Datenbank> -n <Anzahl> [-p <Passwort>]` |
+| [`docker_rm_all_container.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/docker_rm_all_container.sh), [`delete_all_docker_container.sh`](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/docker/delete_all_docker_container.sh) | Stoppen und löschen nach Rückfrage **alle** Docker-Container des Hosts (beide Skripte sind gleich). Die Daten unter `volume/` bleiben erhalten. | `bash docker_rm_all_container.sh` |
 
 Beispiel: erster Server und ein weiterer auf einem anderen Port:
 
@@ -64,15 +64,17 @@ systemctl is-active --quiet docker && echo "Docker is running." || echo "Docker 
 mkdir -p docker
 cd docker
 
-# Download and extract SVWS Docker example
-curl -L -o svws-docker-example.zip https://github.com/SVWS-NRW/SVWS-Dokumentation/raw/main/deployment/Docker/svws-docker-example.zip
-unzip svws-docker-example.zip
+# TODO: Docker-Beispielprojekt (docker-compose.yml, .env) bereitstellen
 
 # .env Datei ggf. anpassen
 
 # Start the SVWS Server
 docker compose up -d
 ```
+
+::: warning TODO
+Hier fehlt noch ein Docker-Beispielprojekt mit `docker-compose.yml` und `.env`.
+:::
 
 ## Beispiel: Mehrere Docker Container per `conf.txt` Datei
 
@@ -142,12 +144,11 @@ systemctl is-active --quiet docker && echo "✅ Docker läuft." || echo "❌ Doc
 mkdir -p docker
 cd docker
 
-# Docker-Beispiel herunterladen
-curl -L -o svws-docker-example.zip https://github.com/SVWS-NRW/SVWS-Dokumentation/raw/main/deployment/Docker/svws-docker-example.zip
+# TODO: Docker-Beispielprojekt (docker-compose.yml, .env) bereitstellen
 
 # Einzeln oder mehrere Server starten
 if [ "$SINGLE_SERVER_MODE" = true ]; then
-    unzip svws-docker-example.zip
+    # TODO: Docker-Beispielprojekt bereitstellen
     docker compose up -d
     echo "✅ Ein SVWS Server wurde gestartet."
     exit 0
@@ -169,7 +170,7 @@ while IFS= read -r line; do
 
     mkdir "svws-$SERVERNAME"
     cd "svws-$SERVERNAME"
-    unzip ../svws-docker-example.zip
+    # TODO: Docker-Beispielprojekt bereitstellen
 
     # .env schreiben
     cat <<EOF > .env
@@ -194,3 +195,7 @@ EOF
     cd ..
 done < "$filename"
 ```
+
+::: warning TODO
+Hier fehlt noch ein Docker-Beispielprojekt mit `docker-compose.yml` und `.env`.
+:::

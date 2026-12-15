@@ -124,12 +124,12 @@ Zum Beispiel einen Klon erstellen und hochfahren.
 
 dann hier dieses Skript herunterladen und ausführen.
 
-<https://github.com/SVWS-NRW/Schulungsunterlagen/raw/refs/heads/master/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/install_svws_testserver_linuxinstaller.sh>
+<https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_svws_testserver.sh>
 
 ausführen mit
 
 ```bash
-bash install_svws_testserver_linuxinstaller.sh -v 1.3.2
+bash install_svws_testserver.sh -v 1.3.2
 ```
 
 ## Installation eines Wenom-Servers in dieser VM
@@ -138,7 +138,7 @@ Quasi analoges Vorgehen
 
 dann hier dieses Skript herunterladen und ausführen.
 
-<https://github.com/SVWS-NRW/Schulungsunterlagen/raw/refs/heads/master/Fachberatung_Anleitungen/Test-_und_Schulungsserver/Installationsskripte/install_wenom_testserver.sh>
+<https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/install_wenom_testserver.sh>
 
 ausführen mit
 
