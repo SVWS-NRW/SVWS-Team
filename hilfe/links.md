@@ -22,7 +22,7 @@
 | [Nightly des SVWS-Servers](https://nightly.svws-nrw.de/) | Aktuelle Entwicklungsstände für die Arbeit mit Testumgebungen |
 | [SVWS-DevOps](https://svws-devops.de/) | Technische Informationen und Werkzeuge im SVWS-Umfeld |
 | [Datenbanken im Portal](/datenbanken/) | Vorhandene Übungsstände nach Schulform und Aufgabe |
-| [Schulungsumgebung im Portal](/spielwiese/schulungsumgebungen/) | Raumaufbau, Arbeitsplatzzuordnung und Rücksetzen |
+| [Schulungsumgebung im Portal](/spielwiese/skriptpakete/) | Raumaufbau, Arbeitsplatzzuordnung und Rücksetzen |
 
 ## Entwicklung & Fehlermeldungen {#entwicklung-fehlermeldungen}
 

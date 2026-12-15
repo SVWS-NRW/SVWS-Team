@@ -4,7 +4,7 @@
 ::: info Veranstaltungsunterlagen – keine vollständige Anleitung
 Diese Seite hält Themen und gegebenenfalls Begleitlinks einer Fortbildung fest. Die mündliche Demonstration ist damit nicht vollständig dokumentiert. Frühere Aussagen zum „aktuellen“ Stand gelten für den damaligen Zusammenhang.
 
-Für die praktische Arbeit: [Proxmox-Schulungsumgebung](/spielwiese/schulungsumgebungen/proxmox-schulungsserver/).
+Für die praktische Arbeit: [Proxmox-Schulungsumgebung](/spielwiese/skriptpakete/proxmox/).
 :::
 
 Inhalte:
@@ -24,4 +24,4 @@ Hinweise:
 
 + Anmeldung per E-Mail erforderlich. Bitte sendet eine E-Mail mit dem Betreff "Anmeldung Proxmox Fortbildung" an <anne.schueller@svws-nrw.de>.
 
-zur [Anleitung](../../../spielwiese/schulungsumgebungen/proxmox-schulungsserver/proxmox-installation/index.md)
+zur [Anleitung](../../../spielwiese/virtualisierungsplattformen/proxmox/index.md)

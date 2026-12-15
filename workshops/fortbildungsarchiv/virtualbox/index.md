@@ -4,7 +4,7 @@
 ::: info Veranstaltungsunterlagen – keine vollständige Anleitung
 Diese Seite hält Themen und gegebenenfalls Begleitlinks einer Fortbildung fest. Die mündliche Demonstration ist damit nicht vollständig dokumentiert. Frühere Aussagen zum „aktuellen“ Stand gelten für den damaligen Zusammenhang.
 
-Für die praktische Arbeit: [VirtualBox und Debian-VM](/spielwiese/schulungsumgebungen/virtua-box-schulungs-client/virtualbox-installation/).
+Für die praktische Arbeit: [VirtualBox und Debian-VM](/spielwiese/virtualisierungsplattformen/virtualbox/).
 :::
 
 Inhalte:
@@ -20,4 +20,4 @@ Hinweise:
 
 + Anmeldung per E-Mail erforderlich. Bitte sendet eine E-Mail mit dem Betreff "Anmeldung VirtualBox Fortbildung" an <anne.schueller@svws-nrw.de>.
 
-zur [Anleitung](../../../spielwiese/schulungsumgebungen/virtua-box-schulungs-client/)
+zur [Anleitung](../../../spielwiese/virtualisierungsplattformen/)
