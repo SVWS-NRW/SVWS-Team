@@ -19,11 +19,11 @@ Hier findest Du wichtige Informationen rund um den Umstieg von SchILD2 zu SchILD
 Die beiden Übersichten zeigen, welche Daten zwischen den Programmen fließen: einmal mit SchILD-NRW 2 und einmal mit SVWS-Server. Klicke auf ein Vorschaubild, um die vollständige Grafik (SVG) in einem neuen Tab zu öffnen.
 
 <div style="display:flex; flex-wrap:wrap; gap:1.5rem; margin-top:1rem;">
-  <a href="/bilder/bestand/tipps/Datenfluesse_SchILD_NRW_2.svg" target="_blank" rel="noopener" style="text-align:center;">
+  <a href="../bilder/bestand/tipps/Datenfluesse_SchILD_NRW_2.svg" target="_blank" rel="noopener" style="text-align:center;">
     <img src="/bilder/tipps/Datenfluesse_SchILD_NRW_2_vorschau.png" alt="Vorschau: Datenflüsse mit SchILD-NRW 2" width="220"><br>
     Datenflüsse mit SchILD-NRW 2
   </a>
-  <a href="/bilder/bestand/tipps/Datenfluesse_SVWS-Server.svg" target="_blank" rel="noopener" style="text-align:center;">
+  <a href="../bilder/bestand/tipps/Datenfluesse_SVWS-Server.svg" target="_blank" rel="noopener" style="text-align:center;">
     <img src="/bilder/tipps/Datenfluesse_SVWS-Server_vorschau.png" alt="Vorschau: Datenflüsse mit SVWS-Server" width="220"><br>
     Datenflüsse mit SVWS-Server
   </a>
