@@ -1,28 +1,42 @@
 # Spielwiese
 
-Hier findest Du Anleitungen und Werkzeuge, um SVWS und SchILD-NRW 3 auszuprobieren oder eine Schulung vorzubereiten. Wenn Du den Aufbau noch planst, beginne mit der [Übersicht der Schulungsumgebungen](./skriptpakete/). Dort findest Du auch die Möglichkeiten für vorhandene PCs und mitgebrachte Laptops.
+Hier findest Du Anleitungen und Werkzeuge, um SVWS, SchILD-NRW 3, WeNoM, SVWS-Tools auszuprobieren.
 
-## Testumgebung einrichten
+## Testumgebung 
+
+Für die Fachberatung und Moderation, für das SVW-Team, findest du unter [svws-test.de](https://svws-test.de) das aktuelle Release inkl. Wenom & SVWS-Tools zum Ausprobieren. Zugangsdaten können unter support@svws-nrw.de angefragt werden. 
+
+
+
+## Eigene Testumgebung einrichten
 
 | Was möchtest Du tun? | Passende Anleitung |
 | --- | --- |
 | SVWS und MariaDB direkt auf einem Windows-Testrechner einrichten | [Windows-Testserver](./windowstestserver/) |
-| Auf einem Windows-Rechner eine Debian-VM anlegen | [VirtualBox und Debian installieren](./virtualisierungsplattformen/virtualbox/) |
-| Virtuelle Arbeitsplätze für Teilnehmende vorbereiten | [VirtualBox und Schulungsclients](./virtualisierungsplattformen/) |
+| Auf einem Windows-Rechner unter VirtualBox eine virtuelle Maschine mit Debian zum Ausprobieren einrichten | [VirtualBox installieren](./virtualisierungsplattformen/virtualbox/) |
+| Virtualisierungsmöglichkeiten erkunden| [Virtualisierungsplattformen](./virtualisierungsplattformen/) |
 | Einen Proxmox-Host vorbereiten und virtuelle Netze konfigurieren | [Proxmox](./virtualisierungsplattformen/proxmox/) |
-| Einen gemeinsamen SVWS-Server für eine Schulung bereitstellen | [Docker-Schulungsserver](./skriptpakete/docker/) oder [Proxmox-Schulungsserver](./skriptpakete/proxmox/) |
 
 ## Skriptpakete
 
+::: warning 
+ Einige Skripte löschen SVWS-Server oder Datenbanken. Die Skripte sind ausschließlich für den Test- und Schulungsbetrieb entworfen.
+:::
+
 | Paket | Wofür es gedacht ist |
 | --- | --- |
-| [Docker-Skripte](./skriptpakete/docker/) | SVWS und MariaDB mit Docker Compose bereitstellen und Testdaten importieren oder klonen. |
+| [Testserver-Skripte](./skriptpakete/testserver/) | Einen Debian-Testserver mit SVWS, Wenom, SVWS Tools, etc. einrichten. |
 | [Proxmox-Skripte](./skriptpakete/proxmox/) | LXC-Container anlegen, klonen und verwalten sowie bei Bedarf einen Reverse-Proxy einrichten. |
-| [Testserver-Skripte](./skriptpakete/testserver/) | Einen Debian-Testserver mit SVWS und ergänzenden Anwendungen einrichten oder aktualisieren. |
+| [Docker-Skripte](./skriptpakete/docker/) | SVWS und MariaDB mit Docker Compose bereitstellen und Testdaten importieren oder klonen. |
 
-In den Anleitungen stehen die einzelnen Skriptdateien zum Download. Prüfe vor dem Start das Zielsystem und die Parameter. Einige Skripte stoppen Container oder löschen Datenbanken.
+In den Anleitungen stehen die einzelnen Skriptdateien zum Download. Prüfe vor dem Start das Zielsystem und die Parameter.
+
+## Tools finden und ausprobieren 
+
+- Unter [Tools](./tools/) findest du neben den SVWS-Tools auch von anderen Fachberatern entwickelte Tools. 
+
 
 ## Mit Testdaten arbeiten
 
 - [Test- und Schulungsdatenbanken](../datenbanken/) für die gewünschte Schulform auswählen.
-- Mit [LP-Multiwahl](./tools/lp-multiwahl.md) exportierte Laufbahnplanungen eines Testjahrgangs ab Abitur 2030 mit Fachwahlen füllen.
+

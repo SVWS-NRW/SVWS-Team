@@ -1,14 +1,22 @@
+---
+outline: 2
+---
+
 # Installationsskripte für Test- und Schulungsserver
 
 Diese Sammlung enthält Bash-Skripte, mit denen sich Test- und Schulungsserver rund um den SVWS-Server schnell aufsetzen, befüllen und aktualisieren lassen:
 
+## Umfang der Sammlung
+
 + **All-in-one-Server** mit einem einzigen Aufruf: SVWS-Server, SVWS-Tools, WeNoM, WebLuPO, Testdatenbanken, Kennwortlisten, Übersichtsseite, geschützter Testzugang und auf Wunsch Samba-Freigaben mit dem SchILD3-Setup
 + **Schulungsmodus**, in dem alle Zugänge dasselbe Passwort bekommen
-+ SVWS-Server über den offiziellen Linux-Installer oder direkt aus einem GitHub-Branch gebaut
-+ WeNoM (auch als Multi-Instanz) und WebLuPO einzeln installieren und aktualisieren
-+ Hilfsskripte zum Anlegen, Klonen und Löschen von Datenbanken, zum Löschen von MariaDB-Benutzern und zum Setzen von Benutzerkennwörtern
++ **SVWS-Server** über den offiziellen Linux-Installer oder direkt aus einem GitHub-Branch gebaut
++ **WeNoM** (auch als Multi-Instanz) und WebLuPO einzeln installieren und aktualisieren
++ **Hilfsskripte** zum Anlegen, Klonen und Löschen von Datenbanken, zum Löschen von MariaDB-Benutzern und zum Setzen von Benutzerkennwörtern
 
-> **Hinweis:** Die Skripte sind für **Test- und Schulungszwecke** gedacht, nicht für den Produktivbetrieb. Sie arbeiten mit selbstsignierten Zertifikaten, teils weit geöffneten Dateirechten und geben Kennwörter auf der Konsole aus.
+::: warning 
+Die Skripte sind für **Test- und Schulungszwecke** gedacht, nicht für den Produktivbetrieb. Sie arbeiten mit selbstsignierten Zertifikaten, teils weit geöffneten Dateirechten und geben Kennwörter auf der Konsole aus.
+:::
 
 ## Voraussetzungen
 
@@ -19,7 +27,10 @@ Diese Sammlung enthält Bash-Skripte, mit denen sich Test- und Schulungsserver r
 + Versionsnummern werden ohne führendes `v` angegeben, also z. B. `1.5.1`. Die passenden Versionen stehen unter [SVWS-Server Releases](https://github.com/SVWS-NRW/SVWS-Server/releases).
 + Für den Build aus dem Quellcode (`…_fromScratch.sh`) braucht der Server genug Arbeitsspeicher, empfohlen sind mindestens **8 GB**. Bricht der Gradle-Build mit Exit-Code `137` ab, war der Speicher zu knapp.
 
-## Schnellanleitung All-in-One-Schulungsserver
+
+## Typische Abläufe - Beispiele 
+
+**All-in-One Schulungsserver**
 
 Um einen All-in-one-Schulungsserver im aktuellen Release zu erstellen, bitte folgende Befehle als root auf einem frisch installierten Debian ausführen:
 
@@ -32,7 +43,24 @@ bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 
 `SchulungsPasswort` durch ein eigenes Passwort (mindestens 6 Zeichen) ersetzen. Es gilt im Schulungsmodus (`-sm`) für alle Zugänge. Mit `-v` wird die Version des SVWS-Servers, mit `-sv` die Version von SchILD3 angegeben. Details stehen unter [install_all_in_one.sh](#install-all-in-one-sh).
 
-## Übersicht
+
+**Testserver mit dem aktuellen Entwicklungsstand (Branch `dev`)**
+
+```bash
+bash install_all_in_one_fromScratch.sh -a Testzugang
+# später, z. B. nächtlich per Cronjob:
+bash update_all_in_one_fromScratch.sh
+```
+
+**Datenbanken zurücksetzen und neue Kennwörter vergeben**
+
+```bash
+bash delete_all_svws_dbs.sh -Y
+bash create_svws_testdbs.sh -p <Passwort des Schema-Benutzers>
+bash generate_svws_userpasswords.sh -a -o Kennwoerter
+```
+
+## Übersichtstabelle
 
 | Skript | Zweck |
 |-|-|
@@ -62,7 +90,7 @@ bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 | [delete_mariadb_user.sh](#delete-mariadb-user-sh) | Einen Benutzer aus der MariaDB löschen |
 | [generate_svws_userpasswords.sh](#generate-svws-userpasswords-sh) | Kennwörter für alle Benutzer einer oder aller Datenbanken setzen |
 
----
+
 
 ## Skripte herunterladen
 
@@ -781,60 +809,3 @@ Die Installationsskripte legen im Skriptordner eine Datei `.env` an (nur für ro
 | `SAMBA_USER`, `SAMBA_PASSWORD` | Zugang zu den Samba-Freigaben | `install_all_in_one.sh` mit `-sv` |
 
 Die Datei steht in der `.gitignore` und darf nicht weitergegeben werden.
-
----
-
-## Typische Abläufe
-
-**Testserver mit allem in einem Schritt**
-
-```bash
-wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
-bash download_all_scripts.sh
-cd Testserverskripte
-bash install_all_in_one.sh -v 1.5.1 -d testserver.meineschule.de -a Testzugang -sv 3.6.1
-```
-
-Danach sind alle Dienste über die Übersichtsseite `http://testserver.meineschule.de/` erreichbar; Kennwortlisten und Zugangsdaten stehen im Testzugang.
-
-**Schulungsserver: überall dasselbe Passwort**
-
-```bash
-bash install_all_in_one.sh -v 1.5.1 -sm -p Schulung2026 -sv 3.6.1
-```
-
-Alle Teilnehmenden melden sich mit ihrem Benutzernamen und dem Passwort `Schulung2026` an, in allen Testdatenbanken, im Testzugang und auf den Samba-Freigaben.
-
-Beim Update eines Schulungsservers `-sm` nicht vergessen, sonst erhalten die Lehrkräfte wieder zufällige Kennwörter:
-
-```bash
-bash update_all_in_one.sh -v 1.5.2 -sm
-```
-
-**Testserver mit dem aktuellen Entwicklungsstand (Branch `dev`)**
-
-```bash
-bash install_all_in_one_fromScratch.sh -a Testzugang
-# später, z. B. nächtlich per Cronjob:
-bash update_all_in_one_fromScratch.sh
-```
-
-**Schulungsserver mit eigener Datenbank für jeden Teilnehmer**
-
-```bash
-bash install_svws_testserver.sh -v 1.5.1 -p svwsadmin
-bash create_svws_testdbs.sh -d <URL einer Testdatenbank>
-bash clone_db.sh -d <Schemaname> -n 15 -p svwsadmin
-```
-
-`create_svws_testdbs.sh` braucht dafür eine `.env` mit `MARIADB_ROOT_PASSWORD` im Skriptordner. Die `.env` aus dem ersten Schritt erfüllt das.
-
-**Datenbanken zurücksetzen und neue Kennwörter vergeben**
-
-```bash
-bash delete_all_svws_dbs.sh -Y
-bash create_svws_testdbs.sh -p <Passwort des Schema-Benutzers>
-bash generate_svws_userpasswords.sh -a -o Kennwoerter
-```
-
-Soll der Schema-Benutzer ein neues Passwort bekommen, vorher `bash delete_mariadb_user.sh` ausführen; dann kann `create_svws_testdbs.sh` ohne `-p` aufgerufen werden. Frisch importierte Datenbanken haben für `Admin` noch kein Kennwort, deshalb ist hier kein `-ap` nötig.

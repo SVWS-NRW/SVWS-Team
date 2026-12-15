@@ -1,8 +1,12 @@
-# SVWS-Test- und Schulungsumgebungen
+# Skriptpakete 
+
+**für Test- und Schulungsumgebungen**
 
 Diese Sammlung enthält Anleitungen und Skripte, mit denen sich Test- und Schulungsumgebungen rund um den SVWS-Server, SchILD-NRW 3, WeNoM und WebLuPO aufbauen lassen – vom einzelnen Windows-Rechner über einen kompletten Linux-Testserver bis zu vielen Schulungsinstanzen auf Proxmox oder in Docker-Containern.
 
-> **Hinweis:** Alle Inhalte sind für **Test- und Schulungszwecke** gedacht, nicht für den Produktivbetrieb.
+:::warning 
+Einige Skripte löschen SVWS-Server oder Datenbanken. Die Skripte sind ausschließlich für den Test- und Schulungsbetrieb entworfen.
+:::
 
 ## Alle Skripte herunterladen
 
@@ -15,29 +19,9 @@ bash download_all_scripts.sh
 
 **Download** -> [download_all_scripts.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh)
 
-## Übersicht
-
-| Ordner | Wofür | Plattform |
-|-|-|-|
-| [Windows_Testserver](#windows-testserver) | Testsystem auf einem einzelnen Windows-Rechner | Windows |
-| [Testserverskripte](#testserverskripte) | Kompletter Test- oder Schulungsserver per Skript | Debian 13 |
-| [Virtualisierungsplattformen](#virtualisierungsplattformen) | Proxmox bzw. VirtualBox einrichten und VMs vorbereiten | Debian 13 / Windows 11 |
-| [Proxmoxskripte](#proxmoxskripte) | Viele Schulungsserver als LXC-Container auf Proxmox | Proxmox VE |
-| [Dockerskripte](#dockerskripte) | Viele Schulungsserver als Docker-Container auf einem Host | Debian 13 mit Docker |
-
 ---
 
-## Windows Testserver
-
-Für ein Testsystem auf einem einzelnen Windows-Rechner. Der Ordner enthält keine Skripte, sondern verweist auf die Anleitungen der SVWS-Dokumentation ([doku.svws-nrw.de](https://doku.svws-nrw.de)):
-
-+ Installation des SVWS-Basissystems mit dem Windows-Installer
-+ Installation von SchILD-NRW 3
-+ Installation der SVWS-Tools
-
--> [Windows_Testserver](../windowstestserver/)
-
-## Testserverskripte
+## Übersicht Testserverskripte
 
 Der Kern der Sammlung: Bash-Skripte, die auf einem frisch installierten **Debian 13** einen vollständigen Test- oder Schulungsserver einrichten und aktuell halten.
 
@@ -58,17 +42,7 @@ bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 
 -> [Testserverskripte](./testserver/)
 
-## Virtualisierungsplattformen
-
-Schritt-für-Schritt-Anleitungen mit Screenshots, um die Grundlage für Test- und Schulungsserver zu schaffen:
-
-+ **Proxmox:** Proxmox VE auf einem Debian 13 installieren (feste IP, ifupdown2 statt NetworkManager), interne Netzwerkbrücke, LX-Container, Klonen und Snapshots; für Fortgeschrittene Software Defined Network (SDN), Portforwarding und Proxmox in Proxmox
-  -> [Proxmox](../virtualisierungsplattformen/proxmox/)
-+ **VirtualBox:** VirtualBox unter Windows 11 installieren und darin eine Debian-13-VM aufsetzen
-  -> [VirtualBox-Installation](../virtualisierungsplattformen/virtualbox/)
-
-
-## Proxmoxskripte
+## Übersicht Proxmoxskripte
 
 Für Schulungen mit vielen Teilnehmenden: Auf einem Proxmox-Server wird für jeden Teilnehmenden ein eigener SVWS-Server in einem LXC-Container bereitgestellt. Die Anleitung beschreibt das Aufsetzen des Proxmox-Servers (per ISO oder auf einem Debian-Grundsystem) sowie Präsenz- und Onlineschulungen.
 
@@ -76,7 +50,7 @@ Die Skripte legen LXC-Container an, installieren darin den SVWS-Server, klonen C
 
 -> [Proxmoxskripte](./proxmox/)
 
-## Dockerskripte
+## Übersicht Dockerskripte
 
 Für viele, schnell zurücksetzbare Schulungsserver auf einem einzigen Host: Jeder SVWS-Server läuft mit einer eigenen MariaDB (`mariadb:lts`) in Docker-Containern, die per Docker Compose erzeugt werden. Mehrere Server lassen sich über eine `conf.txt` mit Namen, Ports und Passwörtern auf einmal anlegen.
 

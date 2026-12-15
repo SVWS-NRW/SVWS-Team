@@ -290,6 +290,30 @@
         "link": "/spielwiese/"
       },
       {
+        "text": "Windows-Testserver",
+        "link": "/spielwiese/windowstestserver/",
+        "description": "SVWS-Server, SchILD-NRW 3 und SVWS-Tools direkt auf einem Windows-Rechner einrichten."
+      },
+      {
+        "text": "Skriptpakete",
+        "link": "/spielwiese/skriptpakete/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Testserver",
+            "link": "/spielwiese/skriptpakete/testserver/"
+          },
+          {
+            "text": "Proxmox",
+            "link": "/spielwiese/skriptpakete/proxmox/"
+          },
+          {
+            "text": "Docker",
+            "link": "/spielwiese/skriptpakete/docker/"
+          }
+        ]
+      },
+      {
         "text": "Virtualisierungsplattformen",
         "link": "/spielwiese/virtualisierungsplattformen/",
         "collapsed": true,
@@ -307,40 +331,8 @@
         ]
       },
       {
-        "text": "Windows-Testserver",
-        "link": "/spielwiese/windowstestserver/",
-        "description": "SVWS-Server, SchILD-NRW 3 und SVWS-Tools direkt auf einem Windows-Rechner einrichten."
-      },
-      {
-        "text": "Skriptpakete",
-        "link": "/spielwiese/skriptpakete/",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "Docker-Skripte",
-            "link": "/spielwiese/skriptpakete/docker/"
-          },
-          {
-            "text": "Proxmox-Skripte",
-            "link": "/spielwiese/skriptpakete/proxmox/"
-          },
-          {
-            "text": "Testserver-Skripte",
-            "link": "/spielwiese/skriptpakete/testserver/"
-          }
-        ]
-      },
-      {
         "text": "Tools",
-        "link": "/spielwiese/tools/",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "LP-Multiwahl",
-            "link": "/spielwiese/tools/lp-multiwahl",
-            "description": "Laufbahnplanungen für einen Testjahrgang mit zufälligen Fachwahlen füllen."
-          }
-        ]
+        "link": "/spielwiese/tools/"
       }
     ],
     "hilfe": [
