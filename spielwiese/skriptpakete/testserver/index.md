@@ -30,37 +30,37 @@ cd Testserverskripte
 bash install_all_in_one.sh -sm -v 1.5.1 -sv 3.6.1 -p SchulungsPasswort
 ```
 
-`SchulungsPasswort` durch ein eigenes Passwort (mindestens 6 Zeichen) ersetzen. Es gilt im Schulungsmodus (`-sm`) für alle Zugänge. Mit `-v` wird die Version des SVWS-Servers, mit `-sv` die Version von SchILD3 angegeben. Details stehen unter [install_all_in_one.sh](#install_all_in_onesh).
+`SchulungsPasswort` durch ein eigenes Passwort (mindestens 6 Zeichen) ersetzen. Es gilt im Schulungsmodus (`-sm`) für alle Zugänge. Mit `-v` wird die Version des SVWS-Servers, mit `-sv` die Version von SchILD3 angegeben. Details stehen unter [install_all_in_one.sh](#install-all-in-one-sh).
 
 ## Übersicht
 
 | Skript | Zweck |
 |-|-|
-| [download_all_scripts.sh](#download_all_scriptssh) | Lädt alle Skripte herunter (Docker-, Proxmox- und Testserverskripte) |
+| [download_all_scripts.sh](#download-all-scripts-sh) | Lädt alle Skripte herunter (Docker-, Proxmox- und Testserverskripte) |
 | **All-in-one** | |
-| [install_all_in_one.sh](#install_all_in_onesh) | Kompletter Test- oder Schulungsserver aus den veröffentlichten Releases |
-| [update_all_in_one.sh](#update_all_in_onesh) | All-in-one-Server auf eine neue Release-Version bringen |
-| [install_all_in_one_fromScratch.sh](#install_all_in_one_fromscratchsh) | Kompletter Testserver, SVWS-Server aus einem GitHub-Branch gebaut |
-| [update_all_in_one_fromScratch.sh](#update_all_in_one_fromscratchsh) | Aus dem Branch gebauten All-in-one-Server neu bauen und aktualisieren |
-| [update_index_IPs.sh](#update_index_ipssh) | Nach einem IP-Wechsel die IP auf Übersichts- und Testzugang-Seite ersetzen |
+| [install_all_in_one.sh](#install-all-in-one-sh) | Kompletter Test- oder Schulungsserver aus den veröffentlichten Releases |
+| [update_all_in_one.sh](#update-all-in-one-sh) | All-in-one-Server auf eine neue Release-Version bringen |
+| [install_all_in_one_fromScratch.sh](#install-all-in-one-fromscratch-sh) | Kompletter Testserver, SVWS-Server aus einem GitHub-Branch gebaut |
+| [update_all_in_one_fromScratch.sh](#update-all-in-one-fromscratch-sh) | Aus dem Branch gebauten All-in-one-Server neu bauen und aktualisieren |
+| [update_index_IPs.sh](#update-index-ips-sh) | Nach einem IP-Wechsel die IP auf Übersichts- und Testzugang-Seite ersetzen |
 | **SVWS-Server** | |
-| [install_svws_testserver.sh](#install_svws_testserversh) | SVWS-Server mit dem offiziellen Linux-Installer |
-| [install_svws_testserver_fromScratch.sh](#install_svws_testserver_fromscratchsh) | SVWS-Server aus einem GitHub-Branch bauen |
-| [update_testserver_fromScratch.sh](#update_testserver_fromscratchsh) | Aus dem Branch gebauten SVWS-Server aktualisieren |
-| [install_tools.sh](#install_toolssh) | SVWS-Tools installieren bzw. aktualisieren |
+| [install_svws_testserver.sh](#install-svws-testserver-sh) | SVWS-Server mit dem offiziellen Linux-Installer |
+| [install_svws_testserver_fromScratch.sh](#install-svws-testserver-fromscratch-sh) | SVWS-Server aus einem GitHub-Branch bauen |
+| [update_testserver_fromScratch.sh](#update-testserver-fromscratch-sh) | Aus dem Branch gebauten SVWS-Server aktualisieren |
+| [install_tools.sh](#install-tools-sh) | SVWS-Tools installieren bzw. aktualisieren |
 | **WeNoM und WebLuPO** | |
-| [install_wenom_testserver.sh](#install_wenom_testserversh) | WeNoM unter Apache2 einrichten |
-| [update_wenom_testserver.sh](#update_wenom_testserversh) | WeNoM neu einspielen oder Zertifikat erneuern |
-| [generate_new_wenom_cert.sh](#generate_new_wenom_certsh) | Nur das Zertifikat des WeNoM neu erzeugen |
-| [wenom_to_multiwenom.sh](#wenom_to_multiwenomsh) | Mehrere WeNoM-Instanzen über eigene Subdomains |
-| [install_weblupo_testserver.sh](#install_weblupo_testserversh) | WebLuPO unter nginx einrichten |
-| [update_weblupo_testserver.sh](#update_weblupo_testserversh) | WebLuPO auf eine andere Version bringen |
+| [install_wenom_testserver.sh](#install-wenom-testserver-sh) | WeNoM unter Apache2 einrichten |
+| [update_wenom_testserver.sh](#update-wenom-testserver-sh) | WeNoM neu einspielen oder Zertifikat erneuern |
+| [generate_new_wenom_cert.sh](#generate-new-wenom-cert-sh) | Nur das Zertifikat des WeNoM neu erzeugen |
+| [wenom_to_multiwenom.sh](#wenom-to-multiwenom-sh) | Mehrere WeNoM-Instanzen über eigene Subdomains |
+| [install_weblupo_testserver.sh](#install-weblupo-testserver-sh) | WebLuPO unter nginx einrichten |
+| [update_weblupo_testserver.sh](#update-weblupo-testserver-sh) | WebLuPO auf eine andere Version bringen |
 | **Datenbanken** | |
-| [create_svws_testdbs.sh](#create_svws_testdbssh) | Testdatenbanken (SQLite) in den SVWS-Server importieren |
-| [clone_db.sh](#clone_dbsh) | Eine Datenbank n-mal klonen |
-| [delete_all_svws_dbs.sh](#delete_all_svws_dbssh) | Alle Datenbanken des SVWS-Servers löschen |
-| [delete_mariadb_user.sh](#delete_mariadb_usersh) | Einen Benutzer aus der MariaDB löschen |
-| [generate_svws_userpasswords.sh](#generate_svws_userpasswordssh) | Kennwörter für alle Benutzer einer oder aller Datenbanken setzen |
+| [create_svws_testdbs.sh](#create-svws-testdbs-sh) | Testdatenbanken (SQLite) in den SVWS-Server importieren |
+| [clone_db.sh](#clone-db-sh) | Eine Datenbank n-mal klonen |
+| [delete_all_svws_dbs.sh](#delete-all-svws-dbs-sh) | Alle Datenbanken des SVWS-Servers löschen |
+| [delete_mariadb_user.sh](#delete-mariadb-user-sh) | Einen Benutzer aus der MariaDB löschen |
+| [generate_svws_userpasswords.sh](#generate-svws-userpasswords-sh) | Kennwörter für alle Benutzer einer oder aller Datenbanken setzen |
 
 ---
 
@@ -192,8 +192,8 @@ Außerdem richtet der Schulungsmodus in der crontab von root einen Eintrag ein, 
 @reboot sleep 60 && /bin/bash <Skriptordner>/generate_new_wenom_cert.sh >> /var/log/cert-boot.log 2>&1 && /bin/bash <Skriptordner>/update_index_IPs.sh >> /var/log/cert-boot.log 2>&1
 ```
 
-+ [generate_new_wenom_cert.sh](#generate_new_wenom_certsh) erzeugt das WeNoM-Zertifikat für die neue IP.
-+ [update_index_IPs.sh](#update_index_ipssh) ersetzt die alte IP auf der Übersichtsseite und der Testzugang-Seite.
++ [generate_new_wenom_cert.sh](#generate-new-wenom-cert-sh) erzeugt das WeNoM-Zertifikat für die neue IP.
++ [update_index_IPs.sh](#update-index-ips-sh) ersetzt die alte IP auf der Übersichtsseite und der Testzugang-Seite.
 + Wurde mit `-d` eine Domain angegeben, wird nur das Zertifikat erneuert (mit Domain und neuer IP); die Links nutzen dann die Domain und bleiben unverändert.
 + Die Ausgabe steht in `/var/log/cert-boot.log`. Bei einer erneuten Installation wird der Eintrag ersetzt, nicht doppelt angelegt. Andere Einträge der crontab bleiben erhalten.
 + Die beiden Skripte müssen deshalb im Skriptordner liegen bleiben.
