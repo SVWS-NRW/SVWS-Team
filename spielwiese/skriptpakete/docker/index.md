@@ -1,4 +1,4 @@
-# Schulungsserver mit Docker
+# Paket Docker
 
 Ziel dieses Artikels ist es, auf einem Host ein Dockersystem mit mehreren Docker Containern aufzusetzen. Diese Container sind leicht zu warten und können schnell wieder zurückgesetzt werden.
 

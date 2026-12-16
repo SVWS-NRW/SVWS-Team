@@ -2,7 +2,7 @@
 outline: 2
 ---
 
-# Installationsskripte für Test- und Schulungsserver
+# Paket Test- und Schulungsserver
 
 Diese Sammlung enthält Bash-Skripte, mit denen sich Test- und Schulungsserver rund um den SVWS-Server schnell aufsetzen, befüllen und aktualisieren lassen:
 
@@ -89,36 +89,6 @@ bash generate_svws_userpasswords.sh -a -o Kennwoerter
 | [delete_all_svws_dbs.sh](#delete-all-svws-dbs-sh) | Alle Datenbanken des SVWS-Servers löschen |
 | [delete_mariadb_user.sh](#delete-mariadb-user-sh) | Einen Benutzer aus der MariaDB löschen |
 | [generate_svws_userpasswords.sh](#generate-svws-userpasswords-sh) | Kennwörter für alle Benutzer einer oder aller Datenbanken setzen |
-
-
-
-## Skripte herunterladen
-
-### download_all_scripts.sh
-
-Das Skript liegt im Repository [SVWS-NRW/SVWS-Team](https://github.com/SVWS-NRW/SVWS-Team) unter `public/downloads/skripte/`. Es lädt über die GitHub-API (Branch `master`) die Skriptordner **vollständig** in gleichnamige Unterordner des aktuellen Verzeichnisses herunter:
-
-| Ordner | Inhalt |
-|-|-|
-| `Dockerskripte/` | Skripte für SVWS-Server in Docker-Containern |
-| `Proxmoxskripte/` | Skripte für Proxmox (LXC-Container) |
-| `Testserverskripte/` | Installationsskripte für Test- und Schulungsserver (diese Seite) |
-
-Unterordner werden mitgeladen, vorhandene Dateien überschrieben und alle `.sh`-Dateien ausführbar gemacht. Vorab werden das System aktualisiert und `curl` sowie `jq` installiert.
-
-**Beispiel:**
-
-```bash
-wget https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh
-bash download_all_scripts.sh
-cd Testserverskripte
-```
-
-> **Tipp:** Die All-in-one-Skripte erwarten die übrigen Skripte im selben Ordner. Am einfachsten lädt man daher immer die ganze Sammlung herunter.
-
-**Download** -> [download_all_scripts.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/download_all_scripts.sh)
-
----
 
 ## All-in-one-Server
 

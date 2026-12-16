@@ -1,4 +1,4 @@
-# Schulungsserver mit Proxmox
+# Paket Proxmox
 
 ## Skripte in diesem Ordner
 
