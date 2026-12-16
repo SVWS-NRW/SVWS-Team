@@ -64,7 +64,6 @@ bash generate_svws_userpasswords.sh -a -o Kennwoerter
 
 | Skript | Zweck |
 |-|-|
-| [download_all_scripts.sh](#download-all-scripts-sh) | Lädt alle Skripte herunter (Docker-, Proxmox- und Testserverskripte) |
 | **All-in-one** | |
 | [install_all_in_one.sh](#install-all-in-one-sh) | Kompletter Test- oder Schulungsserver aus den veröffentlichten Releases |
 | [update_all_in_one.sh](#update-all-in-one-sh) | All-in-one-Server auf eine neue Release-Version bringen |
