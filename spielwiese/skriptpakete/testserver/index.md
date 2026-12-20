@@ -12,7 +12,7 @@ Diese Sammlung enthält Bash-Skripte, mit denen sich Test- und Schulungsserver r
 + **Schulungsmodus**, in dem alle Zugänge dasselbe Passwort bekommen
 + **SVWS-Server** über den offiziellen Linux-Installer oder direkt aus einem GitHub-Branch gebaut
 + **WeNoM** (auch als Multi-Instanz) und WebLuPO einzeln installieren und aktualisieren
-+ **Hilfsskripte** zum Anlegen, Klonen und Löschen von Datenbanken, zum Löschen von MariaDB-Benutzern und zum Setzen von Benutzerkennwörtern
++ **Hilfsskripte** zum Anlegen, Klonen, Sichern und Löschen von Datenbanken, zum Löschen von MariaDB-Benutzern und zum Setzen von Benutzerkennwörtern
 
 ::: warning 
 Die Skripte sind für **Test- und Schulungszwecke** gedacht, nicht für den Produktivbetrieb. Sie arbeiten mit selbstsignierten Zertifikaten, teils weit geöffneten Dateirechten und geben Kennwörter auf der Konsole aus.
@@ -88,6 +88,7 @@ bash generate_svws_userpasswords.sh -a -o Kennwoerter
 | [delete_all_svws_dbs.sh](#delete-all-svws-dbs-sh) | Alle Datenbanken des SVWS-Servers löschen |
 | [delete_mariadb_user.sh](#delete-mariadb-user-sh) | Einen Benutzer aus der MariaDB löschen |
 | [generate_svws_userpasswords.sh](#generate-svws-userpasswords-sh) | Kennwörter für alle Benutzer einer oder aller Datenbanken setzen |
+| [backup_svws_sqlite.sh](#backup-svws-sqlite-sh) | Backup einer Datenbank als SQLite-Datei über die API ziehen |
 
 ## All-in-one-Server
 
@@ -761,6 +762,47 @@ bash generate_svws_userpasswords.sh -a -ap AdminKennwort -up Schulung2026   # al
 ```
 
 **Download** -> [generate_svws_userpasswords.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/generate_svws_userpasswords.sh)
+
+### backup_svws_sqlite.sh
+
+Zieht über die API eines SVWS-Servers ein Backup einer Datenbank (Schema) als SQLite-Datei. Das Skript läuft auf jedem Linux-Rechner mit `curl`, nicht nur auf dem SVWS-Server selbst, und eignet sich auch für einen Cronjob.
+
+Das Skript:
+
++ speichert die Datei als `<Schema>_<JJJJ-MM-TT_HH-MM-SS>.sqlite` im Zielordner
++ prüft, ob wirklich eine SQLite-Datei angekommen ist, und meldet falsche Zugangsdaten (401), fehlende Rechte (403) oder ein unbekanntes Schema (404) verständlich
++ übergibt das Passwort nicht als Kommandozeilenargument an `curl`, damit es nicht in der Prozessliste auftaucht
+
+Für die Anmeldung gibt es zwei Wege:
+
++ **Datenbank-Benutzer (Standard):** ein MariaDB-Benutzer mit Rechten auf das Schema, z. B. `root` oder der Schema-Benutzer. Endpunkt `GET /api/schema/export/<Schema>/sqlite`.
++ **SVWS-Benutzer (mit `-a`):** ein Benutzer aus der Schulverwaltung des Schemas, z. B. `Admin`, mit Admin-Rechten oder der Kompetenz zum SQLite-Export. Endpunkt `GET /db/<Schema>/export/sqlite`.
+
+**Optionen:**
+
+| Parameter | Info |
+|-|-|
+| -s | Pflicht: Adresse des SVWS-Servers, optional mit Port, z. B. `svws.schule.lan` oder `10.0.0.5:443`. Ohne Port wird `8443` verwendet. |
+| -d | Pflicht: Name der Datenbank (Schema) |
+| -u | Pflicht: Datenbank-Benutzer, z. B. `root`. Mit `-a` ein SVWS-Benutzer, z. B. `Admin`. |
+| -p | Optional: Kennwort des Benutzers, leer mit `-p ''`. Alternativ über die Umgebungsvariable `SVWS_PASSWORD`, sonst wird es abgefragt. |
+| -a | Optional: mit einem SVWS-Benutzer statt mit einem Datenbank-Benutzer anmelden |
+| -o | Optional: Zielordner, Standard aktueller Ordner |
+| -c | Optional: TLS-Zertifikat des Servers prüfen. Standard aus, da Testserver selbstsignierte Zertifikate nutzen. |
+| -C | Optional: TLS-Zertifikat gegen diese CA-Datei prüfen (schaltet `-c` ein) |
+
+Exit-Codes: `0` = Backup gespeichert, `1` = Aufruffehler, `2` = Fehler beim Abruf, `3` = Antwort ist keine SQLite-Datei.
+
+**Beispiele:**
+
+```bash
+bash backup_svws_sqlite.sh -s localhost -d gymabi -u root -p RootPasswort
+bash backup_svws_sqlite.sh -s svws.schule.lan:443 -d gymabi -u Admin -p '' -a -o /srv/backups
+# nächtlich per Cronjob, Kennwort über die Umgebung
+SVWS_PASSWORD='RootPasswort' bash backup_svws_sqlite.sh -s localhost -d gymabi -u root -o /srv/backups
+```
+
+**Download** -> [backup_svws_sqlite.sh](https://github.com/SVWS-NRW/SVWS-Team/raw/refs/heads/master/public/downloads/skripte/testserver/backup_svws_sqlite.sh)
 
 ---
 
