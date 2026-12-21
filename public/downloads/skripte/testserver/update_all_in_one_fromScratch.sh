@@ -231,6 +231,37 @@ convert_download_section() {
     fi
 }
 
+# Setzt die Build-Zeile (<p><b>BUILD ...</b></p>) in einer Übersichtsseite.
+# Eine vorhandene Build-Zeile oder die Versionszeile älterer Installationen
+# (<p><b>VERSION ...</b></p>) wird ersetzt; fehlt beides, wird die Build-Zeile
+# am Ende der ersten Section eingefügt.
+#   update_build_line <Datei> <Build-Zeile>
+update_build_line() {
+    local file="$1" build_info="$2" tmp
+    tmp=$(mktemp)
+    if BUILD_INFO="$build_info" awk '
+        { lines[NR] = $0 }
+        !hit  && /<p><b>(BUILD|VERSION) .*<\/b><\/p>/ { hit = NR }
+        !sect && /<\/section>/                        { sect = NR }
+        END {
+            if (!hit && !sect) exit 1
+            for (i = 1; i <= NR; i++) {
+                if (i == hit) {
+                    match(lines[i], /^[ \t]*/)
+                    print substr(lines[i], 1, RLENGTH) "<p><b>" ENVIRON["BUILD_INFO"] "</b></p>"
+                    continue
+                }
+                if (!hit && i == sect) print "        <p><b>" ENVIRON["BUILD_INFO"] "</b></p>"
+                print lines[i]
+            }
+        }
+    ' "$file" > "$tmp"; then
+        cat "$tmp" > "$file"; rm -f "$tmp"
+    else
+        rm -f "$tmp"; echo "Fehler: In ${file} konnte die Build-Zeile nicht gesetzt werden."; return 1
+    fi
+}
+
 # Erzeugt die Unterseite /Downloads/index.html mit allen Build-Dateien
 # im Download-Verzeichnis (index.html selbst ausgenommen).
 #   write_downloads_page <Download-Verzeichnis> <Build-Zeile>
@@ -486,7 +517,10 @@ if [ -f "$INDEX_FILE" ]; then
         convert_download_section "$INDEX_FILE" || exit 1
         echo "Section \"Download Files\" der Übersichtsseite auf den Link /Downloads/ umgestellt."
     fi
-    sed -i "s|<p><b>BUILD .*</b></p>|<p><b>${BUILD_LINE}</b></p>|" "$INDEX_FILE"
+    # Dieselbe Build-Zeile wie auf der Download-Seite
+    if update_build_line "$INDEX_FILE" "$BUILD_LINE"; then
+        echo "Build-Zeile der Übersichtsseite gesetzt: ${BUILD_LINE}"
+    fi
     if [ -d "$TESTZUGANG_DIR" ] && ! grep -qF 'href="Testzugang/"' "$INDEX_FILE"; then
         echo "Hinweis: Die Übersichtsseite hat noch keine Section \"Testzugang\" (ältere Installation)."
     fi
